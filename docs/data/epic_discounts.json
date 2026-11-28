@@ -621,6 +621,16 @@
       "final_price_str": "3,59 €"
     },
     {
+      "appid": "62c0366997084f1fa62d580e2b2ed402",
+      "namespace": "937e39807b624624984dfd68dbb138b6",
+      "name": "Autos",
+      "discount": 70,
+      "orig_cents": 359,
+      "final_cents": 107,
+      "orig_price_str": "3,59 €",
+      "final_price_str": "1,07 €"
+    },
+    {
       "appid": "631a341f63774666b8b55323a2d4523c",
       "namespace": "6c09dd49cbb348d5ae4d4c9c308890b8",
       "name": "LakeSide",
@@ -1019,16 +1029,6 @@
       "final_cents": 719,
       "orig_price_str": "17,99 €",
       "final_price_str": "7,19 €"
-    },
-    {
-      "appid": "1fd927a53bbc4809a7c5aac4a452804e",
-      "namespace": "92420cc14a954873b336db9e1355c758",
-      "name": "Space Battle",
-      "discount": 60,
-      "orig_cents": 179,
-      "final_cents": 71,
-      "orig_price_str": "1,79 €",
-      "final_price_str": "0,71 €"
     },
     {
       "appid": "a84b48e0eb1847ac8abc67f3c97495ef",
@@ -3001,5 +3001,5 @@
       "final_price_str": "35,99 €"
     }
   ],
-  "total": 949
+  "total": 955
 }
