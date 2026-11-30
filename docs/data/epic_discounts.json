@@ -441,16 +441,6 @@
       "final_price_str": "7,99 €"
     },
     {
-      "appid": "b58b44eea22a40659afd251176e82004",
-      "namespace": "c1cdf99afc8341929e2b1611fc77aa41",
-      "name": "Mass Effect™ 2 (2010 Edition)",
-      "discount": 80,
-      "orig_cents": 2999,
-      "final_cents": 599,
-      "orig_price_str": "29,99 €",
-      "final_price_str": "5,99 €"
-    },
-    {
       "appid": "4bb49d141e60411885744bd7b4993a3c",
       "namespace": "4e4cd4ee98bd4b5fb2de1f05f4a65846",
       "name": "Fantasy Youth",
@@ -1911,6 +1901,16 @@
       "final_price_str": "1,79 €"
     },
     {
+      "appid": "e1c2369282ca4ba3bcd392e398c55537",
+      "namespace": "2606dbe6dcab483b8cd65d9faf168b6f",
+      "name": "Madness Starts Young",
+      "discount": 50,
+      "orig_cents": 269,
+      "final_cents": 134,
+      "orig_price_str": "2,69 €",
+      "final_price_str": "1,34 €"
+    },
+    {
       "appid": "e628242282e348da97120bfcf618d1fa",
       "namespace": "6c1b595abaff48f1a519872622da0934",
       "name": "Ertugrul of Ulukayin",
@@ -1949,6 +1949,16 @@
       "final_cents": 1799,
       "orig_price_str": "35,99 €",
       "final_price_str": "17,99 €"
+    },
+    {
+      "appid": "b2c2535ed4bc4c3c9cf91715ce88621b",
+      "namespace": "1869b4b037124467b43cd9e62c6ee09d",
+      "name": "CRUELTY",
+      "discount": 50,
+      "orig_cents": 629,
+      "final_cents": 314,
+      "orig_price_str": "6,29 €",
+      "final_price_str": "3,14 €"
     },
     {
       "appid": "9c5ab335b1d2455b8c78d493c17a203f",
@@ -2989,17 +2999,7 @@
       "final_cents": 719,
       "orig_price_str": "8,99 €",
       "final_price_str": "7,19 €"
-    },
-    {
-      "appid": "93fa632bf25b4361abb3a79c86e3f822",
-      "namespace": "302e7fc27b6c4f1987e500aa11b0c35a",
-      "name": "Crimson Desert Enhanced",
-      "discount": 20,
-      "orig_cents": 6999,
-      "final_cents": 5599,
-      "orig_price_str": "69,99 €",
-      "final_price_str": "55,99 €"
     }
   ],
-  "total": 937
+  "total": 938
 }
