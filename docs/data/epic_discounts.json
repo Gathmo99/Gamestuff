@@ -401,6 +401,56 @@
       "final_price_str": "1,43 €"
     },
     {
+      "appid": "c0a0c339af314a15bdd3370f61f7068d",
+      "namespace": "bb41e07f50464edb958e13c6531fe78c",
+      "name": "Megapolis",
+      "discount": 80,
+      "orig_cents": 449,
+      "final_cents": 89,
+      "orig_price_str": "4,49 €",
+      "final_price_str": "0,89 €"
+    },
+    {
+      "appid": "8d410042dd5b403aa3d6061ad2241d48",
+      "namespace": "cd69fe35f5af4b3eafcc8e5e837c0f2b",
+      "name": "Romopolis",
+      "discount": 80,
+      "orig_cents": 449,
+      "final_cents": 89,
+      "orig_price_str": "4,49 €",
+      "final_price_str": "0,89 €"
+    },
+    {
+      "appid": "0b03664349b24b30be49a4bb34735493",
+      "namespace": "ff53808bb3b5462283516ab21d09a4dc",
+      "name": "Mass Effect™ 3 N7 Digital Deluxe Edition (2012)",
+      "discount": 80,
+      "orig_cents": 2999,
+      "final_cents": 599,
+      "orig_price_str": "29,99 €",
+      "final_price_str": "5,99 €"
+    },
+    {
+      "appid": "c015ff4eb31d4fa98257f9e95dbd52ba",
+      "namespace": "cfc9a8bcab134a639f76d7b1646554e7",
+      "name": "Mass Effect™: Andromeda Deluxe Edition",
+      "discount": 80,
+      "orig_cents": 3999,
+      "final_cents": 799,
+      "orig_price_str": "39,99 €",
+      "final_price_str": "7,99 €"
+    },
+    {
+      "appid": "b58b44eea22a40659afd251176e82004",
+      "namespace": "c1cdf99afc8341929e2b1611fc77aa41",
+      "name": "Mass Effect™ 2 (2010 Edition)",
+      "discount": 80,
+      "orig_cents": 2999,
+      "final_cents": 599,
+      "orig_price_str": "29,99 €",
+      "final_price_str": "5,99 €"
+    },
+    {
       "appid": "4bb49d141e60411885744bd7b4993a3c",
       "namespace": "4e4cd4ee98bd4b5fb2de1f05f4a65846",
       "name": "Fantasy Youth",
@@ -549,6 +599,26 @@
       "final_cents": 112,
       "orig_price_str": "4,49 €",
       "final_price_str": "1,12 €"
+    },
+    {
+      "appid": "5374093b5e7b43de8470e31924dda5a7",
+      "namespace": "58ee20b04c3c4f81bdfacbd7db9c9505",
+      "name": "Flintlock: The Siege of Dawn",
+      "discount": 75,
+      "orig_cents": 3999,
+      "final_cents": 999,
+      "orig_price_str": "39,99 €",
+      "final_price_str": "9,99 €"
+    },
+    {
+      "appid": "2ed587555d02472fbf1ccd18cca6f2c3",
+      "namespace": "a2100103ee894b96826d1c1ce2bae4c9",
+      "name": "Still Wakes The Deep",
+      "discount": 75,
+      "orig_cents": 3499,
+      "final_cents": 874,
+      "orig_price_str": "34,99 €",
+      "final_price_str": "8,74 €"
     },
     {
       "appid": "6a12c0dba678415fb85ffa0f65d1409c",
@@ -719,6 +789,16 @@
       "final_cents": 269,
       "orig_price_str": "8,99 €",
       "final_price_str": "2,69 €"
+    },
+    {
+      "appid": "34b04246db5f42ac8b93a1a13ee89208",
+      "namespace": "c21d21b921bb4c23bf93ab40b636d69b",
+      "name": "Empire of the Gods",
+      "discount": 70,
+      "orig_cents": 269,
+      "final_cents": 80,
+      "orig_price_str": "2,69 €",
+      "final_price_str": "0,80 €"
     },
     {
       "appid": "68af95eb3d124cfd976283650cac42c9",
@@ -1481,16 +1561,6 @@
       "final_price_str": "1,99 €"
     },
     {
-      "appid": "76255eb34f774ad3bfd4cfa1614f72a7",
-      "namespace": "fc21e09a22074d40a41be99d5751e08d",
-      "name": "Ambrosia Sky",
-      "discount": 50,
-      "orig_cents": 2239,
-      "final_cents": 1119,
-      "orig_price_str": "22,39 €",
-      "final_price_str": "11,19 €"
-    },
-    {
       "appid": "519b248b9e8c4708bcbd27ebb6cd4428",
       "namespace": "2deb07a2b4d14dfd960f71156db9ec11",
       "name": "Beneath",
@@ -1529,16 +1599,6 @@
       "final_cents": 854,
       "orig_price_str": "17,09 €",
       "final_price_str": "8,54 €"
-    },
-    {
-      "appid": "10b3efb6fac8474caee5426a7b11a8cd",
-      "namespace": "31452ccf6f4c41378c119131f732d079",
-      "name": "Eternal Night - Spooky Solitaire",
-      "discount": 50,
-      "orig_cents": 989,
-      "final_cents": 494,
-      "orig_price_str": "9,89 €",
-      "final_price_str": "4,94 €"
     },
     {
       "appid": "766815324c364ec4bc7bce8abb68a161",
@@ -1869,6 +1929,26 @@
       "final_cents": 449,
       "orig_price_str": "8,99 €",
       "final_price_str": "4,49 €"
+    },
+    {
+      "appid": "6438c9a9ff3945d4ad0f51edb4b4201c",
+      "namespace": "c24ab01828c74414b185dea9f87a88f8",
+      "name": "Demonheart",
+      "discount": 50,
+      "orig_cents": 1799,
+      "final_cents": 899,
+      "orig_price_str": "17,99 €",
+      "final_price_str": "8,99 €"
+    },
+    {
+      "appid": "fac35af42b704dc9bbd19e3e98bb1810",
+      "namespace": "c874163240834be29b22bab140ff81c8",
+      "name": "Victory At Sea Atlantic: Epic Naval Battles in World War II",
+      "discount": 50,
+      "orig_cents": 3599,
+      "final_cents": 1799,
+      "orig_price_str": "35,99 €",
+      "final_price_str": "17,99 €"
     },
     {
       "appid": "9c5ab335b1d2455b8c78d493c17a203f",
@@ -2551,6 +2631,26 @@
       "final_price_str": "0,62 €"
     },
     {
+      "appid": "94750e4019544b8e91082e2273290b69",
+      "namespace": "512b8b46fc5d4a31816c0fba4ff80a3a",
+      "name": "Retro Racers",
+      "discount": 30,
+      "orig_cents": 89,
+      "final_cents": 62,
+      "orig_price_str": "0,89 €",
+      "final_price_str": "0,62 €"
+    },
+    {
+      "appid": "6b629a2ab76a4a9180bf935eedbb2a19",
+      "namespace": "55e58062efd94787992a36c5ed9b44d4",
+      "name": "Chess Club Valley",
+      "discount": 30,
+      "orig_cents": 809,
+      "final_cents": 566,
+      "orig_price_str": "8,09 €",
+      "final_price_str": "5,66 €"
+    },
+    {
       "appid": "fe35cade7e5d4847b4ddee88f5ffc2c8",
       "namespace": "ab824bf50a1d4647ab74eadfeb410cfa",
       "name": "Peripeteia",
@@ -2701,16 +2801,6 @@
       "final_price_str": "16,79 €"
     },
     {
-      "appid": "0c138e8739654d52b243131ef834e4e4",
-      "namespace": "3bdab76bb72641d8b6af7facf6359ba6",
-      "name": "Secret of the Vikings 2 - Der Weltenbaum",
-      "discount": 25,
-      "orig_cents": 989,
-      "final_cents": 741,
-      "orig_price_str": "9,89 €",
-      "final_price_str": "7,41 €"
-    },
-    {
       "appid": "9b6d6cc0e10a42a3a0aa4fe02f5dbee5",
       "namespace": "a4e77bc04aa440a096962c14b63a41e8",
       "name": "Vampire Survivors",
@@ -2799,16 +2889,6 @@
       "final_cents": 2319,
       "orig_price_str": "28,99 €",
       "final_price_str": "23,19 €"
-    },
-    {
-      "appid": "ec0b7a5dc12b4ff695afe0ef75780e3a",
-      "namespace": "e1ce9afbf2a24931886dc3d7aee437fc",
-      "name": "Eerie Night - Escape From The Funfair - Collectors Edition",
-      "discount": 20,
-      "orig_cents": 1799,
-      "final_cents": 1439,
-      "orig_price_str": "17,99 €",
-      "final_price_str": "14,39 €"
     },
     {
       "appid": "6290274d41844f50b3a7792661215203",
@@ -2919,87 +2999,7 @@
       "final_cents": 5599,
       "orig_price_str": "69,99 €",
       "final_price_str": "55,99 €"
-    },
-    {
-      "appid": "56b4c7afc20f4a22b1f981a11dffd649",
-      "namespace": "0a7500672c114e13bd4e57ea361bd4d2",
-      "name": "The Jackbox Party Pack 11",
-      "discount": 20,
-      "orig_cents": 2999,
-      "final_cents": 2399,
-      "orig_price_str": "29,99 €",
-      "final_price_str": "23,99 €"
-    },
-    {
-      "appid": "dcc31f8cf33344268d3348dbb69466b8",
-      "namespace": "75eac821bed84a60a775f075aaed123c",
-      "name": "Super Cauldron",
-      "discount": 20,
-      "orig_cents": 899,
-      "final_cents": 719,
-      "orig_price_str": "8,99 €",
-      "final_price_str": "7,19 €"
-    },
-    {
-      "appid": "115ec864de644908b9c31e4ed4bee6ec",
-      "namespace": "9d82c19413bd4fb9afd72af2c9901328",
-      "name": "Slav Junkie Simulator",
-      "discount": 20,
-      "orig_cents": 449,
-      "final_cents": 359,
-      "orig_price_str": "4,49 €",
-      "final_price_str": "3,59 €"
-    },
-    {
-      "appid": "334b26f9426f4fc78cb1254cd53aa54d",
-      "namespace": "d38fcb1ada04459380fdee4c8d6a3cd4",
-      "name": "Crazy Mosquito Simulator",
-      "discount": 20,
-      "orig_cents": 449,
-      "final_cents": 359,
-      "orig_price_str": "4,49 €",
-      "final_price_str": "3,59 €"
-    },
-    {
-      "appid": "b33de24a515b4df0bfbe230cfda9e8b3",
-      "namespace": "d69dea273a294b47b5774117304ab9f7",
-      "name": "Musician Simulator",
-      "discount": 20,
-      "orig_cents": 449,
-      "final_cents": 359,
-      "orig_price_str": "4,49 €",
-      "final_price_str": "3,59 €"
-    },
-    {
-      "appid": "f1570e1782434837aea804a9daa54c6f",
-      "namespace": "6ea014b13ae143b4a71a9ccbe2de4a13",
-      "name": "Adventures and Quests - Der schwarze Kristall – Sammleredition",
-      "discount": 20,
-      "orig_cents": 1799,
-      "final_cents": 1439,
-      "orig_price_str": "17,99 €",
-      "final_price_str": "14,39 €"
-    },
-    {
-      "appid": "888a57dadb374345ab77cd8c7b94f985",
-      "namespace": "fd04af72ea0f437aad3a15acd9ed5508",
-      "name": "Clair Obscur: Expedition 33",
-      "discount": 20,
-      "orig_cents": 4999,
-      "final_cents": 3999,
-      "orig_price_str": "49,99 €",
-      "final_price_str": "39,99 €"
-    },
-    {
-      "appid": "a0860bb289954bf3a3f9d04085e0dd74",
-      "namespace": "1560126d50e04b82b96f3b01c89f597d",
-      "name": "Barton Lynch Pro Surfing",
-      "discount": 20,
-      "orig_cents": 4499,
-      "final_cents": 3599,
-      "orig_price_str": "44,99 €",
-      "final_price_str": "35,99 €"
     }
   ],
-  "total": 950
+  "total": 937
 }
