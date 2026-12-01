@@ -1,6 +1,26 @@
 {
   "items": [
     {
+      "appid": "BNKDKQXMXRR2",
+      "name": "Skate 3",
+      "discount": 90,
+      "orig_cents": 1999,
+      "final_cents": 199,
+      "orig_price_str": "19,99 €",
+      "final_price_str": "1,99 €",
+      "gamepass": "Xbox"
+    },
+    {
+      "appid": "BTC0L0BW6LWC",
+      "name": "Mortal Kombat 11",
+      "discount": 90,
+      "orig_cents": 4999,
+      "final_cents": 499,
+      "orig_price_str": "49,99 €",
+      "final_price_str": "4,99 €",
+      "gamepass": ""
+    },
+    {
       "appid": "9N0KRV3ZL4GQ",
       "name": "Dead Island 2 Ultimate Edition",
       "discount": 90,
@@ -19,16 +39,6 @@
       "orig_price_str": "74,99 €",
       "final_price_str": "7,49 €",
       "gamepass": "PC + Xbox"
-    },
-    {
-      "appid": "9NLSQ26HM4X5",
-      "name": "LEGO® Star Wars™: Die Skywalker Saga Galactic Edition",
-      "discount": 90,
-      "orig_cents": 7999,
-      "final_cents": 799,
-      "orig_price_str": "79,99 €",
-      "final_price_str": "7,99 €",
-      "gamepass": ""
     },
     {
       "appid": "9NP9F7WWKRP1",
@@ -61,16 +71,6 @@
       "gamepass": ""
     },
     {
-      "appid": "9NQGGN01771Z",
-      "name": "Poppy Playtime: Chapter 1",
-      "discount": 80,
-      "orig_cents": 499,
-      "final_cents": 99,
-      "orig_price_str": "4,99 €",
-      "final_price_str": "0,99 €",
-      "gamepass": ""
-    },
-    {
       "appid": "9PH339L3Z99C",
       "name": "Red Dead Redemption 2: Ultimate Edition",
       "discount": 80,
@@ -78,6 +78,16 @@
       "final_cents": 1999,
       "orig_price_str": "99,99 €",
       "final_price_str": "19,99 €",
+      "gamepass": ""
+    },
+    {
+      "appid": "9NQGGN01771Z",
+      "name": "Poppy Playtime: Chapter 1",
+      "discount": 80,
+      "orig_cents": 499,
+      "final_cents": 99,
+      "orig_price_str": "4,99 €",
+      "final_price_str": "0,99 €",
       "gamepass": ""
     },
     {
@@ -111,14 +121,14 @@
       "gamepass": "Xbox"
     },
     {
-      "appid": "9MT8PTGVHX2P",
-      "name": "Halo: The Master Chief Collection",
+      "appid": "C1SDBNRFXT1D",
+      "name": "Gears of War 2",
       "discount": 75,
-      "orig_cents": 3998,
-      "final_cents": 999,
-      "orig_price_str": "39,98 €",
-      "final_price_str": "9,99 €",
-      "gamepass": "PC + Xbox"
+      "orig_cents": 1199,
+      "final_cents": 299,
+      "orig_price_str": "11,99 €",
+      "final_price_str": "2,99 €",
+      "gamepass": "Xbox"
     },
     {
       "appid": "BX3M8L83BBRW",
@@ -181,8 +191,8 @@
       "gamepass": ""
     },
     {
-      "appid": "9NNFX161JGRJ",
-      "name": "EA SPORTS FC™ 27 Standard Edition XBOX One & XBOX Series X|S",
+      "appid": "9NJ6F163VF8C",
+      "name": "EA SPORTS™ Madden NFL 27",
       "discount": 50,
       "orig_cents": 7999,
       "final_cents": 3999,
@@ -201,8 +211,8 @@
       "gamepass": ""
     },
     {
-      "appid": "9NJ6F163VF8C",
-      "name": "EA SPORTS™ Madden NFL 27",
+      "appid": "9NNFX161JGRJ",
+      "name": "EA SPORTS FC™ 27 Standard Edition XBOX One & XBOX Series X|S",
       "discount": 50,
       "orig_cents": 7999,
       "final_cents": 3999,
@@ -239,17 +249,7 @@
       "orig_price_str": "79,99 €",
       "final_price_str": "39,99 €",
       "gamepass": ""
-    },
-    {
-      "appid": "9P36PB4N42GW",
-      "name": "Call of Duty®: Modern Warfare® 4",
-      "discount": 15,
-      "orig_cents": 7999,
-      "final_cents": 6799,
-      "orig_price_str": "79,99 €",
-      "final_price_str": "67,99 €",
-      "gamepass": ""
     }
   ],
-  "total": 2815
+  "total": 2949
 }

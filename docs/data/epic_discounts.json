@@ -11,6 +11,16 @@
       "final_price_str": "0,89 €"
     },
     {
+      "appid": "01788ca3ba2c43958b5d70939df5aa97",
+      "namespace": "a1999b7ecf184f63b4dceba2bbdc4b2c",
+      "name": "Countrytale 2010",
+      "discount": 95,
+      "orig_cents": 1799,
+      "final_cents": 89,
+      "orig_price_str": "17,99 €",
+      "final_price_str": "0,89 €"
+    },
+    {
       "appid": "e7d781801f1947e6afc02344a8907d7d",
       "namespace": "1635e577cf224925a3c0b8e8927c280a",
       "name": "Shadow of the Matrix: Protocol",
@@ -439,6 +449,16 @@
       "final_cents": 799,
       "orig_price_str": "39,99 €",
       "final_price_str": "7,99 €"
+    },
+    {
+      "appid": "b58b44eea22a40659afd251176e82004",
+      "namespace": "c1cdf99afc8341929e2b1611fc77aa41",
+      "name": "Mass Effect™ 2 (2010 Edition)",
+      "discount": 80,
+      "orig_cents": 2999,
+      "final_cents": 599,
+      "orig_price_str": "29,99 €",
+      "final_price_str": "5,99 €"
     },
     {
       "appid": "4bb49d141e60411885744bd7b4993a3c",
@@ -1281,6 +1301,16 @@
       "final_price_str": "0,44 €"
     },
     {
+      "appid": "d4c62f0a1e464afcae488f40b2012dbd",
+      "namespace": "f28ef9372daf4ca99385d5d9ab8af7f8",
+      "name": "BORIS RUSSIAN BEAR",
+      "discount": 51,
+      "orig_cents": 89,
+      "final_cents": 44,
+      "orig_price_str": "0,89 €",
+      "final_price_str": "0,44 €"
+    },
+    {
       "appid": "d10aa9befbd74811a9084de0e3b38951",
       "namespace": "4b0ef32b54c242ecb15ee55741302041",
       "name": "Girls In Backrooms",
@@ -1324,6 +1354,16 @@
       "appid": "09d157cf14a842169ed67ce867ba3767",
       "namespace": "6acea07493f24448872662ee2bed7ff4",
       "name": "Dead World: Survival",
+      "discount": 51,
+      "orig_cents": 89,
+      "final_cents": 44,
+      "orig_price_str": "0,89 €",
+      "final_price_str": "0,44 €"
+    },
+    {
+      "appid": "f79a0bf682e94c2d99c37ce9499c55ec",
+      "namespace": "2511759c928046e6b5f1ffe962ad4b39",
+      "name": "My Anime Girlfriend",
       "discount": 51,
       "orig_cents": 89,
       "final_cents": 44,
@@ -1389,16 +1429,6 @@
       "final_cents": 899,
       "orig_price_str": "17,99 €",
       "final_price_str": "8,99 €"
-    },
-    {
-      "appid": "b0ec295156c44a65a72479cb55b682ae",
-      "namespace": "f6cd396127d64fdab847276493634a75",
-      "name": "PROHIBEAST",
-      "discount": 50,
-      "orig_cents": 2699,
-      "final_cents": 1349,
-      "orig_price_str": "26,99 €",
-      "final_price_str": "13,49 €"
     },
     {
       "appid": "6d99eae44d724baf84d6261a7a0f05d2",
@@ -1801,6 +1831,16 @@
       "final_price_str": "34,99 €"
     },
     {
+      "appid": "ff8a999b03bd4c6daed147ce24e45d4c",
+      "namespace": "83f6612b66524ca78d2e3dc3be7633eb",
+      "name": "CrimeBot 2: Unsolved Cold Case",
+      "discount": 50,
+      "orig_cents": 449,
+      "final_cents": 224,
+      "orig_price_str": "4,49 €",
+      "final_price_str": "2,24 €"
+    },
+    {
       "appid": "9de7e073abf94a34b75ba34397cddb23",
       "namespace": "283988bcb09342d3901d99f3cc22ca77",
       "name": "Citizen Sleeper 2: Starward Vector",
@@ -2039,16 +2079,6 @@
       "final_cents": 809,
       "orig_price_str": "13,49 €",
       "final_price_str": "8,09 €"
-    },
-    {
-      "appid": "46f3bbd4766b466fb6bf1fe4a94d9fcc",
-      "namespace": "b167f2d46dab4b64a51f134820f73e59",
-      "name": "Perfect Ninja Painter",
-      "discount": 40,
-      "orig_cents": 449,
-      "final_cents": 269,
-      "orig_price_str": "4,49 €",
-      "final_price_str": "2,69 €"
     },
     {
       "appid": "f114a520af424f149424d49ec7ced301",
@@ -2379,16 +2409,6 @@
       "final_cents": 377,
       "orig_price_str": "5,39 €",
       "final_price_str": "3,77 €"
-    },
-    {
-      "appid": "659ef0e742214018b248bd555dc1857e",
-      "namespace": "3ccc0eec192147068ffd613eaabddef3",
-      "name": "Warrior Cats: Clans of the Forest",
-      "discount": 30,
-      "orig_cents": 2999,
-      "final_cents": 2099,
-      "orig_price_str": "29,99 €",
-      "final_price_str": "20,99 €"
     },
     {
       "appid": "b26770b5c90941c9bb308bafec5eeec9",
@@ -2951,16 +2971,6 @@
       "final_price_str": "17,91 €"
     },
     {
-      "appid": "f4edf28a12704a48aed3b889b3e7cda1",
-      "namespace": "fc8b58ed72a448edadfca2489c1f9043",
-      "name": "Heroes of Egypt – Der Fluch des Sethos - Collectors Edition",
-      "discount": 20,
-      "orig_cents": 1529,
-      "final_cents": 1223,
-      "orig_price_str": "15,29 €",
-      "final_price_str": "12,23 €"
-    },
-    {
       "appid": "fa9c45c5272445329079d83b955498fc",
       "namespace": "8f500b576fb64161b9ec814e69c304e5",
       "name": "Everything is Crab",
@@ -2989,17 +2999,7 @@
       "final_cents": 799,
       "orig_price_str": "9,99 €",
       "final_price_str": "7,99 €"
-    },
-    {
-      "appid": "4a85dcf0e571453f8964fa4df2b4bb13",
-      "namespace": "c2b9a96f930a4652bcd4f1310eb9a88a",
-      "name": "Rags to Riches",
-      "discount": 20,
-      "orig_cents": 899,
-      "final_cents": 719,
-      "orig_price_str": "8,99 €",
-      "final_price_str": "7,19 €"
     }
   ],
-  "total": 938
+  "total": 936
 }
