@@ -48,10 +48,6 @@
     "PC",
     "Xbox"
   ],
-  "aliens dark descent": [
-    "PC",
-    "Xbox"
-  ],
   "among us": [
     "PC",
     "Xbox"
@@ -180,10 +176,6 @@
     "Xbox"
   ],
   "ball x pit": [
-    "PC",
-    "Xbox"
-  ],
-  "banishers ghosts of new eden": [
     "PC",
     "Xbox"
   ],
@@ -502,10 +494,6 @@
     "PC",
     "Xbox"
   ],
-  "dreamworks gabby s dollhouse bereit f r die party": [
-    "PC",
-    "Xbox"
-  ],
   "dredge": [
     "PC",
     "Xbox"
@@ -722,10 +710,6 @@
     "PC",
     "Xbox"
   ],
-  "generation zero": [
-    "PC",
-    "Xbox"
-  ],
   "genesis noir windows edition": [
     "PC"
   ],
@@ -800,6 +784,10 @@
     "PC"
   ],
   "halo the master chief collection": [
+    "PC",
+    "Xbox"
+  ],
+  "hela of mice magic": [
     "PC",
     "Xbox"
   ],
@@ -920,10 +908,6 @@
     "Xbox"
   ],
   "kernel hearts": [
-    "PC",
-    "Xbox"
-  ],
-  "kill it with fire 2": [
     "PC",
     "Xbox"
   ],
@@ -1104,10 +1088,6 @@
     "Xbox"
   ],
   "mouthwashing": [
-    "PC",
-    "Xbox"
-  ],
-  "moving out 2": [
     "PC",
     "Xbox"
   ],
@@ -1466,10 +1446,6 @@
     "PC",
     "Xbox"
   ],
-  "star trucker": [
-    "PC",
-    "Xbox"
-  ],
   "star wars outlaws": [
     "PC",
     "Xbox"
@@ -1730,10 +1706,6 @@
     "PC",
     "Xbox"
   ],
-  "totally reliable delivery service": [
-    "PC",
-    "Xbox"
-  ],
   "towerborne": [
     "PC",
     "Xbox"
@@ -1918,6 +1890,9 @@
     "Xbox"
   ],
   "wolfenstein youngblood pc": [
+    "PC"
+  ],
+  "world of tanks blitz": [
     "PC"
   ],
   "world of tanks modern armor": [
