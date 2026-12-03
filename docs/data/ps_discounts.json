@@ -55,7 +55,7 @@
       "final_price_str": "1,99 €"
     },
     {
-      "appid": "EP5470-PPSA04155_00-7447536313832063",
+      "appid": "EP5470-CUSA34220_00-1974871844301027",
       "name": "XEL",
       "discount": 90,
       "orig_cents": 1899,
@@ -64,7 +64,7 @@
       "final_price_str": "1,89 €"
     },
     {
-      "appid": "EP5470-CUSA34220_00-1974871844301027",
+      "appid": "EP5470-PPSA04155_00-7447536313832063",
       "name": "XEL",
       "discount": 90,
       "orig_cents": 1899,
@@ -163,7 +163,7 @@
       "final_price_str": "0,49 €"
     },
     {
-      "appid": "EP4008-PPSA02113_00-WTASIEE000000000",
+      "appid": "EP4008-CUSA16782_00-WTASIEE000000000",
       "name": "Werewolf: The Apocalypse – Earthblood",
       "discount": 90,
       "orig_cents": 2999,
@@ -172,7 +172,7 @@
       "final_price_str": "2,99 €"
     },
     {
-      "appid": "EP4008-CUSA16782_00-WTASIEE000000000",
+      "appid": "EP4008-PPSA02113_00-WTASIEE000000000",
       "name": "Werewolf: The Apocalypse – Earthblood",
       "discount": 90,
       "orig_cents": 2999,
@@ -640,7 +640,7 @@
       "final_price_str": "9,99 €"
     },
     {
-      "appid": "EP4008-PPSA02715_00-RIMSSIEE00000000",
+      "appid": "EP4008-CUSA23640_00-RIMS000000000000",
       "name": "RiMS Racing",
       "discount": 80,
       "orig_cents": 2999,
@@ -649,7 +649,7 @@
       "final_price_str": "5,99 €"
     },
     {
-      "appid": "EP4008-CUSA23640_00-RIMS000000000000",
+      "appid": "EP4008-PPSA02715_00-RIMSSIEE00000000",
       "name": "RiMS Racing",
       "discount": 80,
       "orig_cents": 2999,
@@ -964,7 +964,7 @@
       "final_price_str": "6,24 €"
     },
     {
-      "appid": "EP0096-CUSA17801_00-000000000BLUESUN",
+      "appid": "EP0096-PPSA05588_00-000000000BLUESUN",
       "name": "Hellpoint - Blue Sun",
       "discount": 75,
       "orig_cents": 999,
@@ -973,7 +973,7 @@
       "final_price_str": "2,49 €"
     },
     {
-      "appid": "EP0096-PPSA05588_00-000000000BLUESUN",
+      "appid": "EP0096-CUSA17801_00-000000000BLUESUN",
       "name": "Hellpoint - Blue Sun",
       "discount": 75,
       "orig_cents": 999,
@@ -1295,15 +1295,6 @@
       "final_cents": 249,
       "orig_price_str": "9,99 €",
       "final_price_str": "2,49 €"
-    },
-    {
-      "appid": "EP0096-CUSA05560_00-SPEEDRUNNERS0005",
-      "name": "SpeedRunners Deluxe Edition",
-      "discount": 75,
-      "orig_cents": 1699,
-      "final_cents": 424,
-      "orig_price_str": "16,99 €",
-      "final_price_str": "4,24 €"
     },
     {
       "appid": "EP2005-PPSA10995_00-TWICEREBORN00000",
@@ -2699,7 +2690,16 @@
       "final_cents": 299,
       "orig_price_str": "3,99 €",
       "final_price_str": "2,99 €"
+    },
+    {
+      "appid": "EP1003-CUSA11751_00-PETC020000000000",
+      "name": "Fallout Shelter: Paket mit 5 Haustier-Transportboxen",
+      "discount": 25,
+      "orig_cents": 399,
+      "final_cents": 299,
+      "orig_price_str": "3,99 €",
+      "final_price_str": "2,99 €"
     }
   ],
-  "total": 1701
+  "total": 1702
 }

@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "appid": "7813a97e72ed4a49be807e6de8bc4f2c",
+      "namespace": "c102cb63a52643d1a4c3ca009439eece",
+      "name": "MAFIA HOTEL",
+      "discount": 100,
+      "orig_cents": 179,
+      "final_cents": 0,
+      "orig_price_str": "1,79 €",
+      "final_price_str": "0,00 €"
+    },
+    {
       "appid": "f0a333114190492c84a9decd2bb43875",
       "namespace": "7e95faaa77054b80828dd7d64bbeb4ff",
       "name": "Bread and Fred",
@@ -14,6 +24,26 @@
       "appid": "7ef95475ee564f049ac83257aa015134",
       "namespace": "132e09d2de2c44e890e5c44163f9e3ba",
       "name": "Alp Muhafiz : Orkan",
+      "discount": 95,
+      "orig_cents": 1349,
+      "final_cents": 67,
+      "orig_price_str": "13,49 €",
+      "final_price_str": "0,67 €"
+    },
+    {
+      "appid": "bdfa6e449c614ae8a5ffbabb2aac52bf",
+      "namespace": "89d445a56a744535a52ff914d91a3e0e",
+      "name": "Bunny Hopper",
+      "discount": 95,
+      "orig_cents": 1529,
+      "final_cents": 76,
+      "orig_price_str": "15,29 €",
+      "final_price_str": "0,76 €"
+    },
+    {
+      "appid": "45861d4e4fa34cf391c00c1d7ce02db3",
+      "namespace": "473c212b6d2e41d48fceb2d705ca04fa",
+      "name": "The Divine Invasion",
       "discount": 95,
       "orig_cents": 1349,
       "final_cents": 67,
@@ -139,6 +169,16 @@
       "final_cents": 170,
       "orig_price_str": "17,09 €",
       "final_price_str": "1,70 €"
+    },
+    {
+      "appid": "1dc6056d42cc41b2930a2eb8311ffc04",
+      "namespace": "ae565113ca3b4892afd6f196a6f1b5ea",
+      "name": "Dungeon Escape",
+      "discount": 90,
+      "orig_cents": 359,
+      "final_cents": 35,
+      "orig_price_str": "3,59 €",
+      "final_price_str": "0,35 €"
     },
     {
       "appid": "aad9b8c3f0f7404f94de645a0857fb85",
@@ -901,6 +941,26 @@
       "final_price_str": "7,64 €"
     },
     {
+      "appid": "a08236d6d1ac460c8afef6c134d2f5ba",
+      "namespace": "88aebfec9a96482d99f442a9535e2963",
+      "name": "Blood Hunting",
+      "discount": 50,
+      "orig_cents": 1259,
+      "final_cents": 629,
+      "orig_price_str": "12,59 €",
+      "final_price_str": "6,29 €"
+    },
+    {
+      "appid": "0a411dad4800403eb4a7bbdac60691bd",
+      "namespace": "cfc69b954646489ebbf5fe674d009591",
+      "name": "Road Battle- City Streets",
+      "discount": 40,
+      "orig_cents": 4499,
+      "final_cents": 2699,
+      "orig_price_str": "44,99 €",
+      "final_price_str": "26,99 €"
+    },
+    {
       "appid": "abbc8ba49a024f95bca89a5bf85865dc",
       "namespace": "b2042e545f1e469b9187ed042ad9b0fc",
       "name": "Mates and Crates",
@@ -919,6 +979,16 @@
       "final_cents": 809,
       "orig_price_str": "13,49 €",
       "final_price_str": "8,09 €"
+    },
+    {
+      "appid": "3c209ff03c5948bca214bef1b4824739",
+      "namespace": "834b96cd3a6a41c0a6168f1bf8df3cc0",
+      "name": "Gray Zone Warfare",
+      "discount": 35,
+      "orig_cents": 3999,
+      "final_cents": 2599,
+      "orig_price_str": "39,99 €",
+      "final_price_str": "25,99 €"
     },
     {
       "appid": "37067b8b96a8416a905fe059989d2aef",
@@ -1161,6 +1231,26 @@
       "final_price_str": "35,99 €"
     },
     {
+      "appid": "7677e2270d9c4bcbae9df5dd6735e731",
+      "namespace": "7c40e5c4648a476d8e65a7bb0fb8f3a5",
+      "name": "Falling in love with stockings 7",
+      "discount": 10,
+      "orig_cents": 449,
+      "final_cents": 404,
+      "orig_price_str": "4,49 €",
+      "final_price_str": "4,04 €"
+    },
+    {
+      "appid": "c731687c20f84679bfd04909e4c2f8bb",
+      "namespace": "e7edf6103a6543fabee1c567589909f1",
+      "name": "Blind Descent",
+      "discount": 10,
+      "orig_cents": 1499,
+      "final_cents": 1349,
+      "orig_price_str": "14,99 €",
+      "final_price_str": "13,49 €"
+    },
+    {
       "appid": "fe5bb7ef3b0b4e42a6e42448077cd78b",
       "namespace": "1f70d37413ce4fb6a8314e0f43f3d52d",
       "name": "Happy Catgirl",
@@ -1181,5 +1271,5 @@
       "final_price_str": "4,67 €"
     }
   ],
-  "total": 118
+  "total": 127
 }
