@@ -131,16 +131,6 @@
       "gamepass": ""
     },
     {
-      "appid": "C2WKJJ9F5936",
-      "name": "Fable II",
-      "discount": 67,
-      "orig_cents": 1999,
-      "final_cents": 659,
-      "orig_price_str": "19,99 €",
-      "final_price_str": "6,59 €",
-      "gamepass": "Xbox"
-    },
-    {
       "appid": "9P9G5WX8C0VH",
       "name": "Cyberpunk 2077: Ultimate Edition",
       "discount": 60,
@@ -239,7 +229,17 @@
       "orig_price_str": "7,99 €",
       "final_price_str": "6,39 €",
       "gamepass": ""
+    },
+    {
+      "appid": "9N99D6T8ZG7G",
+      "name": "Bunker Tidy Up",
+      "discount": 10,
+      "orig_cents": 499,
+      "final_cents": 449,
+      "orig_price_str": "4,99 €",
+      "final_price_str": "4,49 €",
+      "gamepass": ""
     }
   ],
-  "total": 644
+  "total": 649
 }
