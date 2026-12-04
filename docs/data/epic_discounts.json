@@ -91,6 +91,16 @@
       "final_price_str": "0,89 €"
     },
     {
+      "appid": "35a4e3d573b3400bb0543b1c1164a49f",
+      "namespace": "7db5792a3c524cfba78b1666b7355b7b",
+      "name": "Tear of Time - Lost memory",
+      "discount": 95,
+      "orig_cents": 359,
+      "final_cents": 17,
+      "orig_price_str": "3,59 €",
+      "final_price_str": "0,17 €"
+    },
+    {
       "appid": "2995505b91094de6bc91c8ceceb936bc",
       "namespace": "c3228988620e44fcad49451656a3f5de",
       "name": "Swords Fantasy: Battlefield",
@@ -531,6 +541,16 @@
       "final_price_str": "6,29 €"
     },
     {
+      "appid": "17bde9a2a8184fb49416853d9e920a9b",
+      "namespace": "2f05d28a79224f11862217735899c442",
+      "name": "Dark Deception - Monsters & Mortals",
+      "discount": 65,
+      "orig_cents": 449,
+      "final_cents": 157,
+      "orig_price_str": "4,49 €",
+      "final_price_str": "1,57 €"
+    },
+    {
       "appid": "5eb235d12fbc42b88c030ce1797429af",
       "namespace": "41ac9425cf1a4867b2b73c9838dbc6f2",
       "name": "Nowhere Prophet",
@@ -589,6 +609,16 @@
       "final_cents": 179,
       "orig_price_str": "4,49 €",
       "final_price_str": "1,79 €"
+    },
+    {
+      "appid": "feb54dfc423448a98cd15c5ef44c9b69",
+      "namespace": "bddbb30a6c36455a9ca82c3a0f91af06",
+      "name": "Dark Deception",
+      "discount": 60,
+      "orig_cents": 1599,
+      "final_cents": 639,
+      "orig_price_str": "15,99 €",
+      "final_price_str": "6,39 €"
     },
     {
       "appid": "a84b48e0eb1847ac8abc67f3c97495ef",
@@ -881,6 +911,16 @@
       "final_price_str": "4,49 €"
     },
     {
+      "appid": "98bfe1fcfbfc4ae781aab269ae3ff805",
+      "namespace": "08b5a9f64e414b68b965e864dbbae689",
+      "name": "A Game about Digging a Hole",
+      "discount": 50,
+      "orig_cents": 499,
+      "final_cents": 249,
+      "orig_price_str": "4,99 €",
+      "final_price_str": "2,49 €"
+    },
+    {
       "appid": "ff8a999b03bd4c6daed147ce24e45d4c",
       "namespace": "83f6612b66524ca78d2e3dc3be7633eb",
       "name": "CrimeBot 2: Unsolved Cold Case",
@@ -959,16 +999,6 @@
       "final_cents": 539,
       "orig_price_str": "8,99 €",
       "final_price_str": "5,39 €"
-    },
-    {
-      "appid": "597b5007b7c649998c19e63b6d72bcda",
-      "namespace": "3210382abb4b4b30b18031ff4f712f6d",
-      "name": "Volleyball Coach Simulator 2027",
-      "discount": 40,
-      "orig_cents": 1349,
-      "final_cents": 809,
-      "orig_price_str": "13,49 €",
-      "final_price_str": "8,09 €"
     },
     {
       "appid": "3c209ff03c5948bca214bef1b4824739",
@@ -1091,6 +1121,16 @@
       "final_price_str": "1,25 €"
     },
     {
+      "appid": "f038e251d3264c6c934a1d54796b2216",
+      "namespace": "94d2b88eacb947fda3ada9ac671706c6",
+      "name": "Tip Club Empire",
+      "discount": 25,
+      "orig_cents": 899,
+      "final_cents": 674,
+      "orig_price_str": "8,99 €",
+      "final_price_str": "6,74 €"
+    },
+    {
       "appid": "6f3bedcd3be64dfb862a3508b182108c",
       "namespace": "44b4312f660440909669494451497c93",
       "name": "Werde Kaiser! Mein Planetenimperium der Billionen Schönheiten",
@@ -1201,16 +1241,6 @@
       "final_price_str": "3,59 €"
     },
     {
-      "appid": "3fe7eaeca2fa474187fc338a5324ae11",
-      "namespace": "3b391953ce4b42bb9a28a2fee249154b",
-      "name": "Brotato",
-      "discount": 20,
-      "orig_cents": 499,
-      "final_cents": 399,
-      "orig_price_str": "4,99 €",
-      "final_price_str": "3,99 €"
-    },
-    {
       "appid": "34986e5f725a454ca11b38e3fb806268",
       "namespace": "4b562eb9baa5482ea14bdff1af498af1",
       "name": "Psychiatrist Simulator",
@@ -1261,6 +1291,16 @@
       "final_price_str": "35,99 €"
     },
     {
+      "appid": "75c064330ba0480a8cc3ce8ee0967167",
+      "namespace": "871da47663c64f578fe1fa0b28e32951",
+      "name": "Wheels Optional",
+      "discount": 10,
+      "orig_cents": 499,
+      "final_cents": 449,
+      "orig_price_str": "4,99 €",
+      "final_price_str": "4,49 €"
+    },
+    {
       "appid": "7677e2270d9c4bcbae9df5dd6735e731",
       "namespace": "7c40e5c4648a476d8e65a7bb0fb8f3a5",
       "name": "Falling in love with stockings 7",
@@ -1289,17 +1329,7 @@
       "final_cents": 323,
       "orig_price_str": "3,59 €",
       "final_price_str": "3,23 €"
-    },
-    {
-      "appid": "713dd5a349fb40108f396cffc8438982",
-      "namespace": "7f29cab084694253972d243b98bd11ae",
-      "name": "MiniHero: Wonderbound",
-      "discount": 10,
-      "orig_cents": 519,
-      "final_cents": 467,
-      "orig_price_str": "5,19 €",
-      "final_price_str": "4,67 €"
     }
   ],
-  "total": 130
+  "total": 133
 }
