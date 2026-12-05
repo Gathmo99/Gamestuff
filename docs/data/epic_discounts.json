@@ -651,16 +651,6 @@
       "final_price_str": "0,40 €"
     },
     {
-      "appid": "25aa14df3f40465c8fb997de5d5cf8fe",
-      "namespace": "900054606a74444badf56b2f2abd7c69",
-      "name": "Songs of Silence",
-      "discount": 55,
-      "orig_cents": 2999,
-      "final_cents": 1349,
-      "orig_price_str": "29,99 €",
-      "final_price_str": "13,49 €"
-    },
-    {
       "appid": "5b65fe1a95c7491f990621f0006b8d38",
       "namespace": "e06eaabb7e9c47fe87c7f75d27fddedf",
       "name": "Red Mission",
@@ -679,16 +669,6 @@
       "final_cents": 809,
       "orig_price_str": "17,99 €",
       "final_price_str": "8,09 €"
-    },
-    {
-      "appid": "19dad91ebd2c4e51b2666ae8179d22d7",
-      "namespace": "d677e4e09736478592b5501ebc8ce238",
-      "name": "Midnight Dreams",
-      "discount": 51,
-      "orig_cents": 89,
-      "final_cents": 44,
-      "orig_price_str": "0,89 €",
-      "final_price_str": "0,44 €"
     },
     {
       "appid": "78a59785693c45fe8fb20dc09c7c1cf4",
@@ -724,16 +704,6 @@
       "appid": "bed314a7d6fb460e8476bdc1bd9b8da8",
       "namespace": "45a8ff4db2fc4f7081a5104136b97484",
       "name": "KOMMUNALKA",
-      "discount": 51,
-      "orig_cents": 89,
-      "final_cents": 44,
-      "orig_price_str": "0,89 €",
-      "final_price_str": "0,44 €"
-    },
-    {
-      "appid": "95972584e56142828408575485879ae4",
-      "namespace": "bb4a3d81162f46eba9e61df349b2046c",
-      "name": "Steel Shell",
       "discount": 51,
       "orig_cents": 89,
       "final_cents": 44,
@@ -1131,6 +1101,16 @@
       "final_price_str": "26,99 €"
     },
     {
+      "appid": "58848bd509ff43d0ba51e856efcf08f0",
+      "namespace": "168e505a5b0e4466b328cb0c8db3277d",
+      "name": "Deadhaus Sonata",
+      "discount": 25,
+      "orig_cents": 1799,
+      "final_cents": 1349,
+      "orig_price_str": "17,99 €",
+      "final_price_str": "13,49 €"
+    },
+    {
       "appid": "a765dfa2e2284bc5aaeaf6da64a40305",
       "namespace": "a8a26ebbe8614bcda34e518ff4c74057",
       "name": "Falling in love with stockings",
@@ -1321,5 +1301,5 @@
       "final_price_str": "3,23 €"
     }
   ],
-  "total": 132
+  "total": 130
 }
