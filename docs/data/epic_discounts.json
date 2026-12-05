@@ -821,16 +821,6 @@
       "final_price_str": "0,44 €"
     },
     {
-      "appid": "de05f60752584dc3bbfa89138c12cee2",
-      "namespace": "e1094f6a687543c9ab4543dcba655554",
-      "name": "Street Fighting Simulator",
-      "discount": 51,
-      "orig_cents": 89,
-      "final_cents": 44,
-      "orig_price_str": "0,89 €",
-      "final_price_str": "0,44 €"
-    },
-    {
       "appid": "55150805c6364978b036716739fe8d61",
       "namespace": "ccece943516546b7ac1fa4e00b2c3944",
       "name": "THE MEME HUNTER",
@@ -1051,16 +1041,6 @@
       "final_price_str": "9,03 €"
     },
     {
-      "appid": "b17121187bf14bc0ae673be8a2111218",
-      "namespace": "316bab148f91415fbaf2f61801fa249a",
-      "name": "Dark Hearts",
-      "discount": 30,
-      "orig_cents": 179,
-      "final_cents": 125,
-      "orig_price_str": "1,79 €",
-      "final_price_str": "1,25 €"
-    },
-    {
       "appid": "21b0be7faa94407899a9f3119f927dd0",
       "namespace": "0479e1c4af404e3f86bcb3de81af75fe",
       "name": "The Last Tuesday",
@@ -1119,6 +1099,16 @@
       "final_cents": 125,
       "orig_price_str": "1,79 €",
       "final_price_str": "1,25 €"
+    },
+    {
+      "appid": "49fd5a04db5d47dca3eb5db625871cb6",
+      "namespace": "4e18aa5b3fc142f09d810d2b8346441f",
+      "name": "Backrooms Found Footage",
+      "discount": 26,
+      "orig_cents": 89,
+      "final_cents": 66,
+      "orig_price_str": "0,89 €",
+      "final_price_str": "0,66 €"
     },
     {
       "appid": "f038e251d3264c6c934a1d54796b2216",
@@ -1331,5 +1321,5 @@
       "final_price_str": "3,23 €"
     }
   ],
-  "total": 133
+  "total": 132
 }

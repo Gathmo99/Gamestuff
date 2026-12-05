@@ -221,16 +221,6 @@
       "gamepass": ""
     },
     {
-      "appid": "9P80X661L0QT",
-      "name": "BOMBANANA!",
-      "discount": 20,
-      "orig_cents": 799,
-      "final_cents": 639,
-      "orig_price_str": "7,99 €",
-      "final_price_str": "6,39 €",
-      "gamepass": ""
-    },
-    {
       "appid": "9N99D6T8ZG7G",
       "name": "Bunker Tidy Up",
       "discount": 10,
@@ -241,5 +231,5 @@
       "gamepass": ""
     }
   ],
-  "total": 653
+  "total": 656
 }
