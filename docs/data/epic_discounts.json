@@ -271,6 +271,16 @@
       "final_price_str": "7,49 €"
     },
     {
+      "appid": "86a80088ad1242ecadc05c64d28d2c59",
+      "namespace": "3c28a8a6e77148ec853c148af5412489",
+      "name": "Smart Math: Matching Game",
+      "discount": 82,
+      "orig_cents": 269,
+      "final_cents": 48,
+      "orig_price_str": "2,69 €",
+      "final_price_str": "0,48 €"
+    },
+    {
       "appid": "6247b45fce2f4645902d3621c19ecf3c",
       "namespace": "a7854c43fe4d417ba2baca30610e286c",
       "name": "Block Wise",
@@ -634,26 +644,6 @@
       "appid": "b681625321de4d7192242980bc747619",
       "namespace": "0062f9caeb7743f2b6f65c4b5a982e80",
       "name": "MISSION ETERNAL SOULS",
-      "discount": 55,
-      "orig_cents": 89,
-      "final_cents": 40,
-      "orig_price_str": "0,89 €",
-      "final_price_str": "0,40 €"
-    },
-    {
-      "appid": "a0a4e6460d4548b38f100b31764dcacf",
-      "namespace": "46abcd0cbb8d49929e8cadd50d666547",
-      "name": "Commando:  Hell's Target 3D",
-      "discount": 55,
-      "orig_cents": 89,
-      "final_cents": 40,
-      "orig_price_str": "0,89 €",
-      "final_price_str": "0,40 €"
-    },
-    {
-      "appid": "5b65fe1a95c7491f990621f0006b8d38",
-      "namespace": "e06eaabb7e9c47fe87c7f75d27fddedf",
-      "name": "Red Mission",
       "discount": 55,
       "orig_cents": 89,
       "final_cents": 40,
@@ -1301,5 +1291,5 @@
       "final_price_str": "3,23 €"
     }
   ],
-  "total": 130
+  "total": 129
 }

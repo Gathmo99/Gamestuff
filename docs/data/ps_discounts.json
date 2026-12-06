@@ -532,7 +532,7 @@
       "final_price_str": "9,99 €"
     },
     {
-      "appid": "EP4395-PPSA03447_00-AUTONAUTSPS5EU00",
+      "appid": "EP4395-CUSA27571_00-0000000000000000",
       "name": "Autonauts PS4 & PS5",
       "discount": 80,
       "orig_cents": 1999,
@@ -541,7 +541,7 @@
       "final_price_str": "3,99 €"
     },
     {
-      "appid": "EP4395-CUSA27571_00-0000000000000000",
+      "appid": "EP4395-PPSA03447_00-AUTONAUTSPS5EU00",
       "name": "Autonauts PS4 & PS5",
       "discount": 80,
       "orig_cents": 1999,
@@ -640,7 +640,7 @@
       "final_price_str": "9,99 €"
     },
     {
-      "appid": "EP4008-PPSA02715_00-RIMSSIEE00000000",
+      "appid": "EP4008-CUSA23640_00-RIMS000000000000",
       "name": "RiMS Racing",
       "discount": 80,
       "orig_cents": 2999,
@@ -649,7 +649,7 @@
       "final_price_str": "5,99 €"
     },
     {
-      "appid": "EP4008-CUSA23640_00-RIMS000000000000",
+      "appid": "EP4008-PPSA02715_00-RIMSSIEE00000000",
       "name": "RiMS Racing",
       "discount": 80,
       "orig_cents": 2999,
