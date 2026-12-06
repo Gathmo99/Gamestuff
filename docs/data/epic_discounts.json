@@ -441,26 +441,6 @@
       "final_price_str": "3,99 €"
     },
     {
-      "appid": "82aa1f0d1e9f426984e7529aae189d10",
-      "namespace": "95cda0d0b9124cc790f3893ac41cc29a",
-      "name": "Imagine Earth",
-      "discount": 75,
-      "orig_cents": 2499,
-      "final_cents": 624,
-      "orig_price_str": "24,99 €",
-      "final_price_str": "6,24 €"
-    },
-    {
-      "appid": "501a59bae886454f90cf37f13b63cbb4",
-      "namespace": "4586d456108e4a03810c5927453ce6da",
-      "name": "Suzerain",
-      "discount": 75,
-      "orig_cents": 1799,
-      "final_cents": 449,
-      "orig_price_str": "17,99 €",
-      "final_price_str": "4,49 €"
-    },
-    {
       "appid": "6a12c0dba678415fb85ffa0f65d1409c",
       "namespace": "e7315947bc8b44718dea9db9178da80f",
       "name": "My Pet Supermarket",
@@ -529,16 +509,6 @@
       "final_cents": 503,
       "orig_price_str": "16,79 €",
       "final_price_str": "5,03 €"
-    },
-    {
-      "appid": "68af95eb3d124cfd976283650cac42c9",
-      "namespace": "f1126797ee1c4bae8ac23df4158f6e4b",
-      "name": "Emerald Burst",
-      "discount": 67,
-      "orig_cents": 809,
-      "final_cents": 266,
-      "orig_price_str": "8,09 €",
-      "final_price_str": "2,66 €"
     },
     {
       "appid": "17bde9a2a8184fb49416853d9e920a9b",
@@ -1269,17 +1239,7 @@
       "final_cents": 1349,
       "orig_price_str": "14,99 €",
       "final_price_str": "13,49 €"
-    },
-    {
-      "appid": "fe5bb7ef3b0b4e42a6e42448077cd78b",
-      "namespace": "1f70d37413ce4fb6a8314e0f43f3d52d",
-      "name": "Happy Catgirl",
-      "discount": 10,
-      "orig_cents": 359,
-      "final_cents": 323,
-      "orig_price_str": "3,59 €",
-      "final_price_str": "3,23 €"
     }
   ],
-  "total": 128
+  "total": 124
 }
