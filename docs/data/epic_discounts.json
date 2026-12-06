@@ -541,16 +541,6 @@
       "final_price_str": "2,66 €"
     },
     {
-      "appid": "f4550b821c34409b8b3ceb0414881d1f",
-      "namespace": "1409385ad20c4ba48849a6cc0973db4a",
-      "name": "Boti - Byteland Overclocked",
-      "discount": 65,
-      "orig_cents": 1799,
-      "final_cents": 629,
-      "orig_price_str": "17,99 €",
-      "final_price_str": "6,29 €"
-    },
-    {
       "appid": "17bde9a2a8184fb49416853d9e920a9b",
       "namespace": "2f05d28a79224f11862217735899c442",
       "name": "Dark Deception - Monsters & Mortals",
@@ -1291,5 +1281,5 @@
       "final_price_str": "3,23 €"
     }
   ],
-  "total": 129
+  "total": 128
 }
