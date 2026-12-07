@@ -1,16 +1,6 @@
 {
   "items": [
     {
-      "appid": "7813a97e72ed4a49be807e6de8bc4f2c",
-      "namespace": "c102cb63a52643d1a4c3ca009439eece",
-      "name": "MAFIA HOTEL",
-      "discount": 100,
-      "orig_cents": 179,
-      "final_cents": 0,
-      "orig_price_str": "1,79 €",
-      "final_price_str": "0,00 €"
-    },
-    {
       "appid": "72bd05148adb4e2cacb8b2efaa4c0297",
       "namespace": "ca2e8ee2cacc4b69abd275a50422b010",
       "name": "Strange Antiquities",
@@ -18,6 +8,26 @@
       "orig_cents": 1619,
       "final_cents": 0,
       "orig_price_str": "16,19 €",
+      "final_price_str": "0,00 €"
+    },
+    {
+      "appid": "2aee747d3aca40ff819b8adfcd484339",
+      "namespace": "a2a68ba87f494656b676de3a268dcf2a",
+      "name": "Julai",
+      "discount": 100,
+      "orig_cents": 899,
+      "final_cents": 0,
+      "orig_price_str": "8,99 €",
+      "final_price_str": "0,00 €"
+    },
+    {
+      "appid": "280b87116d394f5483aab850404ea394",
+      "namespace": "9824e1bd7ad44702a573bf07f0822bfa",
+      "name": "Zi",
+      "discount": 100,
+      "orig_cents": 899,
+      "final_cents": 0,
+      "orig_price_str": "8,99 €",
       "final_price_str": "0,00 €"
     },
     {
@@ -941,16 +951,6 @@
       "final_price_str": "26,99 €"
     },
     {
-      "appid": "abbc8ba49a024f95bca89a5bf85865dc",
-      "namespace": "b2042e545f1e469b9187ed042ad9b0fc",
-      "name": "Mates and Crates",
-      "discount": 40,
-      "orig_cents": 899,
-      "final_cents": 539,
-      "orig_price_str": "8,99 €",
-      "final_price_str": "5,39 €"
-    },
-    {
       "appid": "3c209ff03c5948bca214bef1b4824739",
       "namespace": "834b96cd3a6a41c0a6168f1bf8df3cc0",
       "name": "Gray Zone Warfare",
@@ -1081,16 +1081,6 @@
       "final_price_str": "6,74 €"
     },
     {
-      "appid": "6f3bedcd3be64dfb862a3508b182108c",
-      "namespace": "44b4312f660440909669494451497c93",
-      "name": "Werde Kaiser! Mein Planetenimperium der Billionen Schönheiten",
-      "discount": 25,
-      "orig_cents": 3599,
-      "final_cents": 2699,
-      "orig_price_str": "35,99 €",
-      "final_price_str": "26,99 €"
-    },
-    {
       "appid": "58848bd509ff43d0ba51e856efcf08f0",
       "namespace": "168e505a5b0e4466b328cb0c8db3277d",
       "name": "Deadhaus Sonata",
@@ -1099,16 +1089,6 @@
       "final_cents": 1349,
       "orig_price_str": "17,99 €",
       "final_price_str": "13,49 €"
-    },
-    {
-      "appid": "a765dfa2e2284bc5aaeaf6da64a40305",
-      "namespace": "a8a26ebbe8614bcda34e518ff4c74057",
-      "name": "Falling in love with stockings",
-      "discount": 25,
-      "orig_cents": 449,
-      "final_cents": 336,
-      "orig_price_str": "4,49 €",
-      "final_price_str": "3,36 €"
     },
     {
       "appid": "69e7d426a0a5481391adffbc38c6f2bb",
@@ -1251,6 +1231,16 @@
       "final_price_str": "35,99 €"
     },
     {
+      "appid": "5ef4555e5d6c44d9a957e97685f25a72",
+      "namespace": "f875208fd4f74f2eaa73bbb7678cd669",
+      "name": "Dadi Kingdom",
+      "discount": 10,
+      "orig_cents": 1799,
+      "final_cents": 1619,
+      "orig_price_str": "17,99 €",
+      "final_price_str": "16,19 €"
+    },
+    {
       "appid": "75c064330ba0480a8cc3ce8ee0967167",
       "namespace": "871da47663c64f578fe1fa0b28e32951",
       "name": "Wheels Optional",
@@ -1281,5 +1271,5 @@
       "final_price_str": "13,49 €"
     }
   ],
-  "total": 128
+  "total": 127
 }

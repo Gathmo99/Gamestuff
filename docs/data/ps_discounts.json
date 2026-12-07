@@ -55,7 +55,7 @@
       "final_price_str": "1,99 €"
     },
     {
-      "appid": "EP5470-CUSA34220_00-1974871844301027",
+      "appid": "EP5470-PPSA04155_00-7447536313832063",
       "name": "XEL",
       "discount": 90,
       "orig_cents": 1899,
@@ -64,7 +64,7 @@
       "final_price_str": "1,89 €"
     },
     {
-      "appid": "EP5470-PPSA04155_00-7447536313832063",
+      "appid": "EP5470-CUSA34220_00-1974871844301027",
       "name": "XEL",
       "discount": 90,
       "orig_cents": 1899,
@@ -532,7 +532,7 @@
       "final_price_str": "9,99 €"
     },
     {
-      "appid": "EP4395-CUSA27571_00-0000000000000000",
+      "appid": "EP4395-PPSA03447_00-AUTONAUTSPS5EU00",
       "name": "Autonauts PS4 & PS5",
       "discount": 80,
       "orig_cents": 1999,
@@ -541,7 +541,7 @@
       "final_price_str": "3,99 €"
     },
     {
-      "appid": "EP4395-PPSA03447_00-AUTONAUTSPS5EU00",
+      "appid": "EP4395-CUSA27571_00-0000000000000000",
       "name": "Autonauts PS4 & PS5",
       "discount": 80,
       "orig_cents": 1999,
@@ -1360,7 +1360,7 @@
       "final_price_str": "7,19 €"
     },
     {
-      "appid": "EP4389-CUSA24277_00-SPELLFORCE3CE000",
+      "appid": "EP4389-PPSA03838_00-SPELLFORCE3CE000",
       "name": "SpellForce III Reforced: Complete Edition",
       "discount": 70,
       "orig_cents": 5999,
@@ -1369,7 +1369,7 @@
       "final_price_str": "17,99 €"
     },
     {
-      "appid": "EP4389-PPSA03838_00-SPELLFORCE3CE000",
+      "appid": "EP4389-CUSA24277_00-SPELLFORCE3CE000",
       "name": "SpellForce III Reforced: Complete Edition",
       "discount": 70,
       "orig_cents": 5999,
@@ -1603,7 +1603,7 @@
       "final_price_str": "2,79 €"
     },
     {
-      "appid": "EP6087-CUSA30939_00-9067424964161172",
+      "appid": "EP6087-PPSA05610_00-1221784256863423",
       "name": "Outbreak: Contagious Memories",
       "discount": 65,
       "orig_cents": 2999,
@@ -1612,7 +1612,7 @@
       "final_price_str": "10,49 €"
     },
     {
-      "appid": "EP6087-PPSA05610_00-1221784256863423",
+      "appid": "EP6087-CUSA30939_00-9067424964161172",
       "name": "Outbreak: Contagious Memories",
       "discount": 65,
       "orig_cents": 2999,
@@ -2017,7 +2017,7 @@
       "final_price_str": "2,49 €"
     },
     {
-      "appid": "EP4312-CUSA31308_00-0447066109383270",
+      "appid": "EP4312-PPSA05983_00-0434843172930762",
       "name": "Sushi Break 2 Mini Game Bundle",
       "discount": 50,
       "orig_cents": 1499,
@@ -2026,7 +2026,7 @@
       "final_price_str": "7,49 €"
     },
     {
-      "appid": "EP4312-PPSA05983_00-0434843172930762",
+      "appid": "EP4312-CUSA31308_00-0447066109383270",
       "name": "Sushi Break 2 Mini Game Bundle",
       "discount": 50,
       "orig_cents": 1499,

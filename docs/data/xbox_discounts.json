@@ -41,6 +41,16 @@
       "gamepass": ""
     },
     {
+      "appid": "9NQ387M27TMV",
+      "name": "METRO 2033 Redux",
+      "discount": 90,
+      "orig_cents": 1999,
+      "final_cents": 199,
+      "orig_price_str": "19,99 €",
+      "final_price_str": "1,99 €",
+      "gamepass": ""
+    },
+    {
       "appid": "BZP3R43F8DNH",
       "name": "LEGO® Die Unglaublichen",
       "discount": 90,
@@ -68,16 +78,6 @@
       "final_cents": 399,
       "orig_price_str": "39,99 €",
       "final_price_str": "3,99 €",
-      "gamepass": ""
-    },
-    {
-      "appid": "9NQ387M27TMV",
-      "name": "METRO 2033 Redux",
-      "discount": 90,
-      "orig_cents": 1999,
-      "final_cents": 199,
-      "orig_price_str": "19,99 €",
-      "final_price_str": "1,99 €",
       "gamepass": ""
     },
     {
@@ -171,6 +171,16 @@
       "gamepass": ""
     },
     {
+      "appid": "9NWB32QGRKK5",
+      "name": "EA SPORTS FC™ 27 Ultimate Edition XBOX One & XBOX Series X|S",
+      "discount": 50,
+      "orig_cents": 10999,
+      "final_cents": 5499,
+      "orig_price_str": "109,99 €",
+      "final_price_str": "54,99 €",
+      "gamepass": ""
+    },
+    {
       "appid": "9P2VGCTBMM52",
       "name": "Microsoft Flight Simulator 2024 - Standard Edition",
       "discount": 30,
@@ -231,5 +241,5 @@
       "gamepass": ""
     }
   ],
-  "total": 666
+  "total": 664
 }
