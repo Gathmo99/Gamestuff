@@ -81,6 +81,16 @@
       "final_price_str": "0,89 €"
     },
     {
+      "appid": "9a78977722974513b86e3378209b2f6f",
+      "namespace": "b859d03955d0401e984b81c5e7a15654",
+      "name": "Worker Simulator",
+      "discount": 95,
+      "orig_cents": 1349,
+      "final_cents": 67,
+      "orig_price_str": "13,49 €",
+      "final_price_str": "0,67 €"
+    },
+    {
       "appid": "f9417e836f3a432fa7515da1c5d60ecc",
       "namespace": "8e0b8a0109344a60b68732503eb9c201",
       "name": "Heavy Burden",
@@ -341,6 +351,26 @@
       "final_price_str": "1,79 €"
     },
     {
+      "appid": "78b49b31ca3a43cea39b552555deb72b",
+      "namespace": "49746e7a850e4d9d9c7390b9ed032db0",
+      "name": "Backrooms Bodycam 2",
+      "discount": 80,
+      "orig_cents": 269,
+      "final_cents": 53,
+      "orig_price_str": "2,69 €",
+      "final_price_str": "0,53 €"
+    },
+    {
+      "appid": "fa91d3275c00499da1d4f2be9f3095fe",
+      "namespace": "db3e1691a7034191b5e5822e1aa4aedf",
+      "name": "Backrooms Bodycam",
+      "discount": 80,
+      "orig_cents": 219,
+      "final_cents": 43,
+      "orig_price_str": "2,19 €",
+      "final_price_str": "0,43 €"
+    },
+    {
       "appid": "eb0c7c1cb11c4689b9a96960b32d420d",
       "namespace": "c3e57c64bb4a468f8261f4038f3e903e",
       "name": "Play with Me - Escape Room",
@@ -364,16 +394,6 @@
       "appid": "50741ede260748e5a2de4a08a9137ee0",
       "namespace": "09f2753aa5cb4a2b99a311a9711f2265",
       "name": "Nextbot Hunter",
-      "discount": 75,
-      "orig_cents": 179,
-      "final_cents": 44,
-      "orig_price_str": "1,79 €",
-      "final_price_str": "0,44 €"
-    },
-    {
-      "appid": "01fc5432d5b04aeeb9d5fbdb68f5643a",
-      "namespace": "eb0ab26d3ef7447baec07084f6b89752",
-      "name": "Survival In The Backrooms",
       "discount": 75,
       "orig_cents": 179,
       "final_cents": 44,
@@ -681,6 +701,16 @@
       "final_price_str": "0,44 €"
     },
     {
+      "appid": "b355239267e5445cbd657ccdcaf37a06",
+      "namespace": "59af30a1b70a4775a1ab4773aa3e6b07",
+      "name": "Five Nights In The Backrooms",
+      "discount": 51,
+      "orig_cents": 89,
+      "final_cents": 44,
+      "orig_price_str": "0,89 €",
+      "final_price_str": "0,44 €"
+    },
+    {
       "appid": "f0b8a5d294ed488a9eafa2d8fc505ecb",
       "namespace": "a1c8150f9d2a47deaaa3caa16a6854b1",
       "name": "My Desktop Girlfriend",
@@ -691,19 +721,9 @@
       "final_price_str": "0,44 €"
     },
     {
-      "appid": "664dce5999484f8e8009a077aa509c53",
-      "namespace": "b5f163f90f364380a7fbdbba19fd5554",
-      "name": "No I'm not a Voenkom",
-      "discount": 51,
-      "orig_cents": 89,
-      "final_cents": 44,
-      "orig_price_str": "0,89 €",
-      "final_price_str": "0,44 €"
-    },
-    {
-      "appid": "bed314a7d6fb460e8476bdc1bd9b8da8",
-      "namespace": "45a8ff4db2fc4f7081a5104136b97484",
-      "name": "KOMMUNALKA",
+      "appid": "358807be564e4328a0a40cd12225af74",
+      "namespace": "dfe09240d3794901ba97f6ebeb700c1d",
+      "name": "WINTER SADNESS SIMULATOR",
       "discount": 51,
       "orig_cents": 89,
       "final_cents": 44,
@@ -721,59 +741,19 @@
       "final_price_str": "0,44 €"
     },
     {
-      "appid": "d10aa9befbd74811a9084de0e3b38951",
-      "namespace": "4b0ef32b54c242ecb15ee55741302041",
-      "name": "Girls In Backrooms",
-      "discount": 51,
-      "orig_cents": 89,
-      "final_cents": 44,
-      "orig_price_str": "0,89 €",
-      "final_price_str": "0,44 €"
-    },
-    {
-      "appid": "86303bc468d94fc4ab7fdfc8cf5d1f9a",
-      "namespace": "29b2af6e39e143ed9925859e9969b4f3",
-      "name": "Anime Reaper",
-      "discount": 51,
-      "orig_cents": 89,
-      "final_cents": 44,
-      "orig_price_str": "0,89 €",
-      "final_price_str": "0,44 €"
-    },
-    {
-      "appid": "8bb038fda66d4422b7688e0a7621a845",
-      "namespace": "e148152ab40b4bd2872a1090f7fdcb24",
-      "name": "Dead Rush 2",
-      "discount": 51,
-      "orig_cents": 89,
-      "final_cents": 44,
-      "orig_price_str": "0,89 €",
-      "final_price_str": "0,44 €"
-    },
-    {
-      "appid": "6599ccc2869946d7976a184a4a2e8e3f",
-      "namespace": "ec2c3935293043c7818a92c139225819",
-      "name": "Haunted Forest",
-      "discount": 51,
-      "orig_cents": 89,
-      "final_cents": 44,
-      "orig_price_str": "0,89 €",
-      "final_price_str": "0,44 €"
-    },
-    {
-      "appid": "09d157cf14a842169ed67ce867ba3767",
-      "namespace": "6acea07493f24448872662ee2bed7ff4",
-      "name": "Dead World: Survival",
-      "discount": 51,
-      "orig_cents": 89,
-      "final_cents": 44,
-      "orig_price_str": "0,89 €",
-      "final_price_str": "0,44 €"
-    },
-    {
       "appid": "f79a0bf682e94c2d99c37ce9499c55ec",
       "namespace": "2511759c928046e6b5f1ffe962ad4b39",
       "name": "My Anime Girlfriend",
+      "discount": 51,
+      "orig_cents": 89,
+      "final_cents": 44,
+      "orig_price_str": "0,89 €",
+      "final_price_str": "0,44 €"
+    },
+    {
+      "appid": "12a5c382f26c4b68b53854f12329bc82",
+      "namespace": "7440c35de8d9421b83d639eb80ec1040",
+      "name": "Ninja Fighter",
       "discount": 51,
       "orig_cents": 89,
       "final_cents": 44,
@@ -1271,5 +1251,5 @@
       "final_price_str": "13,49 €"
     }
   ],
-  "total": 127
+  "total": 125
 }
