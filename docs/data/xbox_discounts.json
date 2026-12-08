@@ -172,7 +172,7 @@
     },
     {
       "appid": "9NSRPC2SQW5Q",
-      "name": "EA SPORTS™ Kickoff-Bundle (Madden NFL 27 & College Football 27)",
+      "name": "EA SPORTS™ Playoff-Bundle (Madden NFL 27 & College Football 27)",
       "discount": 50,
       "orig_cents": 10999,
       "final_cents": 5499,
@@ -241,5 +241,5 @@
       "gamepass": ""
     }
   ],
-  "total": 806
+  "total": 682
 }
