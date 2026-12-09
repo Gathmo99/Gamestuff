@@ -1251,16 +1251,6 @@
       "final_price_str": "3,59 €"
     },
     {
-      "appid": "34986e5f725a454ca11b38e3fb806268",
-      "namespace": "4b562eb9baa5482ea14bdff1af498af1",
-      "name": "Psychiatrist Simulator",
-      "discount": 20,
-      "orig_cents": 420,
-      "final_cents": 336,
-      "orig_price_str": "4,20 €",
-      "final_price_str": "3,36 €"
-    },
-    {
       "appid": "1a6f5f8319b143fbb6b86ae3afbadbc4",
       "namespace": "594da186bb284333bf24478a4af5caa1",
       "name": "Hela: Of Mice & Magic",
@@ -1341,5 +1331,5 @@
       "final_price_str": "13,49 €"
     }
   ],
-  "total": 135
+  "total": 134
 }
