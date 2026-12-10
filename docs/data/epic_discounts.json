@@ -81,6 +81,16 @@
       "final_price_str": "0,89 €"
     },
     {
+      "appid": "386192864c834814a6a8ef1bc562d28a",
+      "namespace": "7a0721af1f89440ba190a2c1eb2a1378",
+      "name": "Cyberpunk SFX",
+      "discount": 95,
+      "orig_cents": 1799,
+      "final_cents": 89,
+      "orig_price_str": "17,99 €",
+      "final_price_str": "0,89 €"
+    },
+    {
       "appid": "9a78977722974513b86e3378209b2f6f",
       "namespace": "b859d03955d0401e984b81c5e7a15654",
       "name": "Worker Simulator",
@@ -149,6 +159,16 @@
       "final_cents": 75,
       "orig_price_str": "10,79 €",
       "final_price_str": "0,75 €"
+    },
+    {
+      "appid": "ff63421de00d41f2a1013e5294dc58df",
+      "namespace": "18efd480ed4549688383b6036df07bc2",
+      "name": "Space Accident",
+      "discount": 93,
+      "orig_cents": 899,
+      "final_cents": 62,
+      "orig_price_str": "8,99 €",
+      "final_price_str": "0,62 €"
     },
     {
       "appid": "f83717d25bb14a3c9f5c827a3d2e60da",
@@ -229,16 +249,6 @@
       "final_cents": 35,
       "orig_price_str": "3,59 €",
       "final_price_str": "0,35 €"
-    },
-    {
-      "appid": "aad9b8c3f0f7404f94de645a0857fb85",
-      "namespace": "7d9cb4fa8c4b488d86c7e9dec37318d5",
-      "name": "Suicide Guy",
-      "discount": 90,
-      "orig_cents": 719,
-      "final_cents": 71,
-      "orig_price_str": "7,19 €",
-      "final_price_str": "0,71 €"
     },
     {
       "appid": "ed5e965c25e74c17bf6729a4daddbda6",
@@ -431,6 +441,16 @@
       "final_price_str": "0,44 €"
     },
     {
+      "appid": "f72ac926b4a64d729d565377fe75e512",
+      "namespace": "b0ef08873d724978be4720ed7940c0ac",
+      "name": "Ginger Puzzle",
+      "discount": 75,
+      "orig_cents": 179,
+      "final_cents": 44,
+      "orig_price_str": "1,79 €",
+      "final_price_str": "0,44 €"
+    },
+    {
       "appid": "5e3e5d3ef7d147b4a20f2494da984168",
       "namespace": "ef433f511cc345c28ecf77cb0d053fc6",
       "name": "2025 -TOBI-",
@@ -601,6 +621,16 @@
       "final_price_str": "5,87 €"
     },
     {
+      "appid": "512ceace5844474bb2415d0bc8dab40e",
+      "namespace": "4aeb446ed8044b9bbdf98044832da06a",
+      "name": "Gunshots in the barren hills",
+      "discount": 60,
+      "orig_cents": 179,
+      "final_cents": 71,
+      "orig_price_str": "1,79 €",
+      "final_price_str": "0,71 €"
+    },
+    {
       "appid": "9d772a4f90e9473db12cf664d14ade1a",
       "namespace": "041ae72fbe004d19a36ee417318e7b94",
       "name": "Winter Survival",
@@ -721,6 +751,16 @@
       "final_price_str": "0,40 €"
     },
     {
+      "appid": "2f5e315a02564ffd9c6c496c2301615d",
+      "namespace": "024e99e2bdbe49a6bd291d6789239561",
+      "name": "Dying Light: The Beast",
+      "discount": 55,
+      "orig_cents": 5999,
+      "final_cents": 2699,
+      "orig_price_str": "59,99 €",
+      "final_price_str": "26,99 €"
+    },
+    {
       "appid": "a415f38926c34cdf9d077b60ea3dec67",
       "namespace": "d3f97f301cb746d5b6e15424edb28afc",
       "name": "Gas Station Simulator",
@@ -754,6 +794,16 @@
       "appid": "f0b8a5d294ed488a9eafa2d8fc505ecb",
       "namespace": "a1c8150f9d2a47deaaa3caa16a6854b1",
       "name": "My Desktop Girlfriend",
+      "discount": 51,
+      "orig_cents": 89,
+      "final_cents": 44,
+      "orig_price_str": "0,89 €",
+      "final_price_str": "0,44 €"
+    },
+    {
+      "appid": "af9e9f907f4e43c1a4abbef2c83a9e72",
+      "namespace": "87b89e47fc574d6bb6e717e539ef055d",
+      "name": "Kill The Dead",
       "discount": 51,
       "orig_cents": 89,
       "final_cents": 44,
@@ -1211,16 +1261,6 @@
       "final_price_str": "6,47 €"
     },
     {
-      "appid": "7d2362404c8c441aa05eef4bd319d0c0",
-      "namespace": "e728dca27cbe4ff2b4c30bbe38839daa",
-      "name": "Mestre Do Conhecimento",
-      "discount": 20,
-      "orig_cents": 449,
-      "final_cents": 359,
-      "orig_price_str": "4,49 €",
-      "final_price_str": "3,59 €"
-    },
-    {
       "appid": "59e6c81526eb46d4a502b9d69f7f4ed0",
       "namespace": "1c5a6d6ac0d14005b140c0bc02cd6672",
       "name": "Fell in love with coser 16",
@@ -1229,6 +1269,16 @@
       "final_cents": 863,
       "orig_price_str": "10,79 €",
       "final_price_str": "8,63 €"
+    },
+    {
+      "appid": "391af13c4d1e4160a2ce1b022eb84a75",
+      "namespace": "3b51901c38644473a9cba942253b3a41",
+      "name": "Hell Let Loose: Vietnam",
+      "discount": 20,
+      "orig_cents": 3999,
+      "final_cents": 3199,
+      "orig_price_str": "39,99 €",
+      "final_price_str": "31,99 €"
     },
     {
       "appid": "115ec864de644908b9c31e4ed4bee6ec",
@@ -1319,17 +1369,7 @@
       "final_cents": 404,
       "orig_price_str": "4,49 €",
       "final_price_str": "4,04 €"
-    },
-    {
-      "appid": "c731687c20f84679bfd04909e4c2f8bb",
-      "namespace": "e7edf6103a6543fabee1c567589909f1",
-      "name": "Blind Descent",
-      "discount": 10,
-      "orig_cents": 1499,
-      "final_cents": 1349,
-      "orig_price_str": "14,99 €",
-      "final_price_str": "13,49 €"
     }
   ],
-  "total": 134
+  "total": 138
 }

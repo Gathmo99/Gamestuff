@@ -1,3 +1,14 @@
 {
-  "items": []
+  "items": [
+    {
+      "appid": "204450",
+      "name": "Call of Juarez: Gunslinger",
+      "discount": 100,
+      "orig_price_str": "12,49€",
+      "final_price_str": "0,00€",
+      "orig_cents": 1249,
+      "final_cents": 0,
+      "gamepass": ""
+    }
+  ]
 }

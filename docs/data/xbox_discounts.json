@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "appid": "9NLSQ26HM4X5",
+      "name": "LEGO® Star Wars™: Die Skywalker Saga Galactic Edition",
+      "discount": 90,
+      "orig_cents": 7999,
+      "final_cents": 799,
+      "orig_price_str": "79,99 €",
+      "final_price_str": "7,99 €",
+      "gamepass": ""
+    },
+    {
       "appid": "9PG7MTR0MVP9",
       "name": "Tomb Raider: Definitive Survivor Trilogy",
       "discount": 90,
@@ -8,6 +18,16 @@
       "final_cents": 499,
       "orig_price_str": "49,99 €",
       "final_price_str": "4,99 €",
+      "gamepass": ""
+    },
+    {
+      "appid": "9NPKFN7M233T",
+      "name": "Paket: Mortal Kombat 11 Ultimate + Injustice 2 Leg. Edition",
+      "discount": 90,
+      "orig_cents": 9999,
+      "final_cents": 999,
+      "orig_price_str": "99,99 €",
+      "final_price_str": "9,99 €",
       "gamepass": ""
     },
     {
@@ -21,33 +41,43 @@
       "gamepass": ""
     },
     {
-      "appid": "9NM5W1TDNQZ3",
-      "name": "METRO Last Light Redux",
-      "discount": 90,
-      "orig_cents": 1999,
-      "final_cents": 199,
-      "orig_price_str": "19,99 €",
-      "final_price_str": "1,99 €",
-      "gamepass": ""
-    },
-    {
-      "appid": "9NQ387M27TMV",
-      "name": "METRO 2033 Redux",
-      "discount": 90,
-      "orig_cents": 1999,
-      "final_cents": 199,
-      "orig_price_str": "19,99 €",
-      "final_price_str": "1,99 €",
-      "gamepass": ""
-    },
-    {
-      "appid": "BZP3R43F8DNH",
-      "name": "LEGO® Die Unglaublichen",
-      "discount": 90,
+      "appid": "9NP9F7WWKRP1",
+      "name": "FINAL FANTASY VII REBIRTH",
+      "discount": 85,
       "orig_cents": 5999,
-      "final_cents": 599,
+      "final_cents": 899,
       "orig_price_str": "59,99 €",
-      "final_price_str": "5,99 €",
+      "final_price_str": "8,99 €",
+      "gamepass": ""
+    },
+    {
+      "appid": "9P83GXG3SMZM",
+      "name": "FINAL FANTASY VII REBIRTH Digital Deluxe Edition",
+      "discount": 85,
+      "orig_cents": 7999,
+      "final_cents": 1199,
+      "orig_price_str": "79,99 €",
+      "final_price_str": "11,99 €",
+      "gamepass": ""
+    },
+    {
+      "appid": "C4H36B87SVL1",
+      "name": "Batman: Arkham Collection",
+      "discount": 85,
+      "orig_cents": 5999,
+      "final_cents": 899,
+      "orig_price_str": "59,99 €",
+      "final_price_str": "8,99 €",
+      "gamepass": ""
+    },
+    {
+      "appid": "BPD060GWC3T0",
+      "name": "LEGO® Marvel Collection",
+      "discount": 85,
+      "orig_cents": 5999,
+      "final_cents": 899,
+      "orig_price_str": "59,99 €",
+      "final_price_str": "8,99 €",
       "gamepass": ""
     },
     {
@@ -61,24 +91,34 @@
       "gamepass": ""
     },
     {
-      "appid": "9PGLL77C201J",
-      "name": "Marvel's Guardians of the Galaxy",
-      "discount": 85,
-      "orig_cents": 6998,
-      "final_cents": 1049,
-      "orig_price_str": "69,98 €",
-      "final_price_str": "10,49 €",
+      "appid": "C3QJ2Z8Q7HFR",
+      "name": "LEGO® Harry Potter™ Collection",
+      "discount": 80,
+      "orig_cents": 1999,
+      "final_cents": 399,
+      "orig_price_str": "19,99 €",
+      "final_price_str": "3,99 €",
       "gamepass": ""
     },
     {
-      "appid": "BTVQTRMQVLJP",
-      "name": "Saints Row",
-      "discount": 85,
-      "orig_cents": 2999,
-      "final_cents": 449,
-      "orig_price_str": "29,99 €",
-      "final_price_str": "4,49 €",
-      "gamepass": ""
+      "appid": "9NRQVQ7ZRM7Z",
+      "name": "FINAL FANTASY VII REMAKE INTERGRADE",
+      "discount": 80,
+      "orig_cents": 4999,
+      "final_cents": 999,
+      "orig_price_str": "49,99 €",
+      "final_price_str": "9,99 €",
+      "gamepass": "PC + Xbox"
+    },
+    {
+      "appid": "9MT8PTGVHX2P",
+      "name": "Halo: The Master Chief Collection",
+      "discount": 75,
+      "orig_cents": 3998,
+      "final_cents": 999,
+      "orig_price_str": "39,98 €",
+      "final_price_str": "9,99 €",
+      "gamepass": "PC + Xbox"
     },
     {
       "appid": "BX3M8L83BBRW",
@@ -151,16 +191,6 @@
       "gamepass": "PC + Xbox"
     },
     {
-      "appid": "9NWB32QGRKK5",
-      "name": "EA SPORTS FC™ 27 Ultimate Edition XBOX One & XBOX Series X|S",
-      "discount": 60,
-      "orig_cents": 10999,
-      "final_cents": 4399,
-      "orig_price_str": "109,99 €",
-      "final_price_str": "43,99 €",
-      "gamepass": ""
-    },
-    {
       "appid": "9NQB2BFDD88X",
       "name": "UFC™ 6",
       "discount": 50,
@@ -201,16 +231,6 @@
       "gamepass": "PC + Xbox"
     },
     {
-      "appid": "9N4XW3N02MNJ",
-      "name": "Forza Horizon 6 Premium Edition",
-      "discount": 25,
-      "orig_cents": 11999,
-      "final_cents": 8999,
-      "orig_price_str": "119,99 €",
-      "final_price_str": "89,99 €",
-      "gamepass": ""
-    },
-    {
       "appid": "9MXDPXSRVML5",
       "name": "STAR WARS: Galactic Racer™",
       "discount": 20,
@@ -219,16 +239,6 @@
       "orig_price_str": "59,99 €",
       "final_price_str": "47,99 €",
       "gamepass": ""
-    },
-    {
-      "appid": "9NMBDPRKK1XF",
-      "name": "Hela: of Mice & Magic",
-      "discount": 15,
-      "orig_cents": 2999,
-      "final_cents": 2549,
-      "orig_price_str": "29,99 €",
-      "final_price_str": "25,49 €",
-      "gamepass": "PC + Xbox"
     },
     {
       "appid": "9N99D6T8ZG7G",
@@ -241,5 +251,5 @@
       "gamepass": ""
     }
   ],
-  "total": 709
+  "total": 893
 }
