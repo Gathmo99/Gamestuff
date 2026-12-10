@@ -1,16 +1,6 @@
 {
   "items": [
     {
-      "appid": "9NLSQ26HM4X5",
-      "name": "LEGO® Star Wars™: Die Skywalker Saga Galactic Edition",
-      "discount": 90,
-      "orig_cents": 7999,
-      "final_cents": 799,
-      "orig_price_str": "79,99 €",
-      "final_price_str": "7,99 €",
-      "gamepass": ""
-    },
-    {
       "appid": "9PG7MTR0MVP9",
       "name": "Tomb Raider: Definitive Survivor Trilogy",
       "discount": 90,
@@ -21,13 +11,13 @@
       "gamepass": ""
     },
     {
-      "appid": "9NPKFN7M233T",
-      "name": "Paket: Mortal Kombat 11 Ultimate + Injustice 2 Leg. Edition",
+      "appid": "9NLSQ26HM4X5",
+      "name": "LEGO® Star Wars™: Die Skywalker Saga Galactic Edition",
       "discount": 90,
-      "orig_cents": 9999,
-      "final_cents": 999,
-      "orig_price_str": "99,99 €",
-      "final_price_str": "9,99 €",
+      "orig_cents": 7999,
+      "final_cents": 799,
+      "orig_price_str": "79,99 €",
+      "final_price_str": "7,99 €",
       "gamepass": ""
     },
     {
@@ -38,6 +28,36 @@
       "final_cents": 299,
       "orig_price_str": "29,99 €",
       "final_price_str": "2,99 €",
+      "gamepass": ""
+    },
+    {
+      "appid": "C3BVG9LGGV75",
+      "name": "METRO Exodus Gold Edition",
+      "discount": 90,
+      "orig_cents": 3999,
+      "final_cents": 399,
+      "orig_price_str": "39,99 €",
+      "final_price_str": "3,99 €",
+      "gamepass": ""
+    },
+    {
+      "appid": "9NM5W1TDNQZ3",
+      "name": "METRO Last Light Redux",
+      "discount": 90,
+      "orig_cents": 1999,
+      "final_cents": 199,
+      "orig_price_str": "19,99 €",
+      "final_price_str": "1,99 €",
+      "gamepass": ""
+    },
+    {
+      "appid": "9NPKFN7M233T",
+      "name": "Paket: Mortal Kombat 11 Ultimate + Injustice 2 Leg. Edition",
+      "discount": 90,
+      "orig_cents": 9999,
+      "final_cents": 999,
+      "orig_price_str": "99,99 €",
+      "final_price_str": "9,99 €",
       "gamepass": ""
     },
     {
@@ -61,6 +81,16 @@
       "gamepass": ""
     },
     {
+      "appid": "BXHMPV1JT9WH",
+      "name": "Saints Row The Third Remastered",
+      "discount": 85,
+      "orig_cents": 2999,
+      "final_cents": 449,
+      "orig_price_str": "29,99 €",
+      "final_price_str": "4,49 €",
+      "gamepass": ""
+    },
+    {
       "appid": "C4H36B87SVL1",
       "name": "Batman: Arkham Collection",
       "discount": 85,
@@ -71,23 +101,13 @@
       "gamepass": ""
     },
     {
-      "appid": "BPD060GWC3T0",
-      "name": "LEGO® Marvel Collection",
+      "appid": "9PGLL77C201J",
+      "name": "Marvel's Guardians of the Galaxy",
       "discount": 85,
-      "orig_cents": 5999,
-      "final_cents": 899,
-      "orig_price_str": "59,99 €",
-      "final_price_str": "8,99 €",
-      "gamepass": ""
-    },
-    {
-      "appid": "BXHMPV1JT9WH",
-      "name": "Saints Row The Third Remastered",
-      "discount": 85,
-      "orig_cents": 2999,
-      "final_cents": 449,
-      "orig_price_str": "29,99 €",
-      "final_price_str": "4,49 €",
+      "orig_cents": 6998,
+      "final_cents": 1049,
+      "orig_price_str": "69,98 €",
+      "final_price_str": "10,49 €",
       "gamepass": ""
     },
     {
@@ -161,6 +181,16 @@
       "gamepass": ""
     },
     {
+      "appid": "9NWB32QGRKK5",
+      "name": "EA SPORTS FC™ 27 Ultimate Edition XBOX One & XBOX Series X|S",
+      "discount": 60,
+      "orig_cents": 10999,
+      "final_cents": 4399,
+      "orig_price_str": "109,99 €",
+      "final_price_str": "43,99 €",
+      "gamepass": ""
+    },
+    {
       "appid": "9N2R753H6WQD",
       "name": "EA SPORTS™ College Football 27",
       "discount": 60,
@@ -191,26 +221,6 @@
       "gamepass": "PC + Xbox"
     },
     {
-      "appid": "9NQB2BFDD88X",
-      "name": "UFC™ 6",
-      "discount": 50,
-      "orig_cents": 7999,
-      "final_cents": 3999,
-      "orig_price_str": "79,99 €",
-      "final_price_str": "39,99 €",
-      "gamepass": ""
-    },
-    {
-      "appid": "9NSRPC2SQW5Q",
-      "name": "EA SPORTS™ Playoff-Bundle (Madden NFL 27 & College Football 27)",
-      "discount": 50,
-      "orig_cents": 10999,
-      "final_cents": 5499,
-      "orig_price_str": "109,99 €",
-      "final_price_str": "54,99 €",
-      "gamepass": ""
-    },
-    {
       "appid": "9MX185VBDV0F",
       "name": "Goat Simulator 3 – Baadlands: Furry Road",
       "discount": 30,
@@ -231,25 +241,15 @@
       "gamepass": "PC + Xbox"
     },
     {
-      "appid": "9MXDPXSRVML5",
-      "name": "STAR WARS: Galactic Racer™",
-      "discount": 20,
-      "orig_cents": 5999,
-      "final_cents": 4799,
-      "orig_price_str": "59,99 €",
-      "final_price_str": "47,99 €",
-      "gamepass": ""
-    },
-    {
-      "appid": "9N99D6T8ZG7G",
-      "name": "Bunker Tidy Up",
-      "discount": 10,
-      "orig_cents": 499,
-      "final_cents": 449,
-      "orig_price_str": "4,99 €",
-      "final_price_str": "4,49 €",
-      "gamepass": ""
+      "appid": "9NMBDPRKK1XF",
+      "name": "Hela: of Mice & Magic",
+      "discount": 15,
+      "orig_cents": 2999,
+      "final_cents": 2549,
+      "orig_price_str": "29,99 €",
+      "final_price_str": "25,49 €",
+      "gamepass": "PC + Xbox"
     }
   ],
-  "total": 893
+  "total": 891
 }

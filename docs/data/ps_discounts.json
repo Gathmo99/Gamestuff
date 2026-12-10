@@ -55,7 +55,7 @@
       "final_price_str": "1,99 €"
     },
     {
-      "appid": "EP5470-PPSA04155_00-7447536313832063",
+      "appid": "EP5470-CUSA34220_00-1974871844301027",
       "name": "XEL",
       "discount": 90,
       "orig_cents": 1899,
@@ -64,7 +64,7 @@
       "final_price_str": "1,89 €"
     },
     {
-      "appid": "EP5470-CUSA34220_00-1974871844301027",
+      "appid": "EP5470-PPSA04155_00-7447536313832063",
       "name": "XEL",
       "discount": 90,
       "orig_cents": 1899,
@@ -640,7 +640,7 @@
       "final_price_str": "9,99 €"
     },
     {
-      "appid": "EP4008-PPSA02715_00-RIMSSIEE00000000",
+      "appid": "EP4008-CUSA23640_00-RIMS000000000000",
       "name": "RiMS Racing",
       "discount": 80,
       "orig_cents": 2999,
@@ -649,7 +649,7 @@
       "final_price_str": "5,99 €"
     },
     {
-      "appid": "EP4008-CUSA23640_00-RIMS000000000000",
+      "appid": "EP4008-PPSA02715_00-RIMSSIEE00000000",
       "name": "RiMS Racing",
       "discount": 80,
       "orig_cents": 2999,
@@ -964,7 +964,7 @@
       "final_price_str": "6,24 €"
     },
     {
-      "appid": "EP0096-CUSA17801_00-000000000BLUESUN",
+      "appid": "EP0096-PPSA05588_00-000000000BLUESUN",
       "name": "Hellpoint - Blue Sun",
       "discount": 75,
       "orig_cents": 999,
@@ -973,7 +973,7 @@
       "final_price_str": "2,49 €"
     },
     {
-      "appid": "EP0096-PPSA05588_00-000000000BLUESUN",
+      "appid": "EP0096-CUSA17801_00-000000000BLUESUN",
       "name": "Hellpoint - Blue Sun",
       "discount": 75,
       "orig_cents": 999,
@@ -1223,6 +1223,15 @@
       "final_cents": 874,
       "orig_price_str": "34,99 €",
       "final_price_str": "8,74 €"
+    },
+    {
+      "appid": "EP0002-CUSA12085_00-SPYROCRASHBUND01",
+      "name": "Spyro™ + Crash Remastered Spiele-Bundle",
+      "discount": 75,
+      "orig_cents": 6999,
+      "final_cents": 1749,
+      "orig_price_str": "69,99 €",
+      "final_price_str": "17,49 €"
     },
     {
       "appid": "EP0114-CUSA13020_00-ROADREDEMPTION00",
@@ -2026,7 +2035,7 @@
       "final_price_str": "2,49 €"
     },
     {
-      "appid": "EP4312-CUSA31308_00-0447066109383270",
+      "appid": "EP4312-PPSA05983_00-0434843172930762",
       "name": "Sushi Break 2 Mini Game Bundle",
       "discount": 50,
       "orig_cents": 1499,
@@ -2035,7 +2044,7 @@
       "final_price_str": "7,49 €"
     },
     {
-      "appid": "EP4312-PPSA05983_00-0434843172930762",
+      "appid": "EP4312-CUSA31308_00-0447066109383270",
       "name": "Sushi Break 2 Mini Game Bundle",
       "discount": 50,
       "orig_cents": 1499,
@@ -2467,6 +2476,15 @@
       "final_price_str": "17,99 €"
     },
     {
+      "appid": "EP9000-CUSA10249_00-THELASTOFUS2DLUX",
+      "name": "The Last of Us Part II Digital Deluxe Edition",
+      "discount": 40,
+      "orig_cents": 4999,
+      "final_cents": 2999,
+      "orig_price_str": "49,99 €",
+      "final_price_str": "29,99 €"
+    },
+    {
       "appid": "EP1003-CUSA11751_00-NUKA040000000000",
       "name": "Fallout Shelter: Kühlschrank voller Nuka-Cola Quantum",
       "discount": 35,
@@ -2681,24 +2699,6 @@
       "final_cents": 699,
       "orig_price_str": "9,99 €",
       "final_price_str": "6,99 €"
-    },
-    {
-      "appid": "EP1003-CUSA11751_00-LNCH020000000000",
-      "name": "Fallout Shelter: 5-Lunchboxen-Paket",
-      "discount": 25,
-      "orig_cents": 399,
-      "final_cents": 299,
-      "orig_price_str": "3,99 €",
-      "final_price_str": "2,99 €"
-    },
-    {
-      "appid": "EP1003-CUSA11751_00-HNDY020000000000",
-      "name": "Fallout Shelter: 5-Mr. Handy-Paket",
-      "discount": 25,
-      "orig_cents": 399,
-      "final_cents": 299,
-      "orig_price_str": "3,99 €",
-      "final_price_str": "2,99 €"
     }
   ],
   "total": 1701
