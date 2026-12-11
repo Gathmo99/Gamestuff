@@ -91,7 +91,7 @@
       "final_price_str": "9,49 €"
     },
     {
-      "appid": "EP1877-PPSA05626_00-FOBIA00000000000",
+      "appid": "EP1877-CUSA30959_00-FOBIA00000000000",
       "name": "Fobia - St. Dinfna Hotel",
       "discount": 90,
       "orig_cents": 2999,
@@ -100,7 +100,7 @@
       "final_price_str": "2,99 €"
     },
     {
-      "appid": "EP1877-CUSA30959_00-FOBIA00000000000",
+      "appid": "EP1877-PPSA05626_00-FOBIA00000000000",
       "name": "Fobia - St. Dinfna Hotel",
       "discount": 90,
       "orig_cents": 2999,
@@ -532,7 +532,7 @@
       "final_price_str": "9,99 €"
     },
     {
-      "appid": "EP4395-CUSA27571_00-0000000000000000",
+      "appid": "EP4395-PPSA03447_00-AUTONAUTSPS5EU00",
       "name": "Autonauts PS4 & PS5",
       "discount": 80,
       "orig_cents": 1999,
@@ -541,7 +541,7 @@
       "final_price_str": "3,99 €"
     },
     {
-      "appid": "EP4395-PPSA03447_00-AUTONAUTSPS5EU00",
+      "appid": "EP4395-CUSA27571_00-0000000000000000",
       "name": "Autonauts PS4 & PS5",
       "discount": 80,
       "orig_cents": 1999,
@@ -964,7 +964,7 @@
       "final_price_str": "6,24 €"
     },
     {
-      "appid": "EP0096-PPSA05588_00-000000000BLUESUN",
+      "appid": "EP0096-CUSA17801_00-000000000BLUESUN",
       "name": "Hellpoint - Blue Sun",
       "discount": 75,
       "orig_cents": 999,
@@ -973,7 +973,7 @@
       "final_price_str": "2,49 €"
     },
     {
-      "appid": "EP0096-CUSA17801_00-000000000BLUESUN",
+      "appid": "EP0096-PPSA05588_00-000000000BLUESUN",
       "name": "Hellpoint - Blue Sun",
       "discount": 75,
       "orig_cents": 999,
@@ -1054,7 +1054,7 @@
       "final_price_str": "2,49 €"
     },
     {
-      "appid": "EP1482-PPSA03315_00-3899031076458834",
+      "appid": "EP1482-CUSA27326_00-7592298397743398",
       "name": "Operation: Tango",
       "discount": 75,
       "orig_cents": 1699,
@@ -1063,7 +1063,7 @@
       "final_price_str": "4,24 €"
     },
     {
-      "appid": "EP1482-CUSA27326_00-7592298397743398",
+      "appid": "EP1482-PPSA03315_00-3899031076458834",
       "name": "Operation: Tango",
       "discount": 75,
       "orig_cents": 1699,
@@ -1378,7 +1378,7 @@
       "final_price_str": "7,19 €"
     },
     {
-      "appid": "EP4389-PPSA03838_00-SPELLFORCE3CE000",
+      "appid": "EP4389-CUSA24277_00-SPELLFORCE3CE000",
       "name": "SpellForce III Reforced: Complete Edition",
       "discount": 70,
       "orig_cents": 5999,
@@ -1387,7 +1387,7 @@
       "final_price_str": "17,99 €"
     },
     {
-      "appid": "EP4389-CUSA24277_00-SPELLFORCE3CE000",
+      "appid": "EP4389-PPSA03838_00-SPELLFORCE3CE000",
       "name": "SpellForce III Reforced: Complete Edition",
       "discount": 70,
       "orig_cents": 5999,

@@ -261,16 +261,6 @@
       "final_price_str": "6,24 €"
     },
     {
-      "appid": "fdb8e45ac4404062b6f087b19e24a066",
-      "namespace": "4af6cd94d78f4a0b8df2d36912460a58",
-      "name": "SWORN",
-      "discount": 75,
-      "orig_cents": 2499,
-      "final_cents": 624,
-      "orig_price_str": "24,99 €",
-      "final_price_str": "6,24 €"
-    },
-    {
       "appid": "ebbd4d0fde70421792945fc771f72498",
       "namespace": "62a0b025cd2b422ea7d97b7adf2ef7a5",
       "name": "Service Please",
@@ -449,6 +439,16 @@
       "final_cents": 444,
       "orig_price_str": "11,69 €",
       "final_price_str": "4,44 €"
+    },
+    {
+      "appid": "66ef53bf015f486a89573e2f627feedc",
+      "namespace": "abecb70b28f74edd9d3ec05a24bbd6e9",
+      "name": "LeMrosh in the Lazy Kingdom",
+      "discount": 60,
+      "orig_cents": 1799,
+      "final_cents": 719,
+      "orig_price_str": "17,99 €",
+      "final_price_str": "7,19 €"
     },
     {
       "appid": "e6a2f923552f4d82b323ea2e03a261e1",
@@ -1331,6 +1331,16 @@
       "final_price_str": "2,69 €"
     },
     {
+      "appid": "690cc445d77d45d79203f36e709bb227",
+      "namespace": "af907b56c7b746ad875dd204b87066e3",
+      "name": "Tödliches Match",
+      "discount": 40,
+      "orig_cents": 899,
+      "final_cents": 539,
+      "orig_price_str": "8,99 €",
+      "final_price_str": "5,39 €"
+    },
+    {
       "appid": "56a79e0e52df4875861aa0b20f9dd607",
       "namespace": "6294bf2f6cc343feacf6da4000c89286",
       "name": "Courtside Idle",
@@ -1745,10 +1755,10 @@
       "namespace": "fc82753befe149b982954fe7546cfe4d",
       "name": "Inner Voice",
       "discount": 35,
-      "orig_cents": 1169,
-      "final_cents": 759,
-      "orig_price_str": "11,69 €",
-      "final_price_str": "7,59 €"
+      "orig_cents": 1249,
+      "final_cents": 811,
+      "orig_price_str": "12,49 €",
+      "final_price_str": "8,11 €"
     },
     {
       "appid": "4dcdeef062f24ce8ae0f15edd110bc09",
@@ -2199,16 +2209,6 @@
       "final_cents": 314,
       "orig_price_str": "4,49 €",
       "final_price_str": "3,14 €"
-    },
-    {
-      "appid": "1d69c23ae10447f28398e176bbbe1d4f",
-      "namespace": "235adc8977fd4440a1a52396effdc624",
-      "name": "CLAWPUNK",
-      "discount": 30,
-      "orig_cents": 999,
-      "final_cents": 699,
-      "orig_price_str": "9,99 €",
-      "final_price_str": "6,99 €"
     },
     {
       "appid": "49fd5a04db5d47dca3eb5db625871cb6",
@@ -2971,16 +2971,6 @@
       "final_price_str": "6,39 €"
     },
     {
-      "appid": "a67980ae667d41738021457ba9631088",
-      "namespace": "010b1bd208f247feb83489a2a14a902a",
-      "name": "Solvimus",
-      "discount": 20,
-      "orig_cents": 1799,
-      "final_cents": 1439,
-      "orig_price_str": "17,99 €",
-      "final_price_str": "14,39 €"
-    },
-    {
       "appid": "1a6f5f8319b143fbb6b86ae3afbadbc4",
       "namespace": "594da186bb284333bf24478a4af5caa1",
       "name": "Hela: Of Mice & Magic",
@@ -2999,7 +2989,17 @@
       "final_cents": 296,
       "orig_price_str": "3,49 €",
       "final_price_str": "2,96 €"
+    },
+    {
+      "appid": "6d334cc655614eff83831b13ec2b4d58",
+      "namespace": "445dbf90aa804cc8a4ac6d158324f74b",
+      "name": "Corner Convenience Store",
+      "discount": 15,
+      "orig_cents": 539,
+      "final_cents": 458,
+      "orig_price_str": "5,39 €",
+      "final_price_str": "4,58 €"
     }
   ],
-  "total": 1951
+  "total": 1954
 }
