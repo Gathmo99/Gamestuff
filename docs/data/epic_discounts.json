@@ -231,6 +231,16 @@
       "final_price_str": "1,87 €"
     },
     {
+      "appid": "95b6875f9b7f40a39b8d476ca642c655",
+      "namespace": "84a0cce87ad54db4830c2394e732fe80",
+      "name": "Backrooms Pools",
+      "discount": 75,
+      "orig_cents": 179,
+      "final_cents": 44,
+      "orig_price_str": "1,79 €",
+      "final_price_str": "0,44 €"
+    },
+    {
       "appid": "7280d77e21254922b204a53bb8c776a2",
       "namespace": "47066f6d386e4097a112676b5858e5a6",
       "name": "Total War: Rome II - Emperor Edition",
@@ -691,16 +701,6 @@
       "final_price_str": "3,99 €"
     },
     {
-      "appid": "a84b48e0eb1847ac8abc67f3c97495ef",
-      "namespace": "074e82d763df4a4d8c5f66f98f2d8178",
-      "name": "COMMANDO INFERNO",
-      "discount": 55,
-      "orig_cents": 89,
-      "final_cents": 40,
-      "orig_price_str": "0,89 €",
-      "final_price_str": "0,40 €"
-    },
-    {
       "appid": "b681625321de4d7192242980bc747619",
       "namespace": "0062f9caeb7743f2b6f65c4b5a982e80",
       "name": "MISSION ETERNAL SOULS",
@@ -771,9 +771,9 @@
       "final_price_str": "0,44 €"
     },
     {
-      "appid": "b355239267e5445cbd657ccdcaf37a06",
-      "namespace": "59af30a1b70a4775a1ab4773aa3e6b07",
-      "name": "Five Nights In The Backrooms",
+      "appid": "006a94e9395e42249c504fff33a9de30",
+      "namespace": "7c003d7a76cc42279dd786ad672ab63c",
+      "name": "Five Nights In The Mall",
       "discount": 51,
       "orig_cents": 89,
       "final_cents": 44,
@@ -781,9 +781,9 @@
       "final_price_str": "0,44 €"
     },
     {
-      "appid": "f0b8a5d294ed488a9eafa2d8fc505ecb",
-      "namespace": "a1c8150f9d2a47deaaa3caa16a6854b1",
-      "name": "My Desktop Girlfriend",
+      "appid": "b355239267e5445cbd657ccdcaf37a06",
+      "namespace": "59af30a1b70a4775a1ab4773aa3e6b07",
+      "name": "Five Nights In The Backrooms",
       "discount": 51,
       "orig_cents": 89,
       "final_cents": 44,
@@ -1321,6 +1321,26 @@
       "final_price_str": "39,89 €"
     },
     {
+      "appid": "8e7ca6721b694a3fad3cb6dc3b5fd483",
+      "namespace": "da05b86eadea486caa35e1f390505e42",
+      "name": "Bunny Adventure: Golden Carrot",
+      "discount": 40,
+      "orig_cents": 449,
+      "final_cents": 269,
+      "orig_price_str": "4,49 €",
+      "final_price_str": "2,69 €"
+    },
+    {
+      "appid": "89ea6a388c054681aa2a4d7bed052752",
+      "namespace": "590cacebd7a64b7187b40317c26fa92b",
+      "name": "Mutaconda: Snake Online",
+      "discount": 40,
+      "orig_cents": 269,
+      "final_cents": 161,
+      "orig_price_str": "2,69 €",
+      "final_price_str": "1,61 €"
+    },
+    {
       "appid": "ba2dc3ed8d8740b387a85621b24d4123",
       "namespace": "f2cc6a23f9bc463ebe86549608ca2106",
       "name": "Ping Pong Rumble!",
@@ -1373,7 +1393,7 @@
     {
       "appid": "dd344f080cd44686a4c8710c14759918",
       "namespace": "4a6271d84e5d46c1bc5ddb295f367cf4",
-      "name": "Schalte den Erfolg frei",
+      "name": "Ohne Fleiß kein Preis",
       "discount": 40,
       "orig_cents": 359,
       "final_cents": 215,
@@ -1911,16 +1931,6 @@
       "final_price_str": "34,99 €"
     },
     {
-      "appid": "21b0be7faa94407899a9f3119f927dd0",
-      "namespace": "0479e1c4af404e3f86bcb3de81af75fe",
-      "name": "The Last Tuesday",
-      "discount": 30,
-      "orig_cents": 539,
-      "final_cents": 377,
-      "orig_price_str": "5,39 €",
-      "final_price_str": "3,77 €"
-    },
-    {
       "appid": "af6b823b8698465f9aedc3bddf2e8686",
       "namespace": "bfb80547289b477193ce3b14d83cd292",
       "name": "TerraScape",
@@ -2209,16 +2219,6 @@
       "final_cents": 314,
       "orig_price_str": "4,49 €",
       "final_price_str": "3,14 €"
-    },
-    {
-      "appid": "49fd5a04db5d47dca3eb5db625871cb6",
-      "namespace": "4e18aa5b3fc142f09d810d2b8346441f",
-      "name": "Backrooms Found Footage",
-      "discount": 26,
-      "orig_cents": 89,
-      "final_cents": 66,
-      "orig_price_str": "0,89 €",
-      "final_price_str": "0,66 €"
     },
     {
       "appid": "27f93065239441328e13f8c8dcac6a39",
@@ -3001,5 +3001,5 @@
       "final_price_str": "4,58 €"
     }
   ],
-  "total": 1954
+  "total": 1961
 }
