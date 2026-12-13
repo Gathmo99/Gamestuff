@@ -381,16 +381,6 @@
       "final_price_str": "2,90 €"
     },
     {
-      "appid": "2e9ba997f4c64acc8e644243493d9711",
-      "namespace": "52462e7d844945359f2ab98260f2386f",
-      "name": "Zero Orders Tactics Complete",
-      "discount": 70,
-      "orig_cents": 1349,
-      "final_cents": 404,
-      "orig_price_str": "13,49 €",
-      "final_price_str": "4,04 €"
-    },
-    {
       "appid": "6a4c0140a6db4478a236a8a2b84f4ca2",
       "namespace": "c42cbaaf382d49f1aa5a6f75085b87b8",
       "name": "WORTSUCHE AUF DEUTSCH",
@@ -911,6 +901,16 @@
       "final_price_str": "34,99 €"
     },
     {
+      "appid": "83505332e3db48f8bda3857d5a35c4f0",
+      "namespace": "44b71b904b674697808a022b7835fd6e",
+      "name": "Pallor Noctis Online",
+      "discount": 50,
+      "orig_cents": 899,
+      "final_cents": 449,
+      "orig_price_str": "8,99 €",
+      "final_price_str": "4,49 €"
+    },
+    {
       "appid": "fb65dfddcd5b4c15924fc97ef9dbad0f",
       "namespace": "776f36c1d52a4124bbf9c07b48e6cf1f",
       "name": "Corsairs - Battle of the Caribbean",
@@ -1211,26 +1211,6 @@
       "final_price_str": "1,99 €"
     },
     {
-      "appid": "0273598f0ff9498a914689507e1fb013",
-      "namespace": "5fe7cdfd995146c9a38bd05f632fb214",
-      "name": "Morsels",
-      "discount": 50,
-      "orig_cents": 1499,
-      "final_cents": 749,
-      "orig_price_str": "14,99 €",
-      "final_price_str": "7,49 €"
-    },
-    {
-      "appid": "c4a1a8b23b454ea986577e24cbade37d",
-      "namespace": "0a7d996b90c34ce69bee6e62f1c89367",
-      "name": "INC.",
-      "discount": 50,
-      "orig_cents": 399,
-      "final_cents": 199,
-      "orig_price_str": "3,99 €",
-      "final_price_str": "1,99 €"
-    },
-    {
       "appid": "480bbebd13d8493191ac181dd7a78db7",
       "namespace": "bc736ece2ddb43eb9850842fd7eb8167",
       "name": "Bohnice - Within the Mind",
@@ -1289,16 +1269,6 @@
       "final_cents": 98,
       "orig_price_str": "1,79 €",
       "final_price_str": "0,98 €"
-    },
-    {
-      "appid": "f1f747c4c9fd4209843b9171ac281334",
-      "namespace": "36432102a1f84218954540441690bf08",
-      "name": "Outlaws Handful of Missions Remaster",
-      "discount": 45,
-      "orig_cents": 2699,
-      "final_cents": 1484,
-      "orig_price_str": "26,99 €",
-      "final_price_str": "14,84 €"
     },
     {
       "appid": "8ee010c579db4aa690fd5553c07dcc40",
@@ -1569,26 +1539,6 @@
       "final_cents": 1199,
       "orig_price_str": "19,99 €",
       "final_price_str": "11,99 €"
-    },
-    {
-      "appid": "63b1823e71134cc693cee6149ff2835a",
-      "namespace": "b62be681e4ee4d0b9829709e70455db9",
-      "name": "Heroes Of Loot: Gauntlet Of Power",
-      "discount": 40,
-      "orig_cents": 1499,
-      "final_cents": 899,
-      "orig_price_str": "14,99 €",
-      "final_price_str": "8,99 €"
-    },
-    {
-      "appid": "bb990b2e554a409fb03c29597ef93f15",
-      "namespace": "594281c3f8ba4469a843235675451726",
-      "name": "Regulators",
-      "discount": 40,
-      "orig_cents": 1499,
-      "final_cents": 899,
-      "orig_price_str": "14,99 €",
-      "final_price_str": "8,99 €"
     },
     {
       "appid": "3c209ff03c5948bca214bef1b4824739",
@@ -1921,6 +1871,16 @@
       "final_price_str": "9,44 €"
     },
     {
+      "appid": "4e3d5037dc5243aea8adc86cce6d5959",
+      "namespace": "4df70e25212147adbc26babedbf5e0e6",
+      "name": "The Wolf Among Us Remastered",
+      "discount": 30,
+      "orig_cents": 2239,
+      "final_cents": 1567,
+      "orig_price_str": "22,39 €",
+      "final_price_str": "15,67 €"
+    },
+    {
       "appid": "7a78f36f7bfc4704b6063966dd24f0e1",
       "namespace": "c060bc45e92849328f6182d4cbb5cf87",
       "name": "MXGP 26 - The Official Game",
@@ -2231,9 +2191,29 @@
       "final_price_str": "5,98 €"
     },
     {
+      "appid": "80d0fd01ff3b44e69b84f161cefc55ef",
+      "namespace": "5ee761367f034edf8d0b338e385f5fcb",
+      "name": "Mallet Knights: The Puck of Destiny",
+      "discount": 25,
+      "orig_cents": 1169,
+      "final_cents": 876,
+      "orig_price_str": "11,69 €",
+      "final_price_str": "8,76 €"
+    },
+    {
       "appid": "f038e251d3264c6c934a1d54796b2216",
       "namespace": "94d2b88eacb947fda3ada9ac671706c6",
       "name": "Tip Club Empire",
+      "discount": 25,
+      "orig_cents": 899,
+      "final_cents": 674,
+      "orig_price_str": "8,99 €",
+      "final_price_str": "6,74 €"
+    },
+    {
+      "appid": "2aebe6512df54e0eb7009d51ff0dd2d1",
+      "namespace": "6e09a5702c964bafac9bd874c68d5759",
+      "name": "Fakin It XL",
       "discount": 25,
       "orig_cents": 899,
       "final_cents": 674,
@@ -2559,6 +2539,36 @@
       "final_cents": 647,
       "orig_price_str": "8,09 €",
       "final_price_str": "6,47 €"
+    },
+    {
+      "appid": "e535682f38424157a69f2a7e4e6019ba",
+      "namespace": "d1233a581e9c48a68cc54f9c7d6c10b0",
+      "name": "Boom and Bust: A Minister's Dilemma",
+      "discount": 20,
+      "orig_cents": 1799,
+      "final_cents": 1439,
+      "orig_price_str": "17,99 €",
+      "final_price_str": "14,39 €"
+    },
+    {
+      "appid": "b445c26d1e884909b04441d328432427",
+      "namespace": "cbde12b3f9764440ad70cb1d7c54818e",
+      "name": "Apocalypse Cruise",
+      "discount": 20,
+      "orig_cents": 899,
+      "final_cents": 719,
+      "orig_price_str": "8,99 €",
+      "final_price_str": "7,19 €"
+    },
+    {
+      "appid": "6a7bb3c2d1fe4c67a2aba945c499f33e",
+      "namespace": "2891d24f3a664167b1a689dc6356bee6",
+      "name": "Ravenspire",
+      "discount": 20,
+      "orig_cents": 269,
+      "final_cents": 215,
+      "orig_price_str": "2,69 €",
+      "final_price_str": "2,15 €"
     },
     {
       "appid": "8faec29aa3d64e0b8574cf0baa93b77d",
@@ -2961,16 +2971,6 @@
       "final_price_str": "15,99 €"
     },
     {
-      "appid": "b0ecd5f18e054166adba795588c93405",
-      "namespace": "664e97d44f7f49d1b883413d15670071",
-      "name": "Storebound",
-      "discount": 20,
-      "orig_cents": 799,
-      "final_cents": 639,
-      "orig_price_str": "7,99 €",
-      "final_price_str": "6,39 €"
-    },
-    {
       "appid": "1a6f5f8319b143fbb6b86ae3afbadbc4",
       "namespace": "594da186bb284333bf24478a4af5caa1",
       "name": "Hela: Of Mice & Magic",
@@ -3001,5 +3001,5 @@
       "final_price_str": "4,58 €"
     }
   ],
-  "total": 1961
+  "total": 1968
 }
