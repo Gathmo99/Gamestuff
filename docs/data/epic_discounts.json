@@ -131,6 +131,16 @@
       "final_price_str": "1,61 €"
     },
     {
+      "appid": "3d10f32b87b94b769524cd44a12e634a",
+      "namespace": "aca2ee0619aa482791f0a71dbf3eeac0",
+      "name": "Rustler - Grand Theft Horse",
+      "discount": 80,
+      "orig_cents": 2239,
+      "final_cents": 447,
+      "orig_price_str": "22,39 €",
+      "final_price_str": "4,47 €"
+    },
+    {
       "appid": "4b4418cd3994431190b76acec613524c",
       "namespace": "e6d61dbe4b434f2bab11109f8f1ab748",
       "name": "Go To Sleep",
@@ -691,6 +701,16 @@
       "final_price_str": "3,99 €"
     },
     {
+      "appid": "619fbc76e6e048e094f27068c262604c",
+      "namespace": "0c21508a6aff429dbd3322db00805b28",
+      "name": "Terminal Mission",
+      "discount": 55,
+      "orig_cents": 89,
+      "final_cents": 40,
+      "orig_price_str": "0,89 €",
+      "final_price_str": "0,40 €"
+    },
+    {
       "appid": "b681625321de4d7192242980bc747619",
       "namespace": "0062f9caeb7743f2b6f65c4b5a982e80",
       "name": "MISSION ETERNAL SOULS",
@@ -1189,26 +1209,6 @@
       "final_cents": 1999,
       "orig_price_str": "39,99 €",
       "final_price_str": "19,99 €"
-    },
-    {
-      "appid": "aa367d010dad46c18c3c1b523583ee03",
-      "namespace": "2e80bb0895e6487f943ea27eb86abcd2",
-      "name": "Magical Delicacy",
-      "discount": 50,
-      "orig_cents": 2239,
-      "final_cents": 1119,
-      "orig_price_str": "22,39 €",
-      "final_price_str": "11,19 €"
-    },
-    {
-      "appid": "74a29377ec184d98956e4ca9ed6e44ec",
-      "namespace": "24f77395564745068e4759e77bc847cb",
-      "name": "Neoteria",
-      "discount": 50,
-      "orig_cents": 399,
-      "final_cents": 199,
-      "orig_price_str": "3,99 €",
-      "final_price_str": "1,99 €"
     },
     {
       "appid": "480bbebd13d8493191ac181dd7a78db7",
@@ -2981,6 +2981,16 @@
       "final_price_str": "25,49 €"
     },
     {
+      "appid": "7f8c172f51e143228f5aa0a22cadf3db",
+      "namespace": "96920e82b1ae49f78457f9337b19ec39",
+      "name": "Simulators with Shotguns",
+      "discount": 15,
+      "orig_cents": 1799,
+      "final_cents": 1529,
+      "orig_price_str": "17,99 €",
+      "final_price_str": "15,29 €"
+    },
+    {
       "appid": "df904513cd3d43a29fd377f8b8938b97",
       "namespace": "7e3ccee3448d4d6c981529e3909cfa81",
       "name": "Heroes of the Forgotten Land",
@@ -2989,17 +2999,7 @@
       "final_cents": 296,
       "orig_price_str": "3,49 €",
       "final_price_str": "2,96 €"
-    },
-    {
-      "appid": "6d334cc655614eff83831b13ec2b4d58",
-      "namespace": "445dbf90aa804cc8a4ac6d158324f74b",
-      "name": "Corner Convenience Store",
-      "discount": 15,
-      "orig_cents": 539,
-      "final_cents": 458,
-      "orig_price_str": "5,39 €",
-      "final_price_str": "4,58 €"
     }
   ],
-  "total": 1968
+  "total": 1967
 }
