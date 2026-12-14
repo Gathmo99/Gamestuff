@@ -91,7 +91,7 @@
       "final_price_str": "9,49 €"
     },
     {
-      "appid": "EP1877-CUSA30959_00-FOBIA00000000000",
+      "appid": "EP1877-PPSA05626_00-FOBIA00000000000",
       "name": "Fobia - St. Dinfna Hotel",
       "discount": 90,
       "orig_cents": 2999,
@@ -100,7 +100,7 @@
       "final_price_str": "2,99 €"
     },
     {
-      "appid": "EP1877-PPSA05626_00-FOBIA00000000000",
+      "appid": "EP1877-CUSA30959_00-FOBIA00000000000",
       "name": "Fobia - St. Dinfna Hotel",
       "discount": 90,
       "orig_cents": 2999,
@@ -442,15 +442,6 @@
       "final_price_str": "11,99 €"
     },
     {
-      "appid": "EP4122-CUSA13645_00-V2ULTIMATEBUNDEU",
-      "name": "Warhammer: Vermintide 2 – Ultimate Edition-Bundle",
-      "discount": 84,
-      "orig_cents": 5499,
-      "final_cents": 879,
-      "orig_price_str": "54,99 €",
-      "final_price_str": "8,79 €"
-    },
-    {
       "appid": "EP0700-CUSA09884_00-SOULCAL6DLX00001",
       "name": "SOULCALIBUR Ⅵ Deluxe Edition",
       "discount": 84,
@@ -640,7 +631,7 @@
       "final_price_str": "9,99 €"
     },
     {
-      "appid": "EP4008-CUSA23640_00-RIMS000000000000",
+      "appid": "EP4008-PPSA02715_00-RIMSSIEE00000000",
       "name": "RiMS Racing",
       "discount": 80,
       "orig_cents": 2999,
@@ -649,7 +640,7 @@
       "final_price_str": "5,99 €"
     },
     {
-      "appid": "EP4008-PPSA02715_00-RIMSSIEE00000000",
+      "appid": "EP4008-CUSA23640_00-RIMS000000000000",
       "name": "RiMS Racing",
       "discount": 80,
       "orig_cents": 2999,
@@ -1054,7 +1045,7 @@
       "final_price_str": "2,49 €"
     },
     {
-      "appid": "EP1482-CUSA27326_00-7592298397743398",
+      "appid": "EP1482-PPSA03315_00-3899031076458834",
       "name": "Operation: Tango",
       "discount": 75,
       "orig_cents": 1699,
@@ -1063,7 +1054,7 @@
       "final_price_str": "4,24 €"
     },
     {
-      "appid": "EP1482-PPSA03315_00-3899031076458834",
+      "appid": "EP1482-CUSA27326_00-7592298397743398",
       "name": "Operation: Tango",
       "discount": 75,
       "orig_cents": 1699,
@@ -1313,6 +1304,15 @@
       "final_cents": 424,
       "orig_price_str": "16,99 €",
       "final_price_str": "4,24 €"
+    },
+    {
+      "appid": "EP0096-CUSA05560_00-SPEEDRUNNERS0004",
+      "name": "Trails Pack",
+      "discount": 75,
+      "orig_cents": 299,
+      "final_cents": 74,
+      "orig_price_str": "2,99 €",
+      "final_price_str": "0,74 €"
     },
     {
       "appid": "EP2005-PPSA10995_00-TWICEREBORN00000",
@@ -2701,5 +2701,5 @@
       "final_price_str": "6,99 €"
     }
   ],
-  "total": 1701
+  "total": 1700
 }

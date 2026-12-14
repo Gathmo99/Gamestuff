@@ -411,6 +411,16 @@
       "final_price_str": "0,98 €"
     },
     {
+      "appid": "6384b3afb73f42da9ebd8d4d47baaf89",
+      "namespace": "de3e7441078e44d0ad4d23fb8ca48af4",
+      "name": "Case Unknown: The Complete Files",
+      "discount": 65,
+      "orig_cents": 989,
+      "final_cents": 346,
+      "orig_price_str": "9,89 €",
+      "final_price_str": "3,46 €"
+    },
+    {
       "appid": "e362235bcd7349f6bb6935b15ecad44a",
       "namespace": "d5e92d90431647c1afff1cde3a9462cf",
       "name": "Tour de France 2026",
@@ -619,6 +629,16 @@
       "final_cents": 999,
       "orig_price_str": "24,99 €",
       "final_price_str": "9,99 €"
+    },
+    {
+      "appid": "6a5b88b6bcc2468fb42dcc4616be86ab",
+      "namespace": "3de2356ee51c46318d414decd5d76a27",
+      "name": "Echo's of the Dark",
+      "discount": 60,
+      "orig_cents": 219,
+      "final_cents": 87,
+      "orig_price_str": "2,19 €",
+      "final_price_str": "0,87 €"
     },
     {
       "appid": "4bbdf82d9a494ff6a9ca84d076ffff22",
@@ -1189,26 +1209,6 @@
       "final_cents": 589,
       "orig_price_str": "11,79 €",
       "final_price_str": "5,89 €"
-    },
-    {
-      "appid": "50abbc2db9484afab762e9f98631228c",
-      "namespace": "1370d5c73fa4438da24c595ea3338456",
-      "name": "Heroes of Loot",
-      "discount": 50,
-      "orig_cents": 499,
-      "final_cents": 249,
-      "orig_price_str": "4,99 €",
-      "final_price_str": "2,49 €"
-    },
-    {
-      "appid": "3590022b6fe84339a2a611828c7a5313",
-      "namespace": "3d36ad7fbc724e97808d0aedd98213ef",
-      "name": "Project Motor Racing",
-      "discount": 50,
-      "orig_cents": 3999,
-      "final_cents": 1999,
-      "orig_price_str": "39,99 €",
-      "final_price_str": "19,99 €"
     },
     {
       "appid": "480bbebd13d8493191ac181dd7a78db7",
@@ -1819,6 +1819,16 @@
       "final_cents": 1781,
       "orig_price_str": "26,99 €",
       "final_price_str": "17,81 €"
+    },
+    {
+      "appid": "6a9ad0e61f844bf69069161e9fa66831",
+      "namespace": "bfbcd0620b234d838b6b7ec2a099903e",
+      "name": "Cricket Club President",
+      "discount": 33,
+      "orig_cents": 1349,
+      "final_cents": 903,
+      "orig_price_str": "13,49 €",
+      "final_price_str": "9,03 €"
     },
     {
       "appid": "8f1fcf01e32e4fd4b2ae0a9737992760",
@@ -2521,16 +2531,6 @@
       "final_price_str": "17,91 €"
     },
     {
-      "appid": "8cb9e2682601480ca238a79acfca9395",
-      "namespace": "8df3f6dbb1f643a48938ca4c015e6638",
-      "name": "A Cat for Christmas Eve",
-      "discount": 20,
-      "orig_cents": 359,
-      "final_cents": 287,
-      "orig_price_str": "3,59 €",
-      "final_price_str": "2,87 €"
-    },
-    {
       "appid": "013a16014c0e40e6ae7efa593f6de26f",
       "namespace": "75937f869720458d82852327b2cdce2a",
       "name": "Amazing Slot Survivor",
@@ -2599,6 +2599,16 @@
       "final_cents": 431,
       "orig_price_str": "5,39 €",
       "final_price_str": "4,31 €"
+    },
+    {
+      "appid": "401f99199c2841f3be7a7b18f963a631",
+      "namespace": "a8674af0df384b16a8b980932ab6e959",
+      "name": "Ballerspiel",
+      "discount": 20,
+      "orig_cents": 449,
+      "final_cents": 359,
+      "orig_price_str": "4,49 €",
+      "final_price_str": "3,59 €"
     },
     {
       "appid": "2438ab44e7ee4539be48aa4c62db23dc",
@@ -2989,17 +2999,7 @@
       "final_cents": 1529,
       "orig_price_str": "17,99 €",
       "final_price_str": "15,29 €"
-    },
-    {
-      "appid": "df904513cd3d43a29fd377f8b8938b97",
-      "namespace": "7e3ccee3448d4d6c981529e3909cfa81",
-      "name": "Heroes of the Forgotten Land",
-      "discount": 15,
-      "orig_cents": 349,
-      "final_cents": 296,
-      "orig_price_str": "3,49 €",
-      "final_price_str": "2,96 €"
     }
   ],
-  "total": 1967
+  "total": 1968
 }
