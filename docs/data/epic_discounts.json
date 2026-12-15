@@ -811,6 +811,16 @@
       "final_price_str": "0,44 €"
     },
     {
+      "appid": "a1ef8a92dd8b450ba4472b3cbf424b0c",
+      "namespace": "5ca95d21db94459293b04fe3799945e6",
+      "name": "100 Nights In The Forest",
+      "discount": 51,
+      "orig_cents": 89,
+      "final_cents": 44,
+      "orig_price_str": "0,89 €",
+      "final_price_str": "0,44 €"
+    },
+    {
       "appid": "b355239267e5445cbd657ccdcaf37a06",
       "namespace": "59af30a1b70a4775a1ab4773aa3e6b07",
       "name": "Five Nights In The Backrooms",
@@ -989,16 +999,6 @@
       "final_cents": 674,
       "orig_price_str": "13,49 €",
       "final_price_str": "6,74 €"
-    },
-    {
-      "appid": "1dd7c19f45cc4e919e64662763817771",
-      "namespace": "e406b39e8d4e48ccaaa8873961d51717",
-      "name": "The Lost On The Street: Gold Edition",
-      "discount": 50,
-      "orig_cents": 899,
-      "final_cents": 449,
-      "orig_price_str": "8,99 €",
-      "final_price_str": "4,49 €"
     },
     {
       "appid": "6894f8ede96a4419ad1739de84623e56",
@@ -1209,6 +1209,26 @@
       "final_cents": 589,
       "orig_price_str": "11,79 €",
       "final_price_str": "5,89 €"
+    },
+    {
+      "appid": "50abbc2db9484afab762e9f98631228c",
+      "namespace": "1370d5c73fa4438da24c595ea3338456",
+      "name": "Heroes of Loot",
+      "discount": 50,
+      "orig_cents": 499,
+      "final_cents": 249,
+      "orig_price_str": "4,99 €",
+      "final_price_str": "2,49 €"
+    },
+    {
+      "appid": "3590022b6fe84339a2a611828c7a5313",
+      "namespace": "3d36ad7fbc724e97808d0aedd98213ef",
+      "name": "Project Motor Racing",
+      "discount": 50,
+      "orig_cents": 3999,
+      "final_cents": 1999,
+      "orig_price_str": "39,99 €",
+      "final_price_str": "19,99 €"
     },
     {
       "appid": "480bbebd13d8493191ac181dd7a78db7",
@@ -1641,36 +1661,6 @@
       "final_price_str": "12,34 €"
     },
     {
-      "appid": "37067b8b96a8416a905fe059989d2aef",
-      "namespace": "961f185110a942ffa7c56a6abdbe17b4",
-      "name": "Blind Date Plan",
-      "discount": 35,
-      "orig_cents": 1259,
-      "final_cents": 818,
-      "orig_price_str": "12,59 €",
-      "final_price_str": "8,18 €"
-    },
-    {
-      "appid": "b3d1afc54a98427f8c2bfe8145038292",
-      "namespace": "84379508bebb4c959c7193fa47c5154b",
-      "name": "Teacher Ximen Qing",
-      "discount": 35,
-      "orig_cents": 449,
-      "final_cents": 291,
-      "orig_price_str": "4,49 €",
-      "final_price_str": "2,91 €"
-    },
-    {
-      "appid": "0582d542bb6a4581af778d046485ecc0",
-      "namespace": "5a94d427238c47c98d57223d25c589d5",
-      "name": "Love in the books",
-      "discount": 35,
-      "orig_cents": 1169,
-      "final_cents": 759,
-      "orig_price_str": "11,69 €",
-      "final_price_str": "7,59 €"
-    },
-    {
       "appid": "66d272114a674327a410b99325b6bdd7",
       "namespace": "6d6f3f7c49484f37a4025b2c35fb5228",
       "name": "Monopoly: Star Wars™ Heroes vs. Villains",
@@ -1869,6 +1859,16 @@
       "final_cents": 5359,
       "orig_price_str": "79,99 €",
       "final_price_str": "53,59 €"
+    },
+    {
+      "appid": "87085ffb434c46afa60463396b1a4794",
+      "namespace": "a5b2e2249c8f4d059785a9adf91fc479",
+      "name": "Palworld",
+      "discount": 30,
+      "orig_cents": 2899,
+      "final_cents": 2029,
+      "orig_price_str": "28,99 €",
+      "final_price_str": "20,29 €"
     },
     {
       "appid": "8f773a29621d421389421250b4a9ab9e",
@@ -2219,6 +2219,16 @@
       "final_cents": 674,
       "orig_price_str": "8,99 €",
       "final_price_str": "6,74 €"
+    },
+    {
+      "appid": "d8cfc47227e0450bb0cf69d8f1bfaed7",
+      "namespace": "92193fa8f24f45ec8569acb322d32910",
+      "name": "Pro Basketball Manager 2027",
+      "discount": 25,
+      "orig_cents": 3499,
+      "final_cents": 2624,
+      "orig_price_str": "34,99 €",
+      "final_price_str": "26,24 €"
     },
     {
       "appid": "2aebe6512df54e0eb7009d51ff0dd2d1",
@@ -2661,16 +2671,6 @@
       "final_price_str": "7,19 €"
     },
     {
-      "appid": "59e6c81526eb46d4a502b9d69f7f4ed0",
-      "namespace": "1c5a6d6ac0d14005b140c0bc02cd6672",
-      "name": "Fell in love with coser 16",
-      "discount": 20,
-      "orig_cents": 1079,
-      "final_cents": 863,
-      "orig_price_str": "10,79 €",
-      "final_price_str": "8,63 €"
-    },
-    {
       "appid": "f5aad971b9b04f30b8762a65805a12dd",
       "namespace": "a336dc3d3c1c4f06bdbb8a0f4eab508f",
       "name": "Planet Zoo 2",
@@ -3001,5 +3001,5 @@
       "final_price_str": "15,29 €"
     }
   ],
-  "total": 1968
+  "total": 1967
 }

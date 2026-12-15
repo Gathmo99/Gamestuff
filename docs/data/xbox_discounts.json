@@ -11,14 +11,34 @@
       "gamepass": ""
     },
     {
-      "appid": "9NLSQ26HM4X5",
-      "name": "LEGO® Star Wars™: Die Skywalker Saga Galactic Edition",
+      "appid": "C3BVG9LGGV75",
+      "name": "METRO Exodus Gold Edition",
       "discount": 90,
-      "orig_cents": 7999,
-      "final_cents": 799,
-      "orig_price_str": "79,99 €",
-      "final_price_str": "7,99 €",
+      "orig_cents": 3999,
+      "final_cents": 399,
+      "orig_price_str": "39,99 €",
+      "final_price_str": "3,99 €",
       "gamepass": ""
+    },
+    {
+      "appid": "BPCL0TXCGJ1W",
+      "name": "Dying Light 2: Stay Human - Reloaded Edition",
+      "discount": 90,
+      "orig_cents": 6999,
+      "final_cents": 699,
+      "orig_price_str": "69,99 €",
+      "final_price_str": "6,99 €",
+      "gamepass": ""
+    },
+    {
+      "appid": "C3L4J3H7H12R",
+      "name": "Dead Island 2",
+      "discount": 90,
+      "orig_cents": 4999,
+      "final_cents": 499,
+      "orig_price_str": "49,99 €",
+      "final_price_str": "4,99 €",
+      "gamepass": "PC + Xbox"
     },
     {
       "appid": "C1TBTQBVJMFL",
@@ -31,73 +51,13 @@
       "gamepass": ""
     },
     {
-      "appid": "C3BVG9LGGV75",
-      "name": "METRO Exodus Gold Edition",
-      "discount": 90,
-      "orig_cents": 3999,
-      "final_cents": 399,
-      "orig_price_str": "39,99 €",
-      "final_price_str": "3,99 €",
-      "gamepass": ""
-    },
-    {
-      "appid": "9NM5W1TDNQZ3",
-      "name": "METRO Last Light Redux",
-      "discount": 90,
-      "orig_cents": 1999,
-      "final_cents": 199,
-      "orig_price_str": "19,99 €",
-      "final_price_str": "1,99 €",
-      "gamepass": ""
-    },
-    {
-      "appid": "9NPKFN7M233T",
-      "name": "Paket: Mortal Kombat 11 Ultimate + Injustice 2 Leg. Edition",
-      "discount": 90,
-      "orig_cents": 9999,
-      "final_cents": 999,
-      "orig_price_str": "99,99 €",
-      "final_price_str": "9,99 €",
-      "gamepass": ""
-    },
-    {
-      "appid": "9NP9F7WWKRP1",
-      "name": "FINAL FANTASY VII REBIRTH",
+      "appid": "C2HCDG7L1469",
+      "name": "BioShock: Legacy Collection",
       "discount": 85,
-      "orig_cents": 5999,
-      "final_cents": 899,
-      "orig_price_str": "59,99 €",
-      "final_price_str": "8,99 €",
-      "gamepass": ""
-    },
-    {
-      "appid": "9P83GXG3SMZM",
-      "name": "FINAL FANTASY VII REBIRTH Digital Deluxe Edition",
-      "discount": 85,
-      "orig_cents": 7999,
-      "final_cents": 1199,
-      "orig_price_str": "79,99 €",
-      "final_price_str": "11,99 €",
-      "gamepass": ""
-    },
-    {
-      "appid": "BXHMPV1JT9WH",
-      "name": "Saints Row The Third Remastered",
-      "discount": 85,
-      "orig_cents": 2999,
-      "final_cents": 449,
-      "orig_price_str": "29,99 €",
-      "final_price_str": "4,49 €",
-      "gamepass": ""
-    },
-    {
-      "appid": "C4H36B87SVL1",
-      "name": "Batman: Arkham Collection",
-      "discount": 85,
-      "orig_cents": 5999,
-      "final_cents": 899,
-      "orig_price_str": "59,99 €",
-      "final_price_str": "8,99 €",
+      "orig_cents": 4999,
+      "final_cents": 749,
+      "orig_price_str": "49,99 €",
+      "final_price_str": "7,49 €",
       "gamepass": ""
     },
     {
@@ -111,34 +71,24 @@
       "gamepass": ""
     },
     {
-      "appid": "C3QJ2Z8Q7HFR",
-      "name": "LEGO® Harry Potter™ Collection",
-      "discount": 80,
-      "orig_cents": 1999,
-      "final_cents": 399,
-      "orig_price_str": "19,99 €",
-      "final_price_str": "3,99 €",
+      "appid": "BXHMPV1JT9WH",
+      "name": "Saints Row The Third Remastered",
+      "discount": 85,
+      "orig_cents": 2999,
+      "final_cents": 449,
+      "orig_price_str": "29,99 €",
+      "final_price_str": "4,49 €",
       "gamepass": ""
     },
     {
-      "appid": "9NRQVQ7ZRM7Z",
-      "name": "FINAL FANTASY VII REMAKE INTERGRADE",
-      "discount": 80,
-      "orig_cents": 4999,
-      "final_cents": 999,
-      "orig_price_str": "49,99 €",
-      "final_price_str": "9,99 €",
-      "gamepass": "PC + Xbox"
-    },
-    {
-      "appid": "9MT8PTGVHX2P",
-      "name": "Halo: The Master Chief Collection",
-      "discount": 75,
-      "orig_cents": 3998,
-      "final_cents": 999,
-      "orig_price_str": "39,98 €",
-      "final_price_str": "9,99 €",
-      "gamepass": "PC + Xbox"
+      "appid": "9PJW26LZSH39",
+      "name": "Echoes of the End: Enhanced Edition",
+      "discount": 85,
+      "orig_cents": 3999,
+      "final_cents": 599,
+      "orig_price_str": "39,99 €",
+      "final_price_str": "5,99 €",
+      "gamepass": ""
     },
     {
       "appid": "BX3M8L83BBRW",
@@ -171,16 +121,6 @@
       "gamepass": ""
     },
     {
-      "appid": "9P9G5WX8C0VH",
-      "name": "Cyberpunk 2077: Ultimate Edition",
-      "discount": 60,
-      "orig_cents": 7999,
-      "final_cents": 3199,
-      "orig_price_str": "79,99 €",
-      "final_price_str": "31,99 €",
-      "gamepass": ""
-    },
-    {
       "appid": "9NWB32QGRKK5",
       "name": "EA SPORTS FC™ 27 Ultimate Edition XBOX One & XBOX Series X|S",
       "discount": 60,
@@ -188,6 +128,16 @@
       "final_cents": 4399,
       "orig_price_str": "109,99 €",
       "final_price_str": "43,99 €",
+      "gamepass": ""
+    },
+    {
+      "appid": "9P9G5WX8C0VH",
+      "name": "Cyberpunk 2077: Ultimate Edition",
+      "discount": 60,
+      "orig_cents": 7999,
+      "final_cents": 3199,
+      "orig_price_str": "79,99 €",
+      "final_price_str": "31,99 €",
       "gamepass": ""
     },
     {
@@ -211,23 +161,63 @@
       "gamepass": ""
     },
     {
-      "appid": "9NKX70BBCDRN",
-      "name": "Forza Horizon 5 Standard Edition",
+      "appid": "C1KX6KNB7XMM",
+      "name": "NARUTO SHIPPUDEN: Ultimate Ninja STORM 4",
       "discount": 60,
-      "orig_cents": 6999,
-      "final_cents": 2799,
-      "orig_price_str": "69,99 €",
-      "final_price_str": "27,99 €",
-      "gamepass": "PC + Xbox"
+      "orig_cents": 1999,
+      "final_cents": 799,
+      "orig_price_str": "19,99 €",
+      "final_price_str": "7,99 €",
+      "gamepass": ""
     },
     {
-      "appid": "9MX185VBDV0F",
-      "name": "Goat Simulator 3 – Baadlands: Furry Road",
+      "appid": "9NFJRH7WM33M",
+      "name": "EA SPORTS™ Madden NFL 27 Deluxe Edition",
+      "discount": 60,
+      "orig_cents": 10999,
+      "final_cents": 4399,
+      "orig_price_str": "109,99 €",
+      "final_price_str": "43,99 €",
+      "gamepass": ""
+    },
+    {
+      "appid": "9MWWH8WK2G98",
+      "name": "NHL 27 Deluxe Edition XBOX Series X|S",
+      "discount": 60,
+      "orig_cents": 10999,
+      "final_cents": 4399,
+      "orig_price_str": "109,99 €",
+      "final_price_str": "43,99 €",
+      "gamepass": ""
+    },
+    {
+      "appid": "9NKC1Z4Z92VN",
+      "name": "Grand Theft Auto Online",
+      "discount": 50,
+      "orig_cents": 1999,
+      "final_cents": 999,
+      "orig_price_str": "19,99 €",
+      "final_price_str": "9,99 €",
+      "gamepass": ""
+    },
+    {
+      "appid": "9NQB2BFDD88X",
+      "name": "UFC™ 6",
+      "discount": 50,
+      "orig_cents": 7999,
+      "final_cents": 3999,
+      "orig_price_str": "79,99 €",
+      "final_price_str": "39,99 €",
+      "gamepass": ""
+    },
+    {
+      "appid": "9N6D60SBZN05",
+      "name": "Phasmophobia (Spielvorschau)",
       "discount": 30,
-      "orig_cents": 1499,
-      "final_cents": 1049,
-      "orig_price_str": "14,99 €",
-      "final_price_str": "10,49 €",
+      "orig_cents": 1899,
+      "final_cents": 1329,
+      "orig_price_str": "18,99 €",
+      "final_price_str": "13,29 €",
       "gamepass": ""
     },
     {
@@ -241,15 +231,25 @@
       "gamepass": "PC + Xbox"
     },
     {
-      "appid": "9NMBDPRKK1XF",
-      "name": "Hela: of Mice & Magic",
-      "discount": 15,
-      "orig_cents": 2999,
-      "final_cents": 2549,
-      "orig_price_str": "29,99 €",
-      "final_price_str": "25,49 €",
-      "gamepass": "PC + Xbox"
+      "appid": "9NMT6XFN0LVD",
+      "name": "Monster Hunter Wilds",
+      "discount": 25,
+      "orig_cents": 3999,
+      "final_cents": 2999,
+      "orig_price_str": "39,99 €",
+      "final_price_str": "29,99 €",
+      "gamepass": ""
+    },
+    {
+      "appid": "9N12VDWGDH6R",
+      "name": "Age of Empires IV: Dynasties of the East",
+      "discount": 20,
+      "orig_cents": 1999,
+      "final_cents": 1599,
+      "orig_price_str": "19,99 €",
+      "final_price_str": "15,99 €",
+      "gamepass": ""
     }
   ],
-  "total": 917
+  "total": 1059
 }
