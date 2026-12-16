@@ -1,16 +1,6 @@
 {
   "items": [
     {
-      "appid": "7ef95475ee564f049ac83257aa015134",
-      "namespace": "132e09d2de2c44e890e5c44163f9e3ba",
-      "name": "Alp Muhafiz : Orkan",
-      "discount": 95,
-      "orig_cents": 1349,
-      "final_cents": 67,
-      "orig_price_str": "13,49 €",
-      "final_price_str": "0,67 €"
-    },
-    {
       "appid": "bdfa6e449c614ae8a5ffbabb2aac52bf",
       "namespace": "89d445a56a744535a52ff914d91a3e0e",
       "name": "Bunny Hopper",
@@ -39,16 +29,6 @@
       "final_cents": 8,
       "orig_price_str": "0,89 €",
       "final_price_str": "0,08 €"
-    },
-    {
-      "appid": "f1ba15700afd47f2a5ea34d66bd75dab",
-      "namespace": "4729cfcf22234b479e585838be75377c",
-      "name": "KPop Idols",
-      "discount": 90,
-      "orig_cents": 449,
-      "final_cents": 44,
-      "orig_price_str": "4,49 €",
-      "final_price_str": "0,44 €"
     },
     {
       "appid": "db1202a30c5541dd99cdf54c918a9348",
@@ -111,14 +91,24 @@
       "final_price_str": "0,48 €"
     },
     {
-      "appid": "7f6ea1fc80a94f029af93a4b0db1b480",
-      "namespace": "88db3163747e4d79a0d4e77bddfa9966",
-      "name": "Build Survivors",
+      "appid": "4af15e39891349bbbb28b818d9f05d80",
+      "namespace": "cc83388b9abd443db2ad00f0f0db1626",
+      "name": "Nightfare",
       "discount": 80,
-      "orig_cents": 539,
-      "final_cents": 107,
-      "orig_price_str": "5,39 €",
-      "final_price_str": "1,07 €"
+      "orig_cents": 449,
+      "final_cents": 89,
+      "orig_price_str": "4,49 €",
+      "final_price_str": "0,89 €"
+    },
+    {
+      "appid": "af4c34934afe4db0870b8a1d82dceb94",
+      "namespace": "9bd512d68e3143909842932ac45a4182",
+      "name": "BURIED STARS",
+      "discount": 80,
+      "orig_cents": 3399,
+      "final_cents": 679,
+      "orig_price_str": "33,99 €",
+      "final_price_str": "6,79 €"
     },
     {
       "appid": "feaae1aeb36049979d08f19115718c60",
@@ -159,36 +149,6 @@
       "final_cents": 99,
       "orig_price_str": "4,99 €",
       "final_price_str": "0,99 €"
-    },
-    {
-      "appid": "5fd1034cc9f848aebe6afe8d9b87d56e",
-      "namespace": "a6314d3557bb4402a2cf0d0c21bb4797",
-      "name": "Santas War on Christmas",
-      "discount": 80,
-      "orig_cents": 899,
-      "final_cents": 179,
-      "orig_price_str": "8,99 €",
-      "final_price_str": "1,79 €"
-    },
-    {
-      "appid": "a34ec08677e14b659891ff6fc5389b80",
-      "namespace": "1d69917e6cf545f483baf8fe6a0cc98b",
-      "name": "Backrooms Realms",
-      "discount": 75,
-      "orig_cents": 179,
-      "final_cents": 44,
-      "orig_price_str": "1,79 €",
-      "final_price_str": "0,44 €"
-    },
-    {
-      "appid": "50741ede260748e5a2de4a08a9137ee0",
-      "namespace": "09f2753aa5cb4a2b99a311a9711f2265",
-      "name": "Nextbot Hunter",
-      "discount": 75,
-      "orig_cents": 179,
-      "final_cents": 44,
-      "orig_price_str": "1,79 €",
-      "final_price_str": "0,44 €"
     },
     {
       "appid": "f72ac926b4a64d729d565377fe75e512",
@@ -421,6 +381,16 @@
       "final_price_str": "3,46 €"
     },
     {
+      "appid": "29278d06c8964176bc46a11aa30485b7",
+      "namespace": "58d09094992d4e869f2549f542779383",
+      "name": "The Night Shift",
+      "discount": 65,
+      "orig_cents": 449,
+      "final_cents": 157,
+      "orig_price_str": "4,49 €",
+      "final_price_str": "1,57 €"
+    },
+    {
       "appid": "e362235bcd7349f6bb6935b15ecad44a",
       "namespace": "d5e92d90431647c1afff1cde3a9462cf",
       "name": "Tour de France 2026",
@@ -509,6 +479,26 @@
       "final_cents": 503,
       "orig_price_str": "12,59 €",
       "final_price_str": "5,03 €"
+    },
+    {
+      "appid": "cdee71d3c2fb45eda38d9299f0e9650d",
+      "namespace": "d8c9fe16edfc483a83f91659f95b5617",
+      "name": "Katana Dragon",
+      "discount": 60,
+      "orig_cents": 899,
+      "final_cents": 359,
+      "orig_price_str": "8,99 €",
+      "final_price_str": "3,59 €"
+    },
+    {
+      "appid": "190db1f7c1d041b997eb01000fb5baf4",
+      "namespace": "4684202932724e268fa1a1cadadc2739",
+      "name": "Sengodai",
+      "discount": 60,
+      "orig_cents": 899,
+      "final_cents": 359,
+      "orig_price_str": "8,99 €",
+      "final_price_str": "3,59 €"
     },
     {
       "appid": "417bffc736f14015a50edb54ef9476a0",
@@ -731,6 +721,16 @@
       "final_price_str": "0,40 €"
     },
     {
+      "appid": "5e7015b65e174329a90b50fc90194224",
+      "namespace": "bd440f08d4d044dbad86cf12f273f744",
+      "name": "Krogger Skull Killer",
+      "discount": 55,
+      "orig_cents": 89,
+      "final_cents": 40,
+      "orig_price_str": "0,89 €",
+      "final_price_str": "0,40 €"
+    },
+    {
       "appid": "b681625321de4d7192242980bc747619",
       "namespace": "0062f9caeb7743f2b6f65c4b5a982e80",
       "name": "MISSION ETERNAL SOULS",
@@ -804,6 +804,16 @@
       "appid": "006a94e9395e42249c504fff33a9de30",
       "namespace": "7c003d7a76cc42279dd786ad672ab63c",
       "name": "Five Nights In The Mall",
+      "discount": 51,
+      "orig_cents": 89,
+      "final_cents": 44,
+      "orig_price_str": "0,89 €",
+      "final_price_str": "0,44 €"
+    },
+    {
+      "appid": "2db823f45cb54bb4befffa676ce7b10a",
+      "namespace": "9f0fa810ec4c4378af102f379810f1e8",
+      "name": "Animatronics Playtime",
       "discount": 51,
       "orig_cents": 89,
       "final_cents": 44,
@@ -901,6 +911,16 @@
       "final_price_str": "17,49 €"
     },
     {
+      "appid": "6290274d41844f50b3a7792661215203",
+      "namespace": "ba735fe6528048b7a4a748c174e40626",
+      "name": "You had a bad dream",
+      "discount": 50,
+      "orig_cents": 499,
+      "final_cents": 249,
+      "orig_price_str": "4,99 €",
+      "final_price_str": "2,49 €"
+    },
+    {
       "appid": "6e85f8dd5ddc4ac7ad69d368f66a44cf",
       "namespace": "319f1677d740472d8be87249591f68c9",
       "name": "Last Horizon",
@@ -929,6 +949,26 @@
       "final_cents": 179,
       "orig_price_str": "3,59 €",
       "final_price_str": "1,79 €"
+    },
+    {
+      "appid": "1b6255df54154a378a2cc6e2dcd8c57f",
+      "namespace": "3a81cfd17de2482aab62d8738d8ccabd",
+      "name": "LIFTED",
+      "discount": 50,
+      "orig_cents": 1169,
+      "final_cents": 584,
+      "orig_price_str": "11,69 €",
+      "final_price_str": "5,84 €"
+    },
+    {
+      "appid": "aa1488884739483090bb66f7d671a380",
+      "namespace": "03bf702ea29144bd917d3b76e1653b2e",
+      "name": "Restore Your Island",
+      "discount": 50,
+      "orig_cents": 1169,
+      "final_cents": 584,
+      "orig_price_str": "11,69 €",
+      "final_price_str": "5,84 €"
     },
     {
       "appid": "6d87cf7bc4044dee9bf2e39188e9b926",
@@ -1041,6 +1081,16 @@
       "final_price_str": "11,19 €"
     },
     {
+      "appid": "fabc80eda4af4edd9d34c040e1c457b9",
+      "namespace": "957a28bc8d3448a99f3efce9dabe15b3",
+      "name": "The Royal Writ",
+      "discount": 50,
+      "orig_cents": 1349,
+      "final_cents": 674,
+      "orig_price_str": "13,49 €",
+      "final_price_str": "6,74 €"
+    },
+    {
       "appid": "6baefed010a94dd086ea57db2fc690b4",
       "namespace": "f7f728847c664a3dbdbbcd096f202a98",
       "name": "Total Chaos",
@@ -1089,16 +1139,6 @@
       "final_cents": 1499,
       "orig_price_str": "29,99 €",
       "final_price_str": "14,99 €"
-    },
-    {
-      "appid": "85a3bae15c7a4f95b2175cbc51045f60",
-      "namespace": "342c8b6576eb4de5a74f9d175d86d188",
-      "name": "9 Kings",
-      "discount": 50,
-      "orig_cents": 1999,
-      "final_cents": 999,
-      "orig_price_str": "19,99 €",
-      "final_price_str": "9,99 €"
     },
     {
       "appid": "795d3f4dbb65443aad43c54b9223699d",
@@ -1201,36 +1241,6 @@
       "final_price_str": "13,49 €"
     },
     {
-      "appid": "0217210d0bbf4c6a881a308a8864f2f6",
-      "namespace": "2520ea601fa9492eb62175e8da179125",
-      "name": "Wall World 2",
-      "discount": 50,
-      "orig_cents": 1179,
-      "final_cents": 589,
-      "orig_price_str": "11,79 €",
-      "final_price_str": "5,89 €"
-    },
-    {
-      "appid": "50abbc2db9484afab762e9f98631228c",
-      "namespace": "1370d5c73fa4438da24c595ea3338456",
-      "name": "Heroes of Loot",
-      "discount": 50,
-      "orig_cents": 499,
-      "final_cents": 249,
-      "orig_price_str": "4,99 €",
-      "final_price_str": "2,49 €"
-    },
-    {
-      "appid": "3590022b6fe84339a2a611828c7a5313",
-      "namespace": "3d36ad7fbc724e97808d0aedd98213ef",
-      "name": "Project Motor Racing",
-      "discount": 50,
-      "orig_cents": 3999,
-      "final_cents": 1999,
-      "orig_price_str": "39,99 €",
-      "final_price_str": "19,99 €"
-    },
-    {
       "appid": "480bbebd13d8493191ac181dd7a78db7",
       "namespace": "bc736ece2ddb43eb9850842fd7eb8167",
       "name": "Bohnice - Within the Mind",
@@ -1311,6 +1321,16 @@
       "final_price_str": "39,89 €"
     },
     {
+      "appid": "57c43d89a8d8457ebeccdb7a2861f700",
+      "namespace": "7526de4b624e43ffa786b6c10ba84cf8",
+      "name": "KILLCACHE",
+      "discount": 40,
+      "orig_cents": 899,
+      "final_cents": 539,
+      "orig_price_str": "8,99 €",
+      "final_price_str": "5,39 €"
+    },
+    {
       "appid": "8e7ca6721b694a3fad3cb6dc3b5fd483",
       "namespace": "da05b86eadea486caa35e1f390505e42",
       "name": "Bunny Adventure: Golden Carrot",
@@ -1351,16 +1371,6 @@
       "final_price_str": "5,39 €"
     },
     {
-      "appid": "56a79e0e52df4875861aa0b20f9dd607",
-      "namespace": "6294bf2f6cc343feacf6da4000c89286",
-      "name": "Courtside Idle",
-      "discount": 40,
-      "orig_cents": 629,
-      "final_cents": 377,
-      "orig_price_str": "6,29 €",
-      "final_price_str": "3,77 €"
-    },
-    {
       "appid": "4838b02307224200a2c3030297762837",
       "namespace": "45e9da91e9f84bb2abebc79851be0c94",
       "name": "Anvil Life",
@@ -1369,26 +1379,6 @@
       "final_cents": 269,
       "orig_price_str": "4,49 €",
       "final_price_str": "2,69 €"
-    },
-    {
-      "appid": "120a513d513c499ba2800c1fe5175f94",
-      "namespace": "0c94ba576c16471ebc87f9a969909b27",
-      "name": "War Of The Twelve",
-      "discount": 40,
-      "orig_cents": 899,
-      "final_cents": 539,
-      "orig_price_str": "8,99 €",
-      "final_price_str": "5,39 €"
-    },
-    {
-      "appid": "dd344f080cd44686a4c8710c14759918",
-      "namespace": "4a6271d84e5d46c1bc5ddb295f367cf4",
-      "name": "Ohne Fleiß kein Preis",
-      "discount": 40,
-      "orig_cents": 359,
-      "final_cents": 215,
-      "orig_price_str": "3,59 €",
-      "final_price_str": "2,15 €"
     },
     {
       "appid": "fced2e8290f249e581b435b6e964e0cb",
@@ -1561,16 +1551,6 @@
       "final_price_str": "11,99 €"
     },
     {
-      "appid": "3c209ff03c5948bca214bef1b4824739",
-      "namespace": "834b96cd3a6a41c0a6168f1bf8df3cc0",
-      "name": "Gray Zone Warfare",
-      "discount": 35,
-      "orig_cents": 3999,
-      "final_cents": 2599,
-      "orig_price_str": "39,99 €",
-      "final_price_str": "25,99 €"
-    },
-    {
       "appid": "f4155d5a217545239e7ec95248aea7aa",
       "namespace": "151ce8ede0d148f2bf2b868f1c25fac0",
       "name": "Beyond These Stars",
@@ -1669,6 +1649,16 @@
       "final_cents": 1949,
       "orig_price_str": "29,99 €",
       "final_price_str": "19,49 €"
+    },
+    {
+      "appid": "3eb434af4f4241d5bd5c5b9c16d94243",
+      "namespace": "3f38dd4921ff44279179b52220f62544",
+      "name": "Day Trade Coach",
+      "discount": 35,
+      "orig_cents": 1349,
+      "final_cents": 876,
+      "orig_price_str": "13,49 €",
+      "final_price_str": "8,76 €"
     },
     {
       "appid": "eb43c977863043d9b980acc0904f804a",
@@ -1869,6 +1859,16 @@
       "final_cents": 2029,
       "orig_price_str": "28,99 €",
       "final_price_str": "20,29 €"
+    },
+    {
+      "appid": "ea30f4a1c6db4383be6cdf6ce768203a",
+      "namespace": "9b3a8a4a0ef04313970db8ec82fddbca",
+      "name": "Hazard Levels",
+      "discount": 30,
+      "orig_cents": 1169,
+      "final_cents": 818,
+      "orig_price_str": "11,69 €",
+      "final_price_str": "8,18 €"
     },
     {
       "appid": "8f773a29621d421389421250b4a9ab9e",
@@ -2171,26 +2171,6 @@
       "final_price_str": "12,59 €"
     },
     {
-      "appid": "f00128eaf1e74447bdf1a44b3c5b9791",
-      "namespace": "6bd2467cefea45f086ceec4c9d90d9bd",
-      "name": "Gnomes Garden 9: Lifeseeds Collector's Edition",
-      "discount": 30,
-      "orig_cents": 1349,
-      "final_cents": 944,
-      "orig_price_str": "13,49 €",
-      "final_price_str": "9,44 €"
-    },
-    {
-      "appid": "6439a8599dac44758fde21fd1c82d2da",
-      "namespace": "8a33f32648d348178b68c12acf1438c3",
-      "name": "Clicker Kingdom",
-      "discount": 30,
-      "orig_cents": 449,
-      "final_cents": 314,
-      "orig_price_str": "4,49 €",
-      "final_price_str": "3,14 €"
-    },
-    {
       "appid": "27f93065239441328e13f8c8dcac6a39",
       "namespace": "67a4b221335e49988ddddf265f5521bf",
       "name": "PALGRAP - Discover Quantum",
@@ -2329,6 +2309,16 @@
       "final_cents": 404,
       "orig_price_str": "5,39 €",
       "final_price_str": "4,04 €"
+    },
+    {
+      "appid": "e210137010294d2c89366345040d245c",
+      "namespace": "a6b874a0dbd14c76947ea0c6a52e4d61",
+      "name": "Trivia Murder Party 3",
+      "discount": 25,
+      "orig_cents": 1349,
+      "final_cents": 1011,
+      "orig_price_str": "13,49 €",
+      "final_price_str": "10,11 €"
     },
     {
       "appid": "6f30193ac6e243d480efb13bbe37f99b",
@@ -2551,6 +2541,16 @@
       "final_price_str": "6,47 €"
     },
     {
+      "appid": "c5ca6b0144414889a38b40aa5c083bda",
+      "namespace": "83bb13d539e34f27a46d8ba7b21d6ea0",
+      "name": "Global Conflict Simulator",
+      "discount": 20,
+      "orig_cents": 1799,
+      "final_cents": 1439,
+      "orig_price_str": "17,99 €",
+      "final_price_str": "14,39 €"
+    },
+    {
       "appid": "e535682f38424157a69f2a7e4e6019ba",
       "namespace": "d1233a581e9c48a68cc54f9c7d6c10b0",
       "name": "Boom and Bust: A Minister's Dilemma",
@@ -2669,6 +2669,16 @@
       "final_cents": 719,
       "orig_price_str": "8,99 €",
       "final_price_str": "7,19 €"
+    },
+    {
+      "appid": "cf268bbbcb06456bab594acbf56a73e1",
+      "namespace": "1b479123a8af4212bf5128c4d43433a5",
+      "name": "Thank You Bus Driver",
+      "discount": 20,
+      "orig_cents": 449,
+      "final_cents": 359,
+      "orig_price_str": "4,49 €",
+      "final_price_str": "3,59 €"
     },
     {
       "appid": "f5aad971b9b04f30b8762a65805a12dd",
@@ -2981,16 +2991,6 @@
       "final_price_str": "15,99 €"
     },
     {
-      "appid": "1a6f5f8319b143fbb6b86ae3afbadbc4",
-      "namespace": "594da186bb284333bf24478a4af5caa1",
-      "name": "Hela: Of Mice & Magic",
-      "discount": 15,
-      "orig_cents": 2999,
-      "final_cents": 2549,
-      "orig_price_str": "29,99 €",
-      "final_price_str": "25,49 €"
-    },
-    {
       "appid": "7f8c172f51e143228f5aa0a22cadf3db",
       "namespace": "96920e82b1ae49f78457f9337b19ec39",
       "name": "Simulators with Shotguns",
@@ -3001,5 +3001,5 @@
       "final_price_str": "15,29 €"
     }
   ],
-  "total": 1967
+  "total": 1995
 }

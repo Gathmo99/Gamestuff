@@ -239,17 +239,7 @@
       "orig_price_str": "39,99 €",
       "final_price_str": "29,99 €",
       "gamepass": ""
-    },
-    {
-      "appid": "9N12VDWGDH6R",
-      "name": "Age of Empires IV: Dynasties of the East",
-      "discount": 20,
-      "orig_cents": 1999,
-      "final_cents": 1599,
-      "orig_price_str": "19,99 €",
-      "final_price_str": "15,99 €",
-      "gamepass": ""
     }
   ],
-  "total": 1059
+  "total": 903
 }
