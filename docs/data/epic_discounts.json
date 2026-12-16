@@ -351,16 +351,6 @@
       "final_price_str": "1,77 €"
     },
     {
-      "appid": "549ee172f61047a581239d0ddbed8337",
-      "namespace": "26e816a28d56493088348af11906671a",
-      "name": "Safety First!",
-      "discount": 67,
-      "orig_cents": 299,
-      "final_cents": 98,
-      "orig_price_str": "2,99 €",
-      "final_price_str": "0,98 €"
-    },
-    {
       "appid": "6384b3afb73f42da9ebd8d4d47baaf89",
       "namespace": "de3e7441078e44d0ad4d23fb8ca48af4",
       "name": "Case Unknown: The Complete Files",
@@ -679,16 +669,6 @@
       "final_cents": 199,
       "orig_price_str": "4,99 €",
       "final_price_str": "1,99 €"
-    },
-    {
-      "appid": "445dd881a8504f0c8aa8a909aac465db",
-      "namespace": "886cd782adaa4ad6864ea8f603c3e19e",
-      "name": "Space Grunts",
-      "discount": 60,
-      "orig_cents": 999,
-      "final_cents": 399,
-      "orig_price_str": "9,99 €",
-      "final_price_str": "3,99 €"
     },
     {
       "appid": "619fbc76e6e048e094f27068c262604c",
@@ -1179,6 +1159,26 @@
       "final_cents": 449,
       "orig_price_str": "8,99 €",
       "final_price_str": "4,49 €"
+    },
+    {
+      "appid": "75be81396da44701a7d94ba8c15a7b17",
+      "namespace": "af2b0a179fcb4902a571a4c82129f303",
+      "name": "Die Sims™ 2 Legacy Collection",
+      "discount": 50,
+      "orig_cents": 2999,
+      "final_cents": 1499,
+      "orig_price_str": "29,99 €",
+      "final_price_str": "14,99 €"
+    },
+    {
+      "appid": "08935419b5c5423b89fbabb90856ed59",
+      "namespace": "95ad78931c3b4a818dcefebdfd6f70cc",
+      "name": "Die Sims™: Legacy Collection",
+      "discount": 50,
+      "orig_cents": 1999,
+      "final_cents": 999,
+      "orig_price_str": "19,99 €",
+      "final_price_str": "9,99 €"
     },
     {
       "appid": "b0ac2a69ad114582acf4bae232558576",
@@ -1769,16 +1769,6 @@
       "final_cents": 1979,
       "orig_price_str": "29,99 €",
       "final_price_str": "19,79 €"
-    },
-    {
-      "appid": "8a290aa51a914c56bb463a171a24d02f",
-      "namespace": "033b4e36509a4e9cb32406e341534f52",
-      "name": "Cloudheim",
-      "discount": 34,
-      "orig_cents": 2699,
-      "final_cents": 1781,
-      "orig_price_str": "26,99 €",
-      "final_price_str": "17,81 €"
     },
     {
       "appid": "6a9ad0e61f844bf69069161e9fa66831",
@@ -2999,7 +2989,17 @@
       "final_cents": 1529,
       "orig_price_str": "17,99 €",
       "final_price_str": "15,29 €"
+    },
+    {
+      "appid": "df904513cd3d43a29fd377f8b8938b97",
+      "namespace": "7e3ccee3448d4d6c981529e3909cfa81",
+      "name": "Heroes of the Forgotten Land",
+      "discount": 15,
+      "orig_cents": 349,
+      "final_cents": 296,
+      "orig_price_str": "3,49 €",
+      "final_price_str": "2,96 €"
     }
   ],
-  "total": 2002
+  "total": 2025
 }
