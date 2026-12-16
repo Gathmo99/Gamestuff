@@ -231,16 +231,6 @@
       "final_price_str": "4,49 €"
     },
     {
-      "appid": "b917d5802dd8407fbee1e5cdea1d0698",
-      "namespace": "ec36eca1c206428c8a6c7f52ae2bd9b7",
-      "name": "Viewfinder",
-      "discount": 75,
-      "orig_cents": 2499,
-      "final_cents": 624,
-      "orig_price_str": "24,99 €",
-      "final_price_str": "6,24 €"
-    },
-    {
       "appid": "ebbd4d0fde70421792945fc771f72498",
       "namespace": "62a0b025cd2b422ea7d97b7adf2ef7a5",
       "name": "Service Please",
@@ -419,16 +409,6 @@
       "final_cents": 1399,
       "orig_price_str": "39,99 €",
       "final_price_str": "13,99 €"
-    },
-    {
-      "appid": "231e8f6d250a453f9c44c0adf3a34656",
-      "namespace": "c5f6069e7dd644dab009294f0fddc7a7",
-      "name": "We Were Here Together",
-      "discount": 62,
-      "orig_cents": 1169,
-      "final_cents": 444,
-      "orig_price_str": "11,69 €",
-      "final_price_str": "4,44 €"
     },
     {
       "appid": "66ef53bf015f486a89573e2f627feedc",
@@ -839,6 +819,16 @@
       "final_cents": 44,
       "orig_price_str": "0,89 €",
       "final_price_str": "0,44 €"
+    },
+    {
+      "appid": "80bac38803ca476182b83ce00c7d4494",
+      "namespace": "fe1ecf10290d4219806910b881dda046",
+      "name": "The Bibik's Kart",
+      "discount": 50,
+      "orig_cents": 899,
+      "final_cents": 449,
+      "orig_price_str": "8,99 €",
+      "final_price_str": "4,49 €"
     },
     {
       "appid": "990b5bc41b234cb886b41962f5e00d93",
@@ -1321,6 +1311,16 @@
       "final_price_str": "39,89 €"
     },
     {
+      "appid": "00b40d084f4342748429ad0c2f43a9bf",
+      "namespace": "8a16c0bdcde04b3ca625b5d067e5e40f",
+      "name": "Chess Kingdom",
+      "discount": 40,
+      "orig_cents": 499,
+      "final_cents": 299,
+      "orig_price_str": "4,99 €",
+      "final_price_str": "2,99 €"
+    },
+    {
       "appid": "57c43d89a8d8457ebeccdb7a2861f700",
       "namespace": "7526de4b624e43ffa786b6c10ba84cf8",
       "name": "KILLCACHE",
@@ -1529,26 +1529,6 @@
       "final_cents": 1343,
       "orig_price_str": "22,39 €",
       "final_price_str": "13,43 €"
-    },
-    {
-      "appid": "ed6f28ab949548b58656daed9ce13e77",
-      "namespace": "7802de5b8074433f9eebca6868c89d16",
-      "name": "BROK: The Brawl Bar",
-      "discount": 40,
-      "orig_cents": 899,
-      "final_cents": 539,
-      "orig_price_str": "8,99 €",
-      "final_price_str": "5,39 €"
-    },
-    {
-      "appid": "db23532054d740b69050a0a253c916f6",
-      "namespace": "0ea7eefdd7eb470a8ec78c5f3bb28999",
-      "name": "Shrine's Legacy",
-      "discount": 40,
-      "orig_cents": 1999,
-      "final_cents": 1199,
-      "orig_price_str": "19,99 €",
-      "final_price_str": "11,99 €"
     },
     {
       "appid": "f4155d5a217545239e7ec95248aea7aa",
@@ -2321,6 +2301,16 @@
       "final_price_str": "10,11 €"
     },
     {
+      "appid": "697e10728b8d442da997f4f562e2bf31",
+      "namespace": "a07b9f4519464d1b92b620320e37138b",
+      "name": "Gallipoli",
+      "discount": 25,
+      "orig_cents": 2999,
+      "final_cents": 2249,
+      "orig_price_str": "29,99 €",
+      "final_price_str": "22,49 €"
+    },
+    {
       "appid": "6f30193ac6e243d480efb13bbe37f99b",
       "namespace": "7cf055894d4548e0838051e8ba946e51",
       "name": "Corsair Cove",
@@ -2359,6 +2349,16 @@
       "final_cents": 4499,
       "orig_price_str": "59,99 €",
       "final_price_str": "44,99 €"
+    },
+    {
+      "appid": "06bbe0fa848f487db742f3e202ed8917",
+      "namespace": "a8c581c354ba48a4a4a09541b8bde963",
+      "name": "FIRE: The First Dreamer",
+      "discount": 25,
+      "orig_cents": 1799,
+      "final_cents": 1349,
+      "orig_price_str": "17,99 €",
+      "final_price_str": "13,49 €"
     },
     {
       "appid": "690c253e4a6b43f2bd39d07a5e5dce1a",
@@ -3001,5 +3001,5 @@
       "final_price_str": "15,29 €"
     }
   ],
-  "total": 1995
+  "total": 2002
 }
