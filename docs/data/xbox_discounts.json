@@ -1,26 +1,6 @@
 {
   "items": [
     {
-      "appid": "9PG7MTR0MVP9",
-      "name": "Tomb Raider: Definitive Survivor Trilogy",
-      "discount": 90,
-      "orig_cents": 4999,
-      "final_cents": 499,
-      "orig_price_str": "49,99 €",
-      "final_price_str": "4,99 €",
-      "gamepass": ""
-    },
-    {
-      "appid": "C3BVG9LGGV75",
-      "name": "METRO Exodus Gold Edition",
-      "discount": 90,
-      "orig_cents": 3999,
-      "final_cents": 399,
-      "orig_price_str": "39,99 €",
-      "final_price_str": "3,99 €",
-      "gamepass": ""
-    },
-    {
       "appid": "BPCL0TXCGJ1W",
       "name": "Dying Light 2: Stay Human - Reloaded Edition",
       "discount": 90,
@@ -41,23 +21,33 @@
       "gamepass": "PC + Xbox"
     },
     {
-      "appid": "C1TBTQBVJMFL",
-      "name": "METRO Exodus",
-      "discount": 90,
-      "orig_cents": 2999,
-      "final_cents": 299,
-      "orig_price_str": "29,99 €",
-      "final_price_str": "2,99 €",
+      "appid": "C3BVG9LGGV75",
+      "name": "METRO Exodus Gold Edition",
+      "discount": 85,
+      "orig_cents": 3999,
+      "final_cents": 599,
+      "orig_price_str": "39,99 €",
+      "final_price_str": "5,99 €",
       "gamepass": ""
     },
     {
-      "appid": "C2HCDG7L1469",
-      "name": "BioShock: Legacy Collection",
+      "appid": "9PJW26LZSH39",
+      "name": "Echoes of the End: Enhanced Edition",
       "discount": 85,
+      "orig_cents": 3999,
+      "final_cents": 599,
+      "orig_price_str": "39,99 €",
+      "final_price_str": "5,99 €",
+      "gamepass": ""
+    },
+    {
+      "appid": "9PG7MTR0MVP9",
+      "name": "Tomb Raider: Definitive Survivor Trilogy",
+      "discount": 80,
       "orig_cents": 4999,
-      "final_cents": 749,
+      "final_cents": 999,
       "orig_price_str": "49,99 €",
-      "final_price_str": "7,49 €",
+      "final_price_str": "9,99 €",
       "gamepass": ""
     },
     {
@@ -141,16 +131,6 @@
       "gamepass": ""
     },
     {
-      "appid": "C1KX6KNB7XMM",
-      "name": "NARUTO SHIPPUDEN: Ultimate Ninja STORM 4",
-      "discount": 60,
-      "orig_cents": 1999,
-      "final_cents": 799,
-      "orig_price_str": "19,99 €",
-      "final_price_str": "7,99 €",
-      "gamepass": ""
-    },
-    {
       "appid": "9NFJRH7WM33M",
       "name": "EA SPORTS™ Madden NFL 27 Deluxe Edition",
       "discount": 60,
@@ -161,13 +141,13 @@
       "gamepass": ""
     },
     {
-      "appid": "9NKC1Z4Z92VN",
-      "name": "Grand Theft Auto Online",
-      "discount": 50,
-      "orig_cents": 1999,
-      "final_cents": 999,
-      "orig_price_str": "19,99 €",
-      "final_price_str": "9,99 €",
+      "appid": "9MWWH8WK2G98",
+      "name": "NHL 27 Deluxe Edition XBOX Series X|S",
+      "discount": 60,
+      "orig_cents": 10999,
+      "final_cents": 4399,
+      "orig_price_str": "109,99 €",
+      "final_price_str": "43,99 €",
       "gamepass": ""
     },
     {
@@ -181,6 +161,16 @@
       "gamepass": ""
     },
     {
+      "appid": "9P8RQH67TTT1",
+      "name": "Grand Theft Auto V (Xbox One & Xbox Series X|S)",
+      "discount": 50,
+      "orig_cents": 3999,
+      "final_cents": 1999,
+      "orig_price_str": "39,99 €",
+      "final_price_str": "19,99 €",
+      "gamepass": ""
+    },
+    {
       "appid": "9P36PB4N42GW",
       "name": "Call of Duty®: Modern Warfare® 4",
       "discount": 30,
@@ -188,6 +178,16 @@
       "final_cents": 5599,
       "orig_price_str": "79,99 €",
       "final_price_str": "55,99 €",
+      "gamepass": ""
+    },
+    {
+      "appid": "9N6D60SBZN05",
+      "name": "Phasmophobia (Spielvorschau)",
+      "discount": 30,
+      "orig_cents": 1899,
+      "final_cents": 1329,
+      "orig_price_str": "18,99 €",
+      "final_price_str": "13,29 €",
       "gamepass": ""
     },
     {
@@ -241,5 +241,5 @@
       "gamepass": ""
     }
   ],
-  "total": 3977
+  "total": 3731
 }

@@ -1771,6 +1771,16 @@
       "final_price_str": "19,79 €"
     },
     {
+      "appid": "8a290aa51a914c56bb463a171a24d02f",
+      "namespace": "033b4e36509a4e9cb32406e341534f52",
+      "name": "Cloudheim",
+      "discount": 34,
+      "orig_cents": 2699,
+      "final_cents": 1781,
+      "orig_price_str": "26,99 €",
+      "final_price_str": "17,81 €"
+    },
+    {
       "appid": "6a9ad0e61f844bf69069161e9fa66831",
       "namespace": "bfbcd0620b234d838b6b7ec2a099903e",
       "name": "Cricket Club President",
@@ -2989,16 +2999,6 @@
       "final_cents": 1529,
       "orig_price_str": "17,99 €",
       "final_price_str": "15,29 €"
-    },
-    {
-      "appid": "df904513cd3d43a29fd377f8b8938b97",
-      "namespace": "7e3ccee3448d4d6c981529e3909cfa81",
-      "name": "Heroes of the Forgotten Land",
-      "discount": 15,
-      "orig_cents": 349,
-      "final_cents": 296,
-      "orig_price_str": "3,49 €",
-      "final_price_str": "2,96 €"
     }
   ],
   "total": 2027
