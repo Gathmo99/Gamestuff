@@ -11,16 +11,6 @@
       "final_price_str": "0,76 €"
     },
     {
-      "appid": "2995505b91094de6bc91c8ceceb936bc",
-      "namespace": "c3228988620e44fcad49451656a3f5de",
-      "name": "Swords Fantasy: Battlefield",
-      "discount": 94,
-      "orig_cents": 1349,
-      "final_cents": 80,
-      "orig_price_str": "13,49 €",
-      "final_price_str": "0,80 €"
-    },
-    {
       "appid": "843cbe6a2b6a448c8b62f2f4dca06daf",
       "namespace": "4226a003e0f7413081c2f2dfb13a27c1",
       "name": "sqwrk",
@@ -39,6 +29,16 @@
       "final_cents": 179,
       "orig_price_str": "17,99 €",
       "final_price_str": "1,79 €"
+    },
+    {
+      "appid": "e886019a702a4211b2522def68f527eb",
+      "namespace": "312174cf57134898a8f751921430d765",
+      "name": "SOS OPS!",
+      "discount": 90,
+      "orig_cents": 449,
+      "final_cents": 44,
+      "orig_price_str": "4,49 €",
+      "final_price_str": "0,44 €"
     },
     {
       "appid": "9da459f7c3984877bd5a12bdc3b6b3af",
@@ -331,16 +331,6 @@
       "final_price_str": "11,99 €"
     },
     {
-      "appid": "2f17f4b7d77e483695acd7729cd16993",
-      "namespace": "6131aba06aa54ebd8ff8c210de707ce5",
-      "name": "PROPHUNT",
-      "discount": 70,
-      "orig_cents": 969,
-      "final_cents": 290,
-      "orig_price_str": "9,69 €",
-      "final_price_str": "2,90 €"
-    },
-    {
       "appid": "6a4c0140a6db4478a236a8a2b84f4ca2",
       "namespace": "c42cbaaf382d49f1aa5a6f75085b87b8",
       "name": "WORTSUCHE AUF DEUTSCH",
@@ -439,6 +429,16 @@
       "final_cents": 2799,
       "orig_price_str": "69,99 €",
       "final_price_str": "27,99 €"
+    },
+    {
+      "appid": "356ff57fd07a437bb0316e5262a21bfa",
+      "namespace": "fa8c3620ba97457c9d5e204449947750",
+      "name": "THE GENERAL SAGA",
+      "discount": 60,
+      "orig_cents": 982,
+      "final_cents": 392,
+      "orig_price_str": "9,82 €",
+      "final_price_str": "3,92 €"
     },
     {
       "appid": "9669bdf92baf4402b50ff34d4bfed66b",
@@ -661,16 +661,6 @@
       "final_price_str": "4,67 €"
     },
     {
-      "appid": "ba0cf8ad3ab646f9b7e690e1ee57f3ea",
-      "namespace": "f9c8275639794b62a3ef63e0d7903a02",
-      "name": "Sir Questionnaire",
-      "discount": 60,
-      "orig_cents": 499,
-      "final_cents": 199,
-      "orig_price_str": "4,99 €",
-      "final_price_str": "1,99 €"
-    },
-    {
       "appid": "619fbc76e6e048e094f27068c262604c",
       "namespace": "0c21508a6aff429dbd3322db00805b28",
       "name": "Terminal Mission",
@@ -729,26 +719,6 @@
       "final_cents": 899,
       "orig_price_str": "19,99 €",
       "final_price_str": "8,99 €"
-    },
-    {
-      "appid": "fb86769d4908427986ca9f7d94b581c2",
-      "namespace": "dfe95c9009f548b0b167b3d65cc91979",
-      "name": "OTXO",
-      "discount": 55,
-      "orig_cents": 1349,
-      "final_cents": 607,
-      "orig_price_str": "13,49 €",
-      "final_price_str": "6,07 €"
-    },
-    {
-      "appid": "a6e25c6390bf4b3aa0c78e3c8b24023d",
-      "namespace": "8d8f8c68d1fe44b8a62df38dd239c2a0",
-      "name": "Tiny Terry's Turbo Trip",
-      "discount": 55,
-      "orig_cents": 1619,
-      "final_cents": 728,
-      "orig_price_str": "16,19 €",
-      "final_price_str": "7,28 €"
     },
     {
       "appid": "78a59785693c45fe8fb20dc09c7c1cf4",
@@ -1041,16 +1011,6 @@
       "final_price_str": "2,24 €"
     },
     {
-      "appid": "5f5c2202b2d34721a6d236c85fc515f2",
-      "namespace": "4774311bd2724f6cba218090760f52e6",
-      "name": "Arcadia Fallen",
-      "discount": 50,
-      "orig_cents": 2239,
-      "final_cents": 1119,
-      "orig_price_str": "22,39 €",
-      "final_price_str": "11,19 €"
-    },
-    {
       "appid": "fabc80eda4af4edd9d34c040e1c457b9",
       "namespace": "957a28bc8d3448a99f3efce9dabe15b3",
       "name": "The Royal Writ",
@@ -1191,46 +1151,6 @@
       "final_price_str": "12,49 €"
     },
     {
-      "appid": "688cde7a7298459da4ac3736ae4e9968",
-      "namespace": "bc92b04c050a4b15b6a989747964207d",
-      "name": "ENDLESS Legend™ 2",
-      "discount": 50,
-      "orig_cents": 4999,
-      "final_cents": 2499,
-      "orig_price_str": "49,99 €",
-      "final_price_str": "24,99 €"
-    },
-    {
-      "appid": "98bfe1fcfbfc4ae781aab269ae3ff805",
-      "namespace": "08b5a9f64e414b68b965e864dbbae689",
-      "name": "A Game about Digging a Hole",
-      "discount": 50,
-      "orig_cents": 499,
-      "final_cents": 249,
-      "orig_price_str": "4,99 €",
-      "final_price_str": "2,49 €"
-    },
-    {
-      "appid": "e0722b6bd70643c09e889f6de1786d4c",
-      "namespace": "195babba4ee143cab291ed109668d10d",
-      "name": "Space Grunts 2",
-      "discount": 50,
-      "orig_cents": 999,
-      "final_cents": 499,
-      "orig_price_str": "9,99 €",
-      "final_price_str": "4,99 €"
-    },
-    {
-      "appid": "350a60ca86394b79866246dd10073520",
-      "namespace": "cfa7e897dac9476088da985e69a6815d",
-      "name": "Blood: Refreshed Supply",
-      "discount": 50,
-      "orig_cents": 2699,
-      "final_cents": 1349,
-      "orig_price_str": "26,99 €",
-      "final_price_str": "13,49 €"
-    },
-    {
       "appid": "480bbebd13d8493191ac181dd7a78db7",
       "namespace": "bc736ece2ddb43eb9850842fd7eb8167",
       "name": "Bohnice - Within the Mind",
@@ -1279,6 +1199,16 @@
       "final_cents": 1869,
       "orig_price_str": "33,99 €",
       "final_price_str": "18,69 €"
+    },
+    {
+      "appid": "444bdda719ca4f0788ae900ec468fc8b",
+      "namespace": "d20e3f9e78404dbd9ed96ff4c8a5886e",
+      "name": "The teacher fell in love with me 2",
+      "discount": 45,
+      "orig_cents": 809,
+      "final_cents": 444,
+      "orig_price_str": "8,09 €",
+      "final_price_str": "4,44 €"
     },
     {
       "appid": "f23ea0199b5642a0b54b8145f49f5757",
@@ -1601,6 +1531,16 @@
       "final_price_str": "25,99 €"
     },
     {
+      "appid": "af0bac92ab4c4c0f9ed6b36025916ded",
+      "namespace": "095f6c7801d14240b31e732cc3e87008",
+      "name": "Fell in love with coser 15",
+      "discount": 35,
+      "orig_cents": 359,
+      "final_cents": 233,
+      "orig_price_str": "3,59 €",
+      "final_price_str": "2,33 €"
+    },
+    {
       "appid": "439c8da488ff4d7288558f000b532659",
       "namespace": "144f5a0a7b55497eb327f2a90ccf0a15",
       "name": "Stocking Angel",
@@ -1771,16 +1711,6 @@
       "final_price_str": "19,79 €"
     },
     {
-      "appid": "8a290aa51a914c56bb463a171a24d02f",
-      "namespace": "033b4e36509a4e9cb32406e341534f52",
-      "name": "Cloudheim",
-      "discount": 34,
-      "orig_cents": 2699,
-      "final_cents": 1781,
-      "orig_price_str": "26,99 €",
-      "final_price_str": "17,81 €"
-    },
-    {
       "appid": "6a9ad0e61f844bf69069161e9fa66831",
       "namespace": "bfbcd0620b234d838b6b7ec2a099903e",
       "name": "Cricket Club President",
@@ -1881,6 +1811,16 @@
       "final_price_str": "34,99 €"
     },
     {
+      "appid": "7ca4c5a1bdde4cdd99e0fa10436d78fa",
+      "namespace": "2d0d6bb44c5942bab13e10f779e67437",
+      "name": "Bluey's Happy Snaps",
+      "discount": 30,
+      "orig_cents": 3999,
+      "final_cents": 2799,
+      "orig_price_str": "39,99 €",
+      "final_price_str": "27,99 €"
+    },
+    {
       "appid": "af6b823b8698465f9aedc3bddf2e8686",
       "namespace": "bfb80547289b477193ce3b14d83cd292",
       "name": "TerraScape",
@@ -1909,6 +1849,16 @@
       "final_cents": 1049,
       "orig_price_str": "14,99 €",
       "final_price_str": "10,49 €"
+    },
+    {
+      "appid": "00039fa9904c429abd22fc0853be5f91",
+      "namespace": "4083178e557a456c9f9967f566e34b94",
+      "name": "The teacher fell in love with me 3",
+      "discount": 30,
+      "orig_cents": 1079,
+      "final_cents": 755,
+      "orig_price_str": "10,79 €",
+      "final_price_str": "7,55 €"
     },
     {
       "appid": "d3989583b334498aa6b96f49bc638194",
@@ -2179,6 +2129,16 @@
       "final_cents": 674,
       "orig_price_str": "8,99 €",
       "final_price_str": "6,74 €"
+    },
+    {
+      "appid": "9d0a41900b7d4aedbec88e2a316de128",
+      "namespace": "85405d828d144cd18499530040ca481c",
+      "name": "Unicorn Academy: Island of Magic",
+      "discount": 25,
+      "orig_cents": 3999,
+      "final_cents": 2999,
+      "orig_price_str": "39,99 €",
+      "final_price_str": "29,99 €"
     },
     {
       "appid": "d8cfc47227e0450bb0cf69d8f1bfaed7",
@@ -2581,6 +2541,16 @@
       "final_price_str": "2,15 €"
     },
     {
+      "appid": "d644efb103114da1a6962b48473be95c",
+      "namespace": "d1b28a84b94e437d81a47e443bad3bc4",
+      "name": "Football Manager 27",
+      "discount": 20,
+      "orig_cents": 5999,
+      "final_cents": 4799,
+      "orig_price_str": "59,99 €",
+      "final_price_str": "47,99 €"
+    },
+    {
       "appid": "8faec29aa3d64e0b8574cf0baa93b77d",
       "namespace": "89988029d4f543188897771c8ee54412",
       "name": "Truck World Australia",
@@ -2589,6 +2559,16 @@
       "final_cents": 2399,
       "orig_price_str": "29,99 €",
       "final_price_str": "23,99 €"
+    },
+    {
+      "appid": "ce40a7284d81478e80b93ade1c7e7bbe",
+      "namespace": "7af9ddadf4e0495c90d4ef773c317fd1",
+      "name": "Loftia",
+      "discount": 20,
+      "orig_cents": 2899,
+      "final_cents": 2319,
+      "orig_price_str": "28,99 €",
+      "final_price_str": "23,19 €"
     },
     {
       "appid": "428b46c9a73e46bea8fee231cda15f7e",
@@ -2861,6 +2841,16 @@
       "final_price_str": "11,19 €"
     },
     {
+      "appid": "ae31602283a34767aa8c882dfdc63f8b",
+      "namespace": "25ec506837b24d7287733af0621909dc",
+      "name": "Dead End: Escape Your Fears",
+      "discount": 20,
+      "orig_cents": 1349,
+      "final_cents": 1079,
+      "orig_price_str": "13,49 €",
+      "final_price_str": "10,79 €"
+    },
+    {
       "appid": "020d849e2ac047b3bf5dd561a920aaa6",
       "namespace": "2661f476c01a4807aacb5c275ece4876",
       "name": "Warhammer 40,000: Mechanicus II",
@@ -2999,7 +2989,17 @@
       "final_cents": 1529,
       "orig_price_str": "17,99 €",
       "final_price_str": "15,29 €"
+    },
+    {
+      "appid": "df904513cd3d43a29fd377f8b8938b97",
+      "namespace": "7e3ccee3448d4d6c981529e3909cfa81",
+      "name": "Heroes of the Forgotten Land",
+      "discount": 15,
+      "orig_cents": 349,
+      "final_cents": 296,
+      "orig_price_str": "3,49 €",
+      "final_price_str": "2,96 €"
     }
   ],
-  "total": 2027
+  "total": 2068
 }
