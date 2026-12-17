@@ -802,7 +802,7 @@
       "final_price_str": "6,24 €"
     },
     {
-      "appid": "EP0096-PPSA05588_00-000000000BLUESUN",
+      "appid": "EP0096-CUSA17801_00-000000000BLUESUN",
       "name": "Hellpoint - Blue Sun",
       "discount": 75,
       "orig_cents": 999,
@@ -811,7 +811,7 @@
       "final_price_str": "2,49 €"
     },
     {
-      "appid": "EP0096-CUSA17801_00-000000000BLUESUN",
+      "appid": "EP0096-PPSA05588_00-000000000BLUESUN",
       "name": "Hellpoint - Blue Sun",
       "discount": 75,
       "orig_cents": 999,
@@ -1891,7 +1891,7 @@
       "final_price_str": "2,49 €"
     },
     {
-      "appid": "EP4312-CUSA31308_00-0447066109383270",
+      "appid": "EP4312-PPSA05983_00-0434843172930762",
       "name": "Sushi Break 2 Mini Game Bundle",
       "discount": 50,
       "orig_cents": 1499,
@@ -1900,7 +1900,7 @@
       "final_price_str": "7,49 €"
     },
     {
-      "appid": "EP4312-PPSA05983_00-0434843172930762",
+      "appid": "EP4312-CUSA31308_00-0447066109383270",
       "name": "Sushi Break 2 Mini Game Bundle",
       "discount": 50,
       "orig_cents": 1499,
