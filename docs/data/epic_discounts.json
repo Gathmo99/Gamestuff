@@ -141,16 +141,6 @@
       "final_price_str": "1,25 €"
     },
     {
-      "appid": "2ec8009f28a3462abf4f4c58b65eb798",
-      "namespace": "66ab6672b313434e9ab6ba7c36ec7d3e",
-      "name": "Snake Core",
-      "discount": 80,
-      "orig_cents": 499,
-      "final_cents": 99,
-      "orig_price_str": "4,99 €",
-      "final_price_str": "0,99 €"
-    },
-    {
       "appid": "f72ac926b4a64d729d565377fe75e512",
       "namespace": "b0ef08873d724978be4720ed7940c0ac",
       "name": "Ginger Puzzle",
@@ -951,6 +941,16 @@
       "final_price_str": "1,34 €"
     },
     {
+      "appid": "78426d60bba1428292fac97ae69cc4f4",
+      "namespace": "9b2d55de655b44b4bfb158f013aed709",
+      "name": "Bee Simulator: The Hive",
+      "discount": 50,
+      "orig_cents": 2499,
+      "final_cents": 1249,
+      "orig_price_str": "24,99 €",
+      "final_price_str": "12,49 €"
+    },
+    {
       "appid": "4697741db5254160aef54a7ca3d521ce",
       "namespace": "9b16fb35560f43849ca1b8e41fe376c2",
       "name": "Etrange Overlord",
@@ -1059,6 +1059,16 @@
       "final_cents": 1499,
       "orig_price_str": "29,99 €",
       "final_price_str": "14,99 €"
+    },
+    {
+      "appid": "6bb9e5dcf4f54e14a2f6f8246285da54",
+      "namespace": "32e519589e7f4e7383fcfafb3515bf1a",
+      "name": "There Is mORE",
+      "discount": 50,
+      "orig_cents": 1699,
+      "final_cents": 849,
+      "orig_price_str": "16,99 €",
+      "final_price_str": "8,49 €"
     },
     {
       "appid": "795d3f4dbb65443aad43c54b9223699d",
@@ -1199,16 +1209,6 @@
       "final_cents": 444,
       "orig_price_str": "8,09 €",
       "final_price_str": "4,44 €"
-    },
-    {
-      "appid": "f23ea0199b5642a0b54b8145f49f5757",
-      "namespace": "c9f01f863a37488580ad5e0d37ce9a9c",
-      "name": "Brainrot Kart",
-      "discount": 45,
-      "orig_cents": 179,
-      "final_cents": 98,
-      "orig_price_str": "1,79 €",
-      "final_price_str": "0,98 €"
     },
     {
       "appid": "8ee010c579db4aa690fd5553c07dcc40",
@@ -1439,16 +1439,6 @@
       "final_cents": 299,
       "orig_price_str": "4,99 €",
       "final_price_str": "2,99 €"
-    },
-    {
-      "appid": "855a903d4f694353ac20f74321f6e400",
-      "namespace": "969bbfac9e7840a986c1d594ccd55c01",
-      "name": "Botany Manor",
-      "discount": 40,
-      "orig_cents": 2239,
-      "final_cents": 1343,
-      "orig_price_str": "22,39 €",
-      "final_price_str": "13,43 €"
     },
     {
       "appid": "f4155d5a217545239e7ec95248aea7aa",
@@ -2461,6 +2451,16 @@
       "final_price_str": "15,59 €"
     },
     {
+      "appid": "55f310023b34449d908351986f9084d8",
+      "namespace": "4289a8ab9976410393ee24f759bbc038",
+      "name": "Blame Kevin",
+      "discount": 20,
+      "orig_cents": 449,
+      "final_cents": 359,
+      "orig_price_str": "4,49 €",
+      "final_price_str": "3,59 €"
+    },
+    {
       "appid": "6754a7a4d1e94e8abd682bed16b0490a",
       "namespace": "8915cd44397647518ae43e9cb46d6dff",
       "name": "Labyrinth von Everlight",
@@ -2519,6 +2519,16 @@
       "final_cents": 215,
       "orig_price_str": "2,69 €",
       "final_price_str": "2,15 €"
+    },
+    {
+      "appid": "c36dbe3129724ac492a382df628617a8",
+      "namespace": "6af4ce9714f74252a0db2e81454fe71d",
+      "name": "White Whisper",
+      "discount": 20,
+      "orig_cents": 999,
+      "final_cents": 799,
+      "orig_price_str": "9,99 €",
+      "final_price_str": "7,99 €"
     },
     {
       "appid": "d644efb103114da1a6962b48473be95c",
@@ -2989,17 +2999,7 @@
       "final_cents": 458,
       "orig_price_str": "5,39 €",
       "final_price_str": "4,58 €"
-    },
-    {
-      "appid": "6aa58508e6a64b36a80ab09d3269ee57",
-      "namespace": "fa254d5b17ba4303afd87db19e59e743",
-      "name": "The Last Camp : Dawn",
-      "discount": 14,
-      "orig_cents": 2239,
-      "final_cents": 1925,
-      "orig_price_str": "22,39 €",
-      "final_price_str": "19,25 €"
     }
   ],
-  "total": 2070
+  "total": 2102
 }
