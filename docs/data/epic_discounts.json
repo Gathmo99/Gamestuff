@@ -661,16 +661,6 @@
       "final_price_str": "4,67 €"
     },
     {
-      "appid": "ba0cf8ad3ab646f9b7e690e1ee57f3ea",
-      "namespace": "f9c8275639794b62a3ef63e0d7903a02",
-      "name": "Sir Questionnaire",
-      "discount": 60,
-      "orig_cents": 499,
-      "final_cents": 199,
-      "orig_price_str": "4,99 €",
-      "final_price_str": "1,99 €"
-    },
-    {
       "appid": "619fbc76e6e048e094f27068c262604c",
       "namespace": "0c21508a6aff429dbd3322db00805b28",
       "name": "Terminal Mission",
@@ -1149,16 +1139,6 @@
       "final_cents": 1249,
       "orig_price_str": "24,99 €",
       "final_price_str": "12,49 €"
-    },
-    {
-      "appid": "688cde7a7298459da4ac3736ae4e9968",
-      "namespace": "bc92b04c050a4b15b6a989747964207d",
-      "name": "ENDLESS Legend™ 2",
-      "discount": 50,
-      "orig_cents": 4999,
-      "final_cents": 2499,
-      "orig_price_str": "49,99 €",
-      "final_price_str": "24,99 €"
     },
     {
       "appid": "480bbebd13d8493191ac181dd7a78db7",
@@ -2999,7 +2979,27 @@
       "final_cents": 296,
       "orig_price_str": "3,49 €",
       "final_price_str": "2,96 €"
+    },
+    {
+      "appid": "6d334cc655614eff83831b13ec2b4d58",
+      "namespace": "445dbf90aa804cc8a4ac6d158324f74b",
+      "name": "Corner Convenience Store",
+      "discount": 15,
+      "orig_cents": 539,
+      "final_cents": 458,
+      "orig_price_str": "5,39 €",
+      "final_price_str": "4,58 €"
+    },
+    {
+      "appid": "6aa58508e6a64b36a80ab09d3269ee57",
+      "namespace": "fa254d5b17ba4303afd87db19e59e743",
+      "name": "The Last Camp : Dawn",
+      "discount": 14,
+      "orig_cents": 2239,
+      "final_cents": 1925,
+      "orig_price_str": "22,39 €",
+      "final_price_str": "19,25 €"
     }
   ],
-  "total": 2069
+  "total": 2070
 }
