@@ -141,6 +141,16 @@
       "final_price_str": "1,25 €"
     },
     {
+      "appid": "2ec8009f28a3462abf4f4c58b65eb798",
+      "namespace": "66ab6672b313434e9ab6ba7c36ec7d3e",
+      "name": "Snake Core",
+      "discount": 80,
+      "orig_cents": 499,
+      "final_cents": 99,
+      "orig_price_str": "4,99 €",
+      "final_price_str": "0,99 €"
+    },
+    {
       "appid": "f72ac926b4a64d729d565377fe75e512",
       "namespace": "b0ef08873d724978be4720ed7940c0ac",
       "name": "Ginger Puzzle",
@@ -2101,16 +2111,6 @@
       "final_price_str": "8,76 €"
     },
     {
-      "appid": "f038e251d3264c6c934a1d54796b2216",
-      "namespace": "94d2b88eacb947fda3ada9ac671706c6",
-      "name": "Tip Club Empire",
-      "discount": 25,
-      "orig_cents": 899,
-      "final_cents": 674,
-      "orig_price_str": "8,99 €",
-      "final_price_str": "6,74 €"
-    },
-    {
       "appid": "9d0a41900b7d4aedbec88e2a316de128",
       "namespace": "85405d828d144cd18499530040ca481c",
       "name": "Unicorn Academy: Island of Magic",
@@ -3001,5 +3001,5 @@
       "final_price_str": "4,58 €"
     }
   ],
-  "total": 2102
+  "total": 2101
 }
