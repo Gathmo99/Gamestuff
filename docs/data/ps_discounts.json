@@ -361,6 +361,15 @@
       "final_price_str": "4,49 €"
     },
     {
+      "appid": "EP0006-CUSA08004_00-AWAYOUTEU0000000",
+      "name": "A Way Out",
+      "discount": 82,
+      "orig_cents": 2999,
+      "final_cents": 539,
+      "orig_price_str": "29,99 €",
+      "final_price_str": "5,39 €"
+    },
+    {
       "appid": "EP3024-PPSA14971_00-ULTIMATERUNPS5EU",
       "name": "Ultimate Runner",
       "discount": 80,
