@@ -2101,16 +2101,6 @@
       "final_price_str": "5,98 €"
     },
     {
-      "appid": "80d0fd01ff3b44e69b84f161cefc55ef",
-      "namespace": "5ee761367f034edf8d0b338e385f5fcb",
-      "name": "Mallet Knights: The Puck of Destiny",
-      "discount": 25,
-      "orig_cents": 1169,
-      "final_cents": 876,
-      "orig_price_str": "11,69 €",
-      "final_price_str": "8,76 €"
-    },
-    {
       "appid": "9d0a41900b7d4aedbec88e2a316de128",
       "namespace": "85405d828d144cd18499530040ca481c",
       "name": "Unicorn Academy: Island of Magic",
@@ -2999,6 +2989,16 @@
       "final_cents": 458,
       "orig_price_str": "5,39 €",
       "final_price_str": "4,58 €"
+    },
+    {
+      "appid": "9f50735b78d040baaed4f87404ea1d0e",
+      "namespace": "26f2dd14d2e0468abb10a290c4908300",
+      "name": "Memory Academy",
+      "discount": 15,
+      "orig_cents": 269,
+      "final_cents": 228,
+      "orig_price_str": "2,69 €",
+      "final_price_str": "2,28 €"
     }
   ],
   "total": 2105
