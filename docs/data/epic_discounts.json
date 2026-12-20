@@ -131,6 +131,16 @@
       "final_price_str": "0,89 €"
     },
     {
+      "appid": "ebc2f3afc8164f44b3017577577be084",
+      "namespace": "6e274057d3704624a1270cf7be81966a",
+      "name": "Revolt Invasion",
+      "discount": 80,
+      "orig_cents": 539,
+      "final_cents": 107,
+      "orig_price_str": "5,39 €",
+      "final_price_str": "1,07 €"
+    },
+    {
       "appid": "3d10f32b87b94b769524cd44a12e634a",
       "namespace": "aca2ee0619aa482791f0a71dbf3eeac0",
       "name": "Rustler - Grand Theft Horse",
@@ -1149,16 +1159,6 @@
       "final_cents": 999,
       "orig_price_str": "19,99 €",
       "final_price_str": "9,99 €"
-    },
-    {
-      "appid": "b0ac2a69ad114582acf4bae232558576",
-      "namespace": "0f440c591fc240a98cf0c370bae227d4",
-      "name": "Gloomy Eyes",
-      "discount": 50,
-      "orig_cents": 2499,
-      "final_cents": 1249,
-      "orig_price_str": "24,99 €",
-      "final_price_str": "12,49 €"
     },
     {
       "appid": "480bbebd13d8493191ac181dd7a78db7",
@@ -3001,5 +3001,5 @@
       "final_price_str": "4,58 €"
     }
   ],
-  "total": 2125
+  "total": 2126
 }
