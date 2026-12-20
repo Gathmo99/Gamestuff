@@ -121,6 +121,16 @@
       "final_price_str": "1,61 €"
     },
     {
+      "appid": "637b02b5abcc458b9deb85d397facca1",
+      "namespace": "62502c9be51443498f3e4da4a68fc804",
+      "name": "Directive Zero",
+      "discount": 80,
+      "orig_cents": 449,
+      "final_cents": 89,
+      "orig_price_str": "4,49 €",
+      "final_price_str": "0,89 €"
+    },
+    {
       "appid": "3d10f32b87b94b769524cd44a12e634a",
       "namespace": "aca2ee0619aa482791f0a71dbf3eeac0",
       "name": "Rustler - Grand Theft Horse",
@@ -139,16 +149,6 @@
       "final_cents": 125,
       "orig_price_str": "6,29 €",
       "final_price_str": "1,25 €"
-    },
-    {
-      "appid": "2ec8009f28a3462abf4f4c58b65eb798",
-      "namespace": "66ab6672b313434e9ab6ba7c36ec7d3e",
-      "name": "Snake Core",
-      "discount": 80,
-      "orig_cents": 499,
-      "final_cents": 99,
-      "orig_price_str": "4,99 €",
-      "final_price_str": "0,99 €"
     },
     {
       "appid": "f72ac926b4a64d729d565377fe75e512",
@@ -1349,6 +1349,16 @@
       "final_cents": 4199,
       "orig_price_str": "69,99 €",
       "final_price_str": "41,99 €"
+    },
+    {
+      "appid": "ca8db7b754c3476280771bd79bab3fb1",
+      "namespace": "bfa122e719064178bf2654f21705d8f4",
+      "name": "FZ: Formation Z",
+      "discount": 40,
+      "orig_cents": 2799,
+      "final_cents": 1679,
+      "orig_price_str": "27,99 €",
+      "final_price_str": "16,79 €"
     },
     {
       "appid": "ecb21734ed294d8fba5cfe60271f9b7f",
@@ -2989,17 +2999,7 @@
       "final_cents": 458,
       "orig_price_str": "5,39 €",
       "final_price_str": "4,58 €"
-    },
-    {
-      "appid": "9f50735b78d040baaed4f87404ea1d0e",
-      "namespace": "26f2dd14d2e0468abb10a290c4908300",
-      "name": "Memory Academy",
-      "discount": 15,
-      "orig_cents": 269,
-      "final_cents": 228,
-      "orig_price_str": "2,69 €",
-      "final_price_str": "2,28 €"
     }
   ],
-  "total": 2120
+  "total": 2125
 }
