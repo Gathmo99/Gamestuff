@@ -91,6 +91,16 @@
       "gamepass": ""
     },
     {
+      "appid": "9P33VJGVPHVP",
+      "name": "ARK: Survival Ascended",
+      "discount": 75,
+      "orig_cents": 4499,
+      "final_cents": 1124,
+      "orig_price_str": "44,99 €",
+      "final_price_str": "11,24 €",
+      "gamepass": "PC + Xbox"
+    },
+    {
       "appid": "BX3M8L83BBRW",
       "name": "Cyberpunk 2077",
       "discount": 70,
@@ -241,5 +251,5 @@
       "gamepass": ""
     }
   ],
-  "total": 3774
+  "total": 3775
 }

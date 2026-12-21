@@ -201,6 +201,16 @@
       "final_price_str": "4,74 €"
     },
     {
+      "appid": "3c8828ef1eb9429bb143f4b58b5138cc",
+      "namespace": "6ce9cadbab474f07928e3035473289d2",
+      "name": "FATAL FURY: City of the Wolves – Standard Edition",
+      "discount": 75,
+      "orig_cents": 1999,
+      "final_cents": 499,
+      "orig_price_str": "19,99 €",
+      "final_price_str": "4,99 €"
+    },
+    {
       "appid": "20451914248a4294b072ec7435e48258",
       "namespace": "f5e6a883809e41ecbb7db0552664e1e7",
       "name": "A Memoir Blue",
@@ -229,16 +239,6 @@
       "final_cents": 749,
       "orig_price_str": "29,99 €",
       "final_price_str": "7,49 €"
-    },
-    {
-      "appid": "30232a47628345d498708da0b46a5f9b",
-      "namespace": "71312f8c829d48c898bf8d984fde54a6",
-      "name": "The Pedestrian",
-      "discount": 75,
-      "orig_cents": 1799,
-      "final_cents": 449,
-      "orig_price_str": "17,99 €",
-      "final_price_str": "4,49 €"
     },
     {
       "appid": "ebbd4d0fde70421792945fc771f72498",
@@ -329,16 +329,6 @@
       "final_cents": 899,
       "orig_price_str": "29,99 €",
       "final_price_str": "8,99 €"
-    },
-    {
-      "appid": "59917cadc57c4f7ab3b5264c31f4e81b",
-      "namespace": "817686bfef41431b918f71c5bb3c5db7",
-      "name": "Total War: THREE KINGDOMS",
-      "discount": 70,
-      "orig_cents": 3999,
-      "final_cents": 1199,
-      "orig_price_str": "39,99 €",
-      "final_price_str": "11,99 €"
     },
     {
       "appid": "6a4c0140a6db4478a236a8a2b84f4ca2",
@@ -981,6 +971,16 @@
       "final_price_str": "24,99 €"
     },
     {
+      "appid": "f114a520af424f149424d49ec7ced301",
+      "namespace": "d525960335e248cab5ec90847f5ef96a",
+      "name": "Crown of Ruin: The Parkour Game",
+      "discount": 50,
+      "orig_cents": 289,
+      "final_cents": 144,
+      "orig_price_str": "2,89 €",
+      "final_price_str": "1,44 €"
+    },
+    {
       "appid": "e4253f47bcb64fd0a2dada5036e63f48",
       "namespace": "22944fe6683d417cb87b6d1fba4fbb91",
       "name": "Better Mart Simulator",
@@ -1449,16 +1449,6 @@
       "final_cents": 215,
       "orig_price_str": "3,59 €",
       "final_price_str": "2,15 €"
-    },
-    {
-      "appid": "66763a05b21e435da8382d5d87268514",
-      "namespace": "cfc873292b2f4df1a94949ed72109f2b",
-      "name": "Stardash",
-      "discount": 40,
-      "orig_cents": 499,
-      "final_cents": 299,
-      "orig_price_str": "4,99 €",
-      "final_price_str": "2,99 €"
     },
     {
       "appid": "f4155d5a217545239e7ec95248aea7aa",
@@ -2721,6 +2711,16 @@
       "final_price_str": "14,39 €"
     },
     {
+      "appid": "1e09d20cfb7f4687b42f7f59b8ec8b1c",
+      "namespace": "38fe2fb2c7954c728d23db52a48b891c",
+      "name": "Tale of Beauty",
+      "discount": 20,
+      "orig_cents": 2699,
+      "final_cents": 2159,
+      "orig_price_str": "26,99 €",
+      "final_price_str": "21,59 €"
+    },
+    {
       "appid": "a620ede04817421698abbde0418fc4ac",
       "namespace": "d545d872f3504b8d95f0b099be88d012",
       "name": "Onimusha: Way of the Sword",
@@ -3001,5 +3001,5 @@
       "final_price_str": "4,58 €"
     }
   ],
-  "total": 2127
+  "total": 2131
 }
