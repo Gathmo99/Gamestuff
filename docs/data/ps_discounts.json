@@ -10,15 +10,6 @@
       "final_price_str": "9,59 €"
     },
     {
-      "appid": "EP1018-CUSA09897_00-SHOWTIME00000000",
-      "name": "LEGO® Die Unglaublichen",
-      "discount": 91,
-      "orig_cents": 5999,
-      "final_cents": 539,
-      "orig_price_str": "59,99 €",
-      "final_price_str": "5,39 €"
-    },
-    {
       "appid": "EP4295-CUSA17368_00-TITEUFMEGA0000EU",
       "name": "Mega Party - A Tootuff Adventure",
       "discount": 90,
@@ -64,7 +55,61 @@
       "final_price_str": "3,99 €"
     },
     {
-      "appid": "EP1877-PPSA05626_00-FOBIA00000000000",
+      "appid": "EP0002-PPSA02410_00-D2LFBUNDLE000001",
+      "name": "Destiny 2: Lightfall",
+      "discount": 90,
+      "orig_cents": 1999,
+      "final_cents": 199,
+      "orig_price_str": "19,99 €",
+      "final_price_str": "1,99 €"
+    },
+    {
+      "appid": "EP6665-PPSA05063_00-STR0000000000000",
+      "name": "Steelrising",
+      "discount": 90,
+      "orig_cents": 3999,
+      "final_cents": 399,
+      "orig_price_str": "39,99 €",
+      "final_price_str": "3,99 €"
+    },
+    {
+      "appid": "EP1121-PPSA02438_00-CLOUDPUNKPS50001",
+      "name": "Cloudpunk",
+      "discount": 90,
+      "orig_cents": 2499,
+      "final_cents": 249,
+      "orig_price_str": "24,99 €",
+      "final_price_str": "2,49 €"
+    },
+    {
+      "appid": "EP1121-PPSA04411_00-HTSTAPOCALYPSEEU",
+      "name": "Slaycation Paradise",
+      "discount": 90,
+      "orig_cents": 1999,
+      "final_cents": 199,
+      "orig_price_str": "19,99 €",
+      "final_price_str": "1,99 €"
+    },
+    {
+      "appid": "EP1121-CUSA29084_00-HTSTAPOCALYPSEEU",
+      "name": "Slaycation Paradise",
+      "discount": 90,
+      "orig_cents": 1999,
+      "final_cents": 199,
+      "orig_price_str": "19,99 €",
+      "final_price_str": "1,99 €"
+    },
+    {
+      "appid": "EP1121-PPSA05241_00-3597749982744846",
+      "name": "Time on Frog Island",
+      "discount": 90,
+      "orig_cents": 2499,
+      "final_cents": 249,
+      "orig_price_str": "24,99 €",
+      "final_price_str": "2,49 €"
+    },
+    {
+      "appid": "EP1877-CUSA30959_00-FOBIA00000000000",
       "name": "Fobia - St. Dinfna Hotel",
       "discount": 90,
       "orig_cents": 2999,
@@ -73,7 +118,7 @@
       "final_price_str": "2,99 €"
     },
     {
-      "appid": "EP1877-CUSA30959_00-FOBIA00000000000",
+      "appid": "EP1877-PPSA05626_00-FOBIA00000000000",
       "name": "Fobia - St. Dinfna Hotel",
       "discount": 90,
       "orig_cents": 2999,
@@ -91,6 +136,33 @@
       "final_price_str": "0,79 €"
     },
     {
+      "appid": "EP1121-PPSA07046_00-0246775824378757",
+      "name": "DEATHRUN TV",
+      "discount": 90,
+      "orig_cents": 1499,
+      "final_cents": 149,
+      "orig_price_str": "14,99 €",
+      "final_price_str": "1,49 €"
+    },
+    {
+      "appid": "EP1001-PPSA06225_00-QUARRYDLXED00000",
+      "name": "The Quarry - Deluxe-Edition für PS4™ und PS5™",
+      "discount": 90,
+      "orig_cents": 8499,
+      "final_cents": 849,
+      "orig_price_str": "84,99 €",
+      "final_price_str": "8,49 €"
+    },
+    {
+      "appid": "EP0896-PPSA07289_00-RATAGAMEKNIGHTIN",
+      "name": "Knightin'+",
+      "discount": 90,
+      "orig_cents": 599,
+      "final_cents": 59,
+      "orig_price_str": "5,99 €",
+      "final_price_str": "0,59 €"
+    },
+    {
       "appid": "EP6008-CUSA30591_00-7800865168715916",
       "name": "Time Loader",
       "discount": 90,
@@ -98,6 +170,24 @@
       "final_cents": 149,
       "orig_price_str": "14,99 €",
       "final_price_str": "1,49 €"
+    },
+    {
+      "appid": "EP6704-CUSA30510_00-8600865392127754",
+      "name": "Jetboard Joust",
+      "discount": 90,
+      "orig_cents": 899,
+      "final_cents": 89,
+      "orig_price_str": "8,99 €",
+      "final_price_str": "0,89 €"
+    },
+    {
+      "appid": "EP0002-PPSA02410_00-D2WITCHQUEEN0001",
+      "name": "Destiny 2: Die Hexenkönigin",
+      "discount": 90,
+      "orig_cents": 1999,
+      "final_cents": 199,
+      "orig_price_str": "19,99 €",
+      "final_price_str": "1,99 €"
     },
     {
       "appid": "EP6008-CUSA27193_00-9892558651788920",
@@ -109,6 +199,33 @@
       "final_price_str": "1,49 €"
     },
     {
+      "appid": "EP4008-PPSA02076_00-7745972826179288",
+      "name": "Roguebook - Deluxe Edition",
+      "discount": 90,
+      "orig_cents": 2499,
+      "final_cents": 249,
+      "orig_price_str": "24,99 €",
+      "final_price_str": "2,49 €"
+    },
+    {
+      "appid": "EP1549-CUSA29889_00-CLABS0MMS2021071",
+      "name": "Mech Mechanic Simulator",
+      "discount": 90,
+      "orig_cents": 999,
+      "final_cents": 99,
+      "orig_price_str": "9,99 €",
+      "final_price_str": "0,99 €"
+    },
+    {
+      "appid": "EP1121-PPSA04769_00-0108135332891416",
+      "name": "Monster Harvest",
+      "discount": 90,
+      "orig_cents": 1999,
+      "final_cents": 199,
+      "orig_price_str": "19,99 €",
+      "final_price_str": "1,99 €"
+    },
+    {
       "appid": "EP5395-PPSA02636_00-CANNIBALCUISINE1",
       "name": "Cannibal Cuisine",
       "discount": 90,
@@ -118,35 +235,8 @@
       "final_price_str": "1,29 €"
     },
     {
-      "appid": "EP4908-PPSA02123_00-CRISTALES0000000",
-      "name": "Cris Tales",
-      "discount": 90,
-      "orig_cents": 3999,
-      "final_cents": 399,
-      "orig_price_str": "39,99 €",
-      "final_price_str": "3,99 €"
-    },
-    {
-      "appid": "EP0896-PPSA02928_00-RAGDREAMINGSARAH",
-      "name": "Dreaming Sarah PS4 & PS5",
-      "discount": 90,
-      "orig_cents": 499,
-      "final_cents": 49,
-      "orig_price_str": "4,99 €",
-      "final_price_str": "0,49 €"
-    },
-    {
-      "appid": "EP0896-CUSA20340_00-RGREFLECTIONOFMI",
-      "name": "Reflection Of Mine",
-      "discount": 90,
-      "orig_cents": 799,
-      "final_cents": 79,
-      "orig_price_str": "7,99 €",
-      "final_price_str": "0,79 €"
-    },
-    {
-      "appid": "EP3877-CUSA20588_00-FLYINGBASEGAME00",
-      "name": "Flying Soldiers",
+      "appid": "EP0002-PPSA02410_00-D230PACK00000001",
+      "name": "Destiny 2-Paket: 30 Jahre Bungie",
       "discount": 90,
       "orig_cents": 1499,
       "final_cents": 149,
@@ -154,94 +244,202 @@
       "final_price_str": "1,49 €"
     },
     {
-      "appid": "EP3540-CUSA08163_00-AHNWBUNDLEPS4VIT",
-      "name": "A Hole New World",
-      "discount": 90,
-      "orig_cents": 999,
-      "final_cents": 99,
-      "orig_price_str": "9,99 €",
-      "final_price_str": "0,99 €"
+      "appid": "EP1411-PPSA14088_00-0201529051744257",
+      "name": "Runefall 2 Collector's Edition",
+      "discount": 85,
+      "orig_cents": 1499,
+      "final_cents": 224,
+      "orig_price_str": "14,99 €",
+      "final_price_str": "2,24 €"
     },
     {
-      "appid": "EP4008-CUSA13152_00-THESINKINGCITYUA",
-      "name": "The Sinking City",
-      "discount": 90,
-      "orig_cents": 4999,
-      "final_cents": 499,
-      "orig_price_str": "49,99 €",
-      "final_price_str": "4,99 €"
-    },
-    {
-      "appid": "EP0082-CUSA11201_00-DIGIDAY1EDITION0",
-      "name": "LEFT ALIVE® DAY ONE EDITION",
-      "discount": 90,
-      "orig_cents": 5999,
-      "final_cents": 599,
-      "orig_price_str": "59,99 €",
-      "final_price_str": "5,99 €"
-    },
-    {
-      "appid": "EP4356-CUSA10100_00-RIDE3FULLGAME000",
-      "name": "RIDE 3",
-      "discount": 90,
-      "orig_cents": 3999,
-      "final_cents": 399,
-      "orig_price_str": "39,99 €",
-      "final_price_str": "3,99 €"
-    },
-    {
-      "appid": "EP4356-CUSA10100_00-RIDE3GOLDEDITION",
-      "name": "RIDE 3 - Gold Edition",
-      "discount": 90,
-      "orig_cents": 6999,
-      "final_cents": 699,
-      "orig_price_str": "69,99 €",
-      "final_price_str": "6,99 €"
-    },
-    {
-      "appid": "EP3540-CUSA07984_00-BDPLUSEUCROSSBUY",
-      "name": "Bit Dungeon Plus [Cross-Buy]",
-      "discount": 90,
-      "orig_cents": 699,
-      "final_cents": 69,
-      "orig_price_str": "6,99 €",
-      "final_price_str": "0,69 €"
-    },
-    {
-      "appid": "EP4529-CUSA04099_00-SNIPERELITE40000",
-      "name": "Sniper Elite 4",
-      "discount": 90,
-      "orig_cents": 6999,
-      "final_cents": 699,
-      "orig_price_str": "69,99 €",
-      "final_price_str": "6,99 €"
-    },
-    {
-      "appid": "EP2659-CUSA17904_00-0000000000000000",
-      "name": "Woodle Tree 2: Deluxe+",
-      "discount": 89,
+      "appid": "EP1411-PPSA14093_00-0284185959164789",
+      "name": "Match Ventures",
+      "discount": 85,
       "orig_cents": 1199,
-      "final_cents": 131,
+      "final_cents": 179,
       "orig_price_str": "11,99 €",
-      "final_price_str": "1,31 €"
+      "final_price_str": "1,79 €"
     },
     {
-      "appid": "EP2659-CUSA11105_00-SUICIDEGUYBUNDLE",
-      "name": "Suicide Guy Bundle",
-      "discount": 89,
-      "orig_cents": 1349,
-      "final_cents": 148,
-      "orig_price_str": "13,49 €",
-      "final_price_str": "1,48 €"
+      "appid": "EP1411-PPSA14070_00-0209521943342619",
+      "name": "First Time In Rome Collector's Edition",
+      "discount": 85,
+      "orig_cents": 1499,
+      "final_cents": 224,
+      "orig_price_str": "14,99 €",
+      "final_price_str": "2,24 €"
     },
     {
-      "appid": "EP2659-CUSA11105_00-0000000000000000",
-      "name": "Suicide Guy",
-      "discount": 88,
-      "orig_cents": 799,
-      "final_cents": 95,
-      "orig_price_str": "7,99 €",
-      "final_price_str": "0,95 €"
+      "appid": "EP1411-PPSA14068_00-0966609098576048",
+      "name": "First Time In Paris - Collector's Edition",
+      "discount": 85,
+      "orig_cents": 1499,
+      "final_cents": 224,
+      "orig_price_str": "14,99 €",
+      "final_price_str": "2,24 €"
+    },
+    {
+      "appid": "EP1411-PPSA14079_00-0346170905669817",
+      "name": "Montgomery Fox and the Case of the Missing Ballerinas",
+      "discount": 85,
+      "orig_cents": 1499,
+      "final_cents": 224,
+      "orig_price_str": "14,99 €",
+      "final_price_str": "2,24 €"
+    },
+    {
+      "appid": "EP1411-PPSA14066_00-0974956564428773",
+      "name": "Faircroft's Antiques: The Mountaineer's Legacy",
+      "discount": 85,
+      "orig_cents": 1499,
+      "final_cents": 224,
+      "orig_price_str": "14,99 €",
+      "final_price_str": "2,24 €"
+    },
+    {
+      "appid": "EP1411-PPSA14076_00-0133774624374467",
+      "name": "Montgomery Fox and the Case Of The Diamond Necklace",
+      "discount": 85,
+      "orig_cents": 1499,
+      "final_cents": 224,
+      "orig_price_str": "14,99 €",
+      "final_price_str": "2,24 €"
+    },
+    {
+      "appid": "EP4295-CUSA36961_00-MYDRAGONPS4000EU",
+      "name": "My Universe - My Baby Dragon",
+      "discount": 85,
+      "orig_cents": 2999,
+      "final_cents": 449,
+      "orig_price_str": "29,99 €",
+      "final_price_str": "4,49 €"
+    },
+    {
+      "appid": "EP4541-PPSA06716_00-SAINTKOTAREU0000",
+      "name": "Saint Kotar",
+      "discount": 85,
+      "orig_cents": 1999,
+      "final_cents": 299,
+      "orig_price_str": "19,99 €",
+      "final_price_str": "2,99 €"
+    },
+    {
+      "appid": "EP4541-CUSA32503_00-SAINTKOTAREU0000",
+      "name": "Saint Kotar",
+      "discount": 85,
+      "orig_cents": 1999,
+      "final_cents": 299,
+      "orig_price_str": "19,99 €",
+      "final_price_str": "2,99 €"
+    },
+    {
+      "appid": "EP4064-CUSA10869_00-2377161849826266",
+      "name": "Genesis Alpha One Deluxe Edition",
+      "discount": 85,
+      "orig_cents": 2999,
+      "final_cents": 449,
+      "orig_price_str": "29,99 €",
+      "final_price_str": "4,49 €"
+    },
+    {
+      "appid": "EP4541-PPSA06603_00-CHARONSSTAIRCASE",
+      "name": "Charon's Staircase",
+      "discount": 85,
+      "orig_cents": 1999,
+      "final_cents": 299,
+      "orig_price_str": "19,99 €",
+      "final_price_str": "2,99 €"
+    },
+    {
+      "appid": "EP4541-CUSA32328_00-CHARONSTAIRCASEU",
+      "name": "Charon's Staircase",
+      "discount": 85,
+      "orig_cents": 1999,
+      "final_cents": 299,
+      "orig_price_str": "19,99 €",
+      "final_price_str": "2,99 €"
+    },
+    {
+      "appid": "EP0700-CUSA29241_00-DBPROJECTFORM000",
+      "name": "DRAGON BALL: THE BREAKERS",
+      "discount": 85,
+      "orig_cents": 1999,
+      "final_cents": 299,
+      "orig_price_str": "19,99 €",
+      "final_price_str": "2,99 €"
+    },
+    {
+      "appid": "EP4541-PPSA06649_00-AIROHEART0000000",
+      "name": "Airoheart",
+      "discount": 85,
+      "orig_cents": 1999,
+      "final_cents": 299,
+      "orig_price_str": "19,99 €",
+      "final_price_str": "2,99 €"
+    },
+    {
+      "appid": "EP4541-CUSA32391_00-AIROHEARTEU00000",
+      "name": "Airoheart",
+      "discount": 85,
+      "orig_cents": 1999,
+      "final_cents": 299,
+      "orig_price_str": "19,99 €",
+      "final_price_str": "2,99 €"
+    },
+    {
+      "appid": "EP4541-CUSA33485_00-BUNNYPARKEU00000",
+      "name": "Bunny Park",
+      "discount": 85,
+      "orig_cents": 999,
+      "final_cents": 149,
+      "orig_price_str": "9,99 €",
+      "final_price_str": "1,49 €"
+    },
+    {
+      "appid": "EP4541-PPSA07478_00-BUNNYPARKPS5EU00",
+      "name": "Bunny Park",
+      "discount": 85,
+      "orig_cents": 999,
+      "final_cents": 149,
+      "orig_price_str": "9,99 €",
+      "final_price_str": "1,49 €"
+    },
+    {
+      "appid": "EP4541-CUSA33487_00-LEMONCAKEEU00000",
+      "name": "Lemon Cake",
+      "discount": 85,
+      "orig_cents": 1999,
+      "final_cents": 299,
+      "orig_price_str": "19,99 €",
+      "final_price_str": "2,99 €"
+    },
+    {
+      "appid": "EP4541-PPSA07480_00-LEMONCAKEPS5EU00",
+      "name": "Lemon Cake",
+      "discount": 85,
+      "orig_cents": 1999,
+      "final_cents": 299,
+      "orig_price_str": "19,99 €",
+      "final_price_str": "2,99 €"
+    },
+    {
+      "appid": "EP8208-CUSA33560_00-ISUSA00GAMEEUR01",
+      "name": "INSTANT SPORTS All-Stars",
+      "discount": 85,
+      "orig_cents": 2499,
+      "final_cents": 374,
+      "orig_price_str": "24,99 €",
+      "final_price_str": "3,74 €"
+    },
+    {
+      "appid": "EP8208-PPSA07519_00-ISUSA00GAMEEUR01",
+      "name": "INSTANT SPORTS All-Stars",
+      "discount": 85,
+      "orig_cents": 2499,
+      "final_cents": 374,
+      "orig_price_str": "24,99 €",
+      "final_price_str": "3,74 €"
     },
     {
       "appid": "EP6713-PPSA03418_00-DOLMENGAMEPS5EU0",
@@ -253,6 +451,33 @@
       "final_price_str": "2,99 €"
     },
     {
+      "appid": "EP6665-CUSA33241_00-VTMS000000000000",
+      "name": "Vampire: The Masquerade - Swansong",
+      "discount": 85,
+      "orig_cents": 2999,
+      "final_cents": 449,
+      "orig_price_str": "29,99 €",
+      "final_price_str": "4,49 €"
+    },
+    {
+      "appid": "EP6665-PPSA07302_00-VTMS000000000000",
+      "name": "Vampire: The Masquerade - Swansong",
+      "discount": 85,
+      "orig_cents": 2999,
+      "final_cents": 449,
+      "orig_price_str": "29,99 €",
+      "final_price_str": "4,49 €"
+    },
+    {
+      "appid": "EP4361-PPSA05102_00-00EXPANSIONSPACK",
+      "name": "This War of Mine: All Expansions Pack",
+      "discount": 85,
+      "orig_cents": 999,
+      "final_cents": 149,
+      "orig_price_str": "9,99 €",
+      "final_price_str": "1,49 €"
+    },
+    {
       "appid": "EP4361-PPSA05102_00-0000TWOMCOMPLETE",
       "name": "This War of Mine: Complete Edition",
       "discount": 85,
@@ -262,26 +487,8 @@
       "final_price_str": "4,04 €"
     },
     {
-      "appid": "EP4062-PPSA02393_00-EUDSIRONHARVEST0",
-      "name": "Iron Harvest - Complete Edition",
-      "discount": 85,
-      "orig_cents": 4999,
-      "final_cents": 749,
-      "orig_price_str": "49,99 €",
-      "final_price_str": "7,49 €"
-    },
-    {
-      "appid": "EP5205-PPSA01772_00-TSCUA00000000004",
-      "name": "The Sinking City Remastered",
-      "discount": 85,
-      "orig_cents": 4999,
-      "final_cents": 749,
-      "orig_price_str": "49,99 €",
-      "final_price_str": "7,49 €"
-    },
-    {
-      "appid": "EP3877-CUSA20030_00-NAUGHTBASEGAME00",
-      "name": "Naught",
+      "appid": "EP4361-PPSA05102_00-TWOMFINALCUT0001",
+      "name": "This War of Mine: Final Cut",
       "discount": 85,
       "orig_cents": 1999,
       "final_cents": 299,
@@ -289,26 +496,8 @@
       "final_price_str": "2,99 €"
     },
     {
-      "appid": "EP4365-CUSA11443_00-HIGHRISEEU000000",
-      "name": "Project Highrise: Architect's Edition",
-      "discount": 85,
-      "orig_cents": 2999,
-      "final_cents": 449,
-      "orig_price_str": "29,99 €",
-      "final_price_str": "4,49 €"
-    },
-    {
-      "appid": "EP1547-CUSA10572_00-EVERSPACE0000000",
-      "name": "EVERSPACE™ ",
-      "discount": 85,
-      "orig_cents": 1999,
-      "final_cents": 299,
-      "orig_price_str": "19,99 €",
-      "final_price_str": "2,99 €"
-    },
-    {
-      "appid": "EP0576-CUSA04159_00-SLES552800000001",
-      "name": "THE KING OF FIGHTERS™ '98 ULTIMATE MATCH",
+      "appid": "EP1987-CUSA32058_00-5625698021492160",
+      "name": "Andro Dunos II",
       "discount": 85,
       "orig_cents": 1499,
       "final_cents": 224,
@@ -316,58 +505,49 @@
       "final_price_str": "2,24 €"
     },
     {
-      "appid": "EP4122-CUSA02094_00-VTBUNDLE00000004",
-      "name": "Warhammer Vermintide - The Ultimate Edition",
+      "appid": "EP2601-CUSA13066_00-HCV2000000400000",
+      "name": "Vigor - Apocalypse Warlord",
       "discount": 85,
-      "orig_cents": 5999,
-      "final_cents": 899,
-      "orig_price_str": "59,99 €",
-      "final_price_str": "8,99 €"
+      "orig_cents": 4999,
+      "final_cents": 749,
+      "orig_price_str": "49,99 €",
+      "final_price_str": "7,49 €"
     },
     {
-      "appid": "EP0001-CUSA05625_00-EDITIONDLXACE000",
-      "name": "Assassin’s Creed Origins – Deluxe Edition",
+      "appid": "EP2601-CUSA13066_00-HCV2000000500000",
+      "name": "Vigor - Dirty Rich Tycoon",
       "discount": 85,
-      "orig_cents": 7999,
-      "final_cents": 1199,
-      "orig_price_str": "79,99 €",
-      "final_price_str": "11,99 €"
+      "orig_cents": 9999,
+      "final_cents": 1499,
+      "orig_price_str": "99,99 €",
+      "final_price_str": "14,99 €"
     },
     {
-      "appid": "EP0001-CUSA04294_00-WD2DELUXEPOSTLAU",
-      "name": "Watch Dogs® 2 - Deluxe Edition",
+      "appid": "EP8208-CUSA32758_00-GANRYUGAMEEURPS4",
+      "name": "Ganryu 2 : Hakuma Kojiro",
       "discount": 85,
-      "orig_cents": 5999,
-      "final_cents": 899,
-      "orig_price_str": "59,99 €",
-      "final_price_str": "8,99 €"
+      "orig_cents": 1499,
+      "final_cents": 224,
+      "orig_price_str": "14,99 €",
+      "final_price_str": "2,24 €"
     },
     {
-      "appid": "EP4122-CUSA13645_00-V2ULTIMATEBUNDEU",
-      "name": "Warhammer: Vermintide 2 – Ultimate Edition-Bundle",
-      "discount": 84,
-      "orig_cents": 5499,
-      "final_cents": 879,
-      "orig_price_str": "54,99 €",
-      "final_price_str": "8,79 €"
+      "appid": "EP4541-CUSA14484_00-MONSTERCROWNEU00",
+      "name": "Monster Crown",
+      "discount": 85,
+      "orig_cents": 1499,
+      "final_cents": 224,
+      "orig_price_str": "14,99 €",
+      "final_price_str": "2,24 €"
     },
     {
-      "appid": "EP2659-CUSA16789_00-CHUBBYPIXEBUNDLE",
-      "name": "CHUBBY PIXEL MEGA BUNDLE",
-      "discount": 82,
-      "orig_cents": 2499,
-      "final_cents": 449,
-      "orig_price_str": "24,99 €",
-      "final_price_str": "4,49 €"
-    },
-    {
-      "appid": "EP0006-CUSA08004_00-AWAYOUTEU0000000",
-      "name": "A Way Out",
-      "discount": 82,
+      "appid": "EP4295-CUSA29949_00-MYDOCTORPS4000EU",
+      "name": "My Universe - Mein Krankenhaus",
+      "discount": 85,
       "orig_cents": 2999,
-      "final_cents": 539,
+      "final_cents": 449,
       "orig_price_str": "29,99 €",
-      "final_price_str": "5,39 €"
+      "final_price_str": "4,49 €"
     },
     {
       "appid": "EP3024-PPSA14971_00-ULTIMATERUNPS5EU",
@@ -397,8 +577,71 @@
       "final_price_str": "1,99 €"
     },
     {
+      "appid": "EP6665-PPSA12361_00-TRFE200000000000",
+      "name": "Transport Fever 2: Console Edition",
+      "discount": 80,
+      "orig_cents": 4999,
+      "final_cents": 999,
+      "orig_price_str": "49,99 €",
+      "final_price_str": "9,99 €"
+    },
+    {
+      "appid": "EP5661-PPSA06753_00-FELLOWTRAVELLER0",
+      "name": "No Longer Home",
+      "discount": 80,
+      "orig_cents": 1499,
+      "final_cents": 299,
+      "orig_price_str": "14,99 €",
+      "final_price_str": "2,99 €"
+    },
+    {
+      "appid": "EP2866-PPSA07226_00-CATANBOARDGAMEPS",
+      "name": "CATAN® - Console Edition PS4™ & PS5®",
+      "discount": 80,
+      "orig_cents": 1499,
+      "final_cents": 299,
+      "orig_price_str": "14,99 €",
+      "final_price_str": "2,99 €"
+    },
+    {
       "appid": "EP2866-PPSA07226_00-CATANBOARDGAMEDX",
       "name": "CATAN® - Konsolenedition Deluxe PS4™ & PS5®",
+      "discount": 80,
+      "orig_cents": 1999,
+      "final_cents": 399,
+      "orig_price_str": "19,99 €",
+      "final_price_str": "3,99 €"
+    },
+    {
+      "appid": "EP0811-PPSA13702_00-0789885879450809",
+      "name": "Aurora’s Journey and the Pitiful Lackey",
+      "discount": 80,
+      "orig_cents": 1499,
+      "final_cents": 299,
+      "orig_price_str": "14,99 €",
+      "final_price_str": "2,99 €"
+    },
+    {
+      "appid": "EP2866-PPSA07618_00-TSW3XMASHOLIDAYX",
+      "name": "Train Sim World® 3: The Holiday Express - Runaway Elf",
+      "discount": 80,
+      "orig_cents": 999,
+      "final_cents": 199,
+      "orig_price_str": "9,99 €",
+      "final_price_str": "1,99 €"
+    },
+    {
+      "appid": "EP8026-PPSA06408_00-6769334895654571",
+      "name": "Trifox",
+      "discount": 80,
+      "orig_cents": 1999,
+      "final_cents": 399,
+      "orig_price_str": "19,99 €",
+      "final_price_str": "3,99 €"
+    },
+    {
+      "appid": "EP8026-CUSA32095_00-7260435753656631",
+      "name": "Trifox",
       "discount": 80,
       "orig_cents": 1999,
       "final_cents": 399,
@@ -413,6 +656,51 @@
       "final_cents": 599,
       "orig_price_str": "29,99 €",
       "final_price_str": "5,99 €"
+    },
+    {
+      "appid": "EP1470-PPSA07324_00-WBDRAGONSTRAPPS5",
+      "name": "Wonder Boy: The Dragon's Trap",
+      "discount": 80,
+      "orig_cents": 1999,
+      "final_cents": 399,
+      "orig_price_str": "19,99 €",
+      "final_price_str": "3,99 €"
+    },
+    {
+      "appid": "EP6853-PPSA04477_00-DKRGAMEDEPS500EU",
+      "name": "Dakar Desert Rally - Deluxe Edition PS4 & PS5",
+      "discount": 80,
+      "orig_cents": 4999,
+      "final_cents": 999,
+      "orig_price_str": "49,99 €",
+      "final_price_str": "9,99 €"
+    },
+    {
+      "appid": "EP4295-PPSA02809_00-VERTIGOPS50000EU",
+      "name": "Alfred Hitchcock - Vertigo",
+      "discount": 80,
+      "orig_cents": 1999,
+      "final_cents": 399,
+      "orig_price_str": "19,99 €",
+      "final_price_str": "3,99 €"
+    },
+    {
+      "appid": "EP4295-CUSA26459_00-VERTIGOPS40000EU",
+      "name": "Alfred Hitchcock - Vertigo",
+      "discount": 80,
+      "orig_cents": 1999,
+      "final_cents": 399,
+      "orig_price_str": "19,99 €",
+      "final_price_str": "3,99 €"
+    },
+    {
+      "appid": "EP4591-CUSA33989_00-462265413HSPS4EU",
+      "name": "Hazel Sky",
+      "discount": 80,
+      "orig_cents": 2499,
+      "final_cents": 499,
+      "orig_price_str": "24,99 €",
+      "final_price_str": "4,99 €"
     },
     {
       "appid": "EP4395-CUSA27571_00-0000000000000000",
@@ -433,6 +721,24 @@
       "final_price_str": "3,99 €"
     },
     {
+      "appid": "EP4385-PPSA05594_00-7584196509987040",
+      "name": "Kao the Kangaroo",
+      "discount": 80,
+      "orig_cents": 2999,
+      "final_cents": 599,
+      "orig_price_str": "29,99 €",
+      "final_price_str": "5,99 €"
+    },
+    {
+      "appid": "EP4385-CUSA30891_00-6983803568215690",
+      "name": "Kao the Kangaroo",
+      "discount": 80,
+      "orig_cents": 2999,
+      "final_cents": 599,
+      "orig_price_str": "29,99 €",
+      "final_price_str": "5,99 €"
+    },
+    {
       "appid": "EP2601-CUSA13066_00-SP00026000000000",
       "name": "Vigor - The Grim Reaper",
       "discount": 80,
@@ -449,6 +755,33 @@
       "final_cents": 399,
       "orig_price_str": "19,99 €",
       "final_price_str": "3,99 €"
+    },
+    {
+      "appid": "EP5539-CUSA29073_00-7040277275145224",
+      "name": "Young Souls",
+      "discount": 80,
+      "orig_cents": 2499,
+      "final_cents": 499,
+      "orig_price_str": "24,99 €",
+      "final_price_str": "4,99 €"
+    },
+    {
+      "appid": "EP3643-CUSA26358_00-SW3SIEEPS4000000",
+      "name": "Shadow Warrior 3: Definitive Edition | PS4 & PS5",
+      "discount": 80,
+      "orig_cents": 3999,
+      "final_cents": 799,
+      "orig_price_str": "39,99 €",
+      "final_price_str": "7,99 €"
+    },
+    {
+      "appid": "EP3721-CUSA18531_00-1643397538867765",
+      "name": "Summer in Mara + Deiland Bundle",
+      "discount": 80,
+      "orig_cents": 2499,
+      "final_cents": 499,
+      "orig_price_str": "24,99 €",
+      "final_price_str": "4,99 €"
     },
     {
       "appid": "EP7009-PPSA04109_00-7571349600447623",
@@ -469,125 +802,8 @@
       "final_price_str": "4,39 €"
     },
     {
-      "appid": "EP1121-PPSA03414_00-STRANDEDSAILSEU1",
-      "name": "Stranded Sails: Explorers of the Cursed Islands",
-      "discount": 80,
-      "orig_cents": 2499,
-      "final_cents": 499,
-      "orig_price_str": "24,99 €",
-      "final_price_str": "4,99 €"
-    },
-    {
-      "appid": "EP4064-CUSA27919_00-EPICCHEF00000000",
-      "name": "Epic Chef",
-      "discount": 80,
-      "orig_cents": 2499,
-      "final_cents": 499,
-      "orig_price_str": "24,99 €",
-      "final_price_str": "4,99 €"
-    },
-    {
-      "appid": "EP4908-PPSA04921_00-ISM0000000000000",
-      "name": "In Sound Mind",
-      "discount": 80,
-      "orig_cents": 3499,
-      "final_cents": 699,
-      "orig_price_str": "34,99 €",
-      "final_price_str": "6,99 €"
-    },
-    {
-      "appid": "EP6958-CUSA27458_00-GOLFCLUBWASTELAN",
-      "name": "Golf Club Nostalgia",
-      "discount": 80,
-      "orig_cents": 999,
-      "final_cents": 199,
-      "orig_price_str": "9,99 €",
-      "final_price_str": "1,99 €"
-    },
-    {
-      "appid": "EP0114-PPSA01862_00-MANTRUTHBUNDLE00",
-      "name": "Maneater Apex Edition",
-      "discount": 80,
-      "orig_cents": 4999,
-      "final_cents": 999,
-      "orig_price_str": "49,99 €",
-      "final_price_str": "9,99 €"
-    },
-    {
-      "appid": "EP0811-CUSA17905_00-WINDFOLK00000000",
-      "name": "Windfolk: Sky is just the beginning",
-      "discount": 80,
-      "orig_cents": 1099,
-      "final_cents": 219,
-      "orig_price_str": "10,99 €",
-      "final_price_str": "2,19 €"
-    },
-    {
-      "appid": "EP2866-CUSA12376_00-FSWDLCLAKENELSON",
-      "name": "Fishing Sim World: Pro Tour - Lake Nelson",
-      "discount": 80,
-      "orig_cents": 1099,
-      "final_cents": 219,
-      "orig_price_str": "10,99 €",
-      "final_price_str": "2,19 €"
-    },
-    {
-      "appid": "EP0001-PPSA01506_00-GAME000000000000",
-      "name": "Immortals Fenyx Rising™ PS4 & PS5",
-      "discount": 80,
-      "orig_cents": 3999,
-      "final_cents": 799,
-      "orig_price_str": "39,99 €",
-      "final_price_str": "7,99 €"
-    },
-    {
-      "appid": "EP1965-CUSA13834_00-TORCHLIGHT000003",
-      "name": "Torchlight III",
-      "discount": 80,
-      "orig_cents": 3999,
-      "final_cents": 799,
-      "orig_price_str": "39,99 €",
-      "final_price_str": "7,99 €"
-    },
-    {
-      "appid": "EP2866-CUSA12376_00-FISHLAB42BIGLURE",
-      "name": "Fishing Sim World®: Pro Tour - Big Fish Lure Pack",
-      "discount": 80,
-      "orig_cents": 599,
-      "final_cents": 119,
-      "orig_price_str": "5,99 €",
-      "final_price_str": "1,19 €"
-    },
-    {
-      "appid": "EP2866-CUSA12376_00-FISHINGIRISHLAKE",
-      "name": "Fishing Sim World®: Pro Tour - Lough Kerr",
-      "discount": 80,
-      "orig_cents": 799,
-      "final_cents": 159,
-      "orig_price_str": "7,99 €",
-      "final_price_str": "1,59 €"
-    },
-    {
-      "appid": "EP1121-CUSA16677_00-STRANDEDSAILS001",
-      "name": "Stranded Sails - Explorers of the Cursed Islands",
-      "discount": 80,
-      "orig_cents": 2499,
-      "final_cents": 499,
-      "orig_price_str": "24,99 €",
-      "final_price_str": "4,99 €"
-    },
-    {
-      "appid": "EP2866-CUSA12376_00-FISHINGTACKLEBOX",
-      "name": "Fishing Sim World®: Pro Tour - Tackle Box Equipment Pack",
-      "discount": 80,
-      "orig_cents": 599,
-      "final_cents": 119,
-      "orig_price_str": "5,99 €",
-      "final_price_str": "1,19 €"
-    },
-    {
-      "appid": "EP1965-CUSA15355_00-TORCHLIGHT200000",
-      "name": "Torchlight II",
+      "appid": "EP4295-CUSA28433_00-BASSPS40000000EU",
+      "name": "Beyond a Steel Sky",
       "discount": 80,
       "orig_cents": 1999,
       "final_cents": 399,
@@ -595,121 +811,13 @@
       "final_price_str": "3,99 €"
     },
     {
-      "appid": "EP2866-CUSA12376_00-FISHSWGIANTCARP1",
-      "name": "Fishing Sim World®: Pro Tour - Giant Carp Pack",
+      "appid": "EP4295-PPSA03979_00-BASSPS50000000EU",
+      "name": "Beyond a Steel Sky",
       "discount": 80,
-      "orig_cents": 1499,
-      "final_cents": 299,
-      "orig_price_str": "14,99 €",
-      "final_price_str": "2,99 €"
-    },
-    {
-      "appid": "EP4389-CUSA13260_00-MONSTERJAM1EU000",
-      "name": "Monster Jam Steel Titans",
-      "discount": 80,
-      "orig_cents": 3999,
-      "final_cents": 799,
-      "orig_price_str": "39,99 €",
-      "final_price_str": "7,99 €"
-    },
-    {
-      "appid": "EP5099-CUSA14220_00-MASSIRA123456789",
-      "name": "Massira",
-      "discount": 80,
-      "orig_cents": 1299,
-      "final_cents": 259,
-      "orig_price_str": "12,99 €",
-      "final_price_str": "2,59 €"
-    },
-    {
-      "appid": "EP0006-CUSA10416_00-UNRAVELYARNYBNDL",
-      "name": "Unravel-Yarny-Bundle",
-      "discount": 80,
-      "orig_cents": 2999,
-      "final_cents": 599,
-      "orig_price_str": "29,99 €",
-      "final_price_str": "5,99 €"
-    },
-    {
-      "appid": "EP0778-CUSA10936_00-KSU0030000000000",
-      "name": "ARK Park - Jägerpaket",
-      "discount": 80,
-      "orig_cents": 799,
-      "final_cents": 159,
-      "orig_price_str": "7,99 €",
-      "final_price_str": "1,59 €"
-    },
-    {
-      "appid": "EP0778-CUSA10936_00-ARKPARK000000001",
-      "name": "ARK Park",
-      "discount": 80,
-      "orig_cents": 4999,
-      "final_cents": 999,
-      "orig_price_str": "49,99 €",
-      "final_price_str": "9,99 €"
-    },
-    {
-      "appid": "EP0006-CUSA02491_00-ME4RECRUITDELUXE",
-      "name": "Mass Effect™: Andromeda – Deluxe Recruit Edition",
-      "discount": 80,
-      "orig_cents": 3999,
-      "final_cents": 799,
-      "orig_price_str": "39,99 €",
-      "final_price_str": "7,99 €"
-    },
-    {
-      "appid": "EP4389-CUSA04462_00-ELEXRPGPBNGEU001",
-      "name": "ELEX",
-      "discount": 80,
-      "orig_cents": 3999,
-      "final_cents": 799,
-      "orig_price_str": "39,99 €",
-      "final_price_str": "7,99 €"
-    },
-    {
-      "appid": "EP1063-CUSA07272_00-THESILVERCASEPS4",
-      "name": "The Silver Case",
-      "discount": 80,
-      "orig_cents": 2999,
-      "final_cents": 599,
-      "orig_price_str": "29,99 €",
-      "final_price_str": "5,99 €"
-    },
-    {
-      "appid": "EP4295-CUSA05814_00-SUBJECT13SCEE001",
-      "name": "Subject 13",
-      "discount": 80,
-      "orig_cents": 699,
-      "final_cents": 139,
-      "orig_price_str": "6,99 €",
-      "final_price_str": "1,39 €"
-    },
-    {
-      "appid": "EP4064-CUSA01857_00-ESCSUPER00000000",
-      "name": "The Escapists: Supermax Edition",
-      "discount": 80,
-      "orig_cents": 2199,
-      "final_cents": 439,
-      "orig_price_str": "21,99 €",
-      "final_price_str": "4,39 €"
-    },
-    {
-      "appid": "EP4064-CUSA04097_00-THEESCAPISTSWD00",
-      "name": "The Escapists: The Walking Dead",
-      "discount": 80,
-      "orig_cents": 1799,
-      "final_cents": 359,
-      "orig_price_str": "17,99 €",
-      "final_price_str": "3,59 €"
-    },
-    {
-      "appid": "EP4539-CUSA03077_00-DFWG201506101200",
-      "name": "Dynamite Fishing – World Games",
-      "discount": 80,
-      "orig_cents": 499,
-      "final_cents": 99,
-      "orig_price_str": "4,99 €",
-      "final_price_str": "0,99 €"
+      "orig_cents": 1999,
+      "final_cents": 399,
+      "orig_price_str": "19,99 €",
+      "final_price_str": "3,99 €"
     },
     {
       "appid": "EP2659-PPSA04753_00-8648827575154214",
@@ -730,8 +838,62 @@
       "final_price_str": "4,99 €"
     },
     {
+      "appid": "EP4293-PPSA08363_00-AGEAPS5SIEE00000",
+      "name": "Alice Gear Aegis CS Concerto of Simulatrix",
+      "discount": 75,
+      "orig_cents": 2999,
+      "final_cents": 749,
+      "orig_price_str": "29,99 €",
+      "final_price_str": "7,49 €"
+    },
+    {
+      "appid": "EP5938-PPSA07451_00-CLIVENWRENCH0PS5",
+      "name": "Clive 'N' Wrench",
+      "discount": 75,
+      "orig_cents": 2999,
+      "final_cents": 749,
+      "orig_price_str": "29,99 €",
+      "final_price_str": "7,49 €"
+    },
+    {
+      "appid": "EP5938-CUSA33452_00-CLIVENWRENCH0PS4",
+      "name": "Clive 'N' Wrench",
+      "discount": 75,
+      "orig_cents": 2999,
+      "final_cents": 749,
+      "orig_price_str": "29,99 €",
+      "final_price_str": "7,49 €"
+    },
+    {
       "appid": "EP0096-PPSA07820_00-3737584581445516",
       "name": "Rhythm Sprout",
+      "discount": 75,
+      "orig_cents": 1499,
+      "final_cents": 374,
+      "orig_price_str": "14,99 €",
+      "final_price_str": "3,74 €"
+    },
+    {
+      "appid": "EP6853-PPSA05425_00-WWZGAME000000PS5",
+      "name": "World War Z: Year 1 Edition",
+      "discount": 75,
+      "orig_cents": 3999,
+      "final_cents": 999,
+      "orig_price_str": "39,99 €",
+      "final_price_str": "9,99 €"
+    },
+    {
+      "appid": "EP4591-PPSA07368_00-36133263LOTPS5EU",
+      "name": "The Legend of Tianding",
+      "discount": 75,
+      "orig_cents": 1999,
+      "final_cents": 499,
+      "orig_price_str": "19,99 €",
+      "final_price_str": "4,99 €"
+    },
+    {
+      "appid": "EP3643-PPSA09804_00-8621906653515501",
+      "name": "GRIS | PS4 & PS5",
       "discount": 75,
       "orig_cents": 1499,
       "final_cents": 374,
@@ -748,6 +910,69 @@
       "final_price_str": "9,99 €"
     },
     {
+      "appid": "EP4293-PPSA04896_00-2167269118183152",
+      "name": "Inertial Drift",
+      "discount": 75,
+      "orig_cents": 1999,
+      "final_cents": 499,
+      "orig_price_str": "19,99 €",
+      "final_price_str": "4,99 €"
+    },
+    {
+      "appid": "EP4293-PPSA04896_00-3450632244892424",
+      "name": "Inertial Drift - Twilight Rivals Pack",
+      "discount": 75,
+      "orig_cents": 999,
+      "final_cents": 249,
+      "orig_price_str": "9,99 €",
+      "final_price_str": "2,49 €"
+    },
+    {
+      "appid": "EP6704-CUSA31333_00-5835393445151063",
+      "name": "Broken Pieces",
+      "discount": 75,
+      "orig_cents": 2499,
+      "final_cents": 624,
+      "orig_price_str": "24,99 €",
+      "final_price_str": "6,24 €"
+    },
+    {
+      "appid": "EP6704-PPSA08307_00-9442511552792122",
+      "name": "Broken Pieces",
+      "discount": 75,
+      "orig_cents": 2499,
+      "final_cents": 624,
+      "orig_price_str": "24,99 €",
+      "final_price_str": "6,24 €"
+    },
+    {
+      "appid": "EP4293-CUSA26000_00-FALLENSIEEREBELL",
+      "name": "Fallen Knight: Rebellion & Rise Of The Fallen",
+      "discount": 75,
+      "orig_cents": 599,
+      "final_cents": 149,
+      "orig_price_str": "5,99 €",
+      "final_price_str": "1,49 €"
+    },
+    {
+      "appid": "EP4385-CUSA30891_00-KAOLVL0100000000",
+      "name": "Kao the Kangaroo: Oh! Well DLC",
+      "discount": 75,
+      "orig_cents": 499,
+      "final_cents": 124,
+      "orig_price_str": "4,99 €",
+      "final_price_str": "1,24 €"
+    },
+    {
+      "appid": "EP4385-PPSA05594_00-KAOLVL0100000000",
+      "name": "Kao the Kangaroo: Oh! Well DLC",
+      "discount": 75,
+      "orig_cents": 499,
+      "final_cents": 124,
+      "orig_price_str": "4,99 €",
+      "final_price_str": "1,24 €"
+    },
+    {
       "appid": "EP0096-PPSA08194_00-1498387693768159",
       "name": "Asterigos: Curse of the Stars Deluxe Edition",
       "discount": 75,
@@ -755,6 +980,15 @@
       "final_cents": 1124,
       "orig_price_str": "44,99 €",
       "final_price_str": "11,24 €"
+    },
+    {
+      "appid": "EP3643-PPSA07021_00-4587678067289784",
+      "name": "Serious Sam: Siberian Mayhem",
+      "discount": 75,
+      "orig_cents": 1999,
+      "final_cents": 499,
+      "orig_price_str": "19,99 €",
+      "final_price_str": "4,99 €"
     },
     {
       "appid": "EP0096-CUSA28642_00-1999548259803352",
@@ -811,7 +1045,16 @@
       "final_price_str": "6,24 €"
     },
     {
-      "appid": "EP0096-CUSA17801_00-000000000BLUESUN",
+      "appid": "EP4293-CUSA31615_00-SBBRPS4SIEE00000",
+      "name": "Super Bullet Break",
+      "discount": 75,
+      "orig_cents": 1999,
+      "final_cents": 499,
+      "orig_price_str": "19,99 €",
+      "final_price_str": "4,99 €"
+    },
+    {
+      "appid": "EP0096-PPSA05588_00-000000000BLUESUN",
       "name": "Hellpoint - Blue Sun",
       "discount": 75,
       "orig_cents": 999,
@@ -820,7 +1063,7 @@
       "final_price_str": "2,49 €"
     },
     {
-      "appid": "EP0096-PPSA05588_00-000000000BLUESUN",
+      "appid": "EP0096-CUSA17801_00-000000000BLUESUN",
       "name": "Hellpoint - Blue Sun",
       "discount": 75,
       "orig_cents": 999,
@@ -847,6 +1090,96 @@
       "final_price_str": "4,99 €"
     },
     {
+      "appid": "EP2005-PPSA06007_00-QUINTUSABSENTTRU",
+      "name": "Quintus and the Absent Truth PS4 & PS5",
+      "discount": 75,
+      "orig_cents": 999,
+      "final_cents": 249,
+      "orig_price_str": "9,99 €",
+      "final_price_str": "2,49 €"
+    },
+    {
+      "appid": "EP3721-CUSA34678_00-9042042096387818",
+      "name": "Deiland: Pocket Planet",
+      "discount": 75,
+      "orig_cents": 1999,
+      "final_cents": 499,
+      "orig_price_str": "19,99 €",
+      "final_price_str": "4,99 €"
+    },
+    {
+      "appid": "EP3785-PPSA07410_00-OMD3BUNDLE000001",
+      "name": "Orcs Must Die! 3-Bundle",
+      "discount": 75,
+      "orig_cents": 3599,
+      "final_cents": 899,
+      "orig_price_str": "35,99 €",
+      "final_price_str": "8,99 €"
+    },
+    {
+      "appid": "EP4293-PPSA06409_00-ASTNCPS5SIEE0000",
+      "name": "Arcade Spirits: The New Challengers",
+      "discount": 75,
+      "orig_cents": 1999,
+      "final_cents": 499,
+      "orig_price_str": "19,99 €",
+      "final_price_str": "4,99 €"
+    },
+    {
+      "appid": "EP4293-CUSA32097_00-ASTNCPS4SIEE0000",
+      "name": "Arcade Spirits: The New Challengers",
+      "discount": 75,
+      "orig_cents": 1999,
+      "final_cents": 499,
+      "orig_price_str": "19,99 €",
+      "final_price_str": "4,99 €"
+    },
+    {
+      "appid": "EP3785-CUSA29337_00-OMD3BUNDLE000001",
+      "name": "Orcs Must Die! 3-Bundle",
+      "discount": 75,
+      "orig_cents": 3599,
+      "final_cents": 899,
+      "orig_price_str": "35,99 €",
+      "final_price_str": "8,99 €"
+    },
+    {
+      "appid": "EP3785-CUSA27976_00-OMD3BUNDLE000001",
+      "name": "Orcs Must Die! 3-Bundle",
+      "discount": 75,
+      "orig_cents": 3599,
+      "final_cents": 899,
+      "orig_price_str": "35,99 €",
+      "final_price_str": "8,99 €"
+    },
+    {
+      "appid": "EP5661-PPSA04459_00-5766379953570371",
+      "name": "Paradise Killer",
+      "discount": 75,
+      "orig_cents": 1999,
+      "final_cents": 499,
+      "orig_price_str": "19,99 €",
+      "final_price_str": "4,99 €"
+    },
+    {
+      "appid": "EP1470-CUSA15634_00-SIEEWINDJAMMERS2",
+      "name": "Windjammers 2",
+      "discount": 75,
+      "orig_cents": 1999,
+      "final_cents": 499,
+      "orig_price_str": "19,99 €",
+      "final_price_str": "4,99 €"
+    },
+    {
+      "appid": "EP4897-CUSA30842_00-2933074595529736",
+      "name": "Mini Madness",
+      "discount": 75,
+      "orig_cents": 999,
+      "final_cents": 249,
+      "orig_price_str": "9,99 €",
+      "final_price_str": "2,49 €"
+    },
+    {
       "appid": "EP0096-CUSA29967_00-2838410046190969",
       "name": "Happy's Humble Burger Farm",
       "discount": 75,
@@ -865,328 +1198,13 @@
       "final_price_str": "2,24 €"
     },
     {
-      "appid": "EP4064-CUSA25244_00-CROWNTRICK000000",
-      "name": "Crown Trick",
-      "discount": 75,
-      "orig_cents": 1999,
-      "final_cents": 499,
-      "orig_price_str": "19,99 €",
-      "final_price_str": "4,99 €"
-    },
-    {
-      "appid": "EP5190-CUSA26699_00-TRGNMBPS400000EU",
-      "name": "Tetragon",
-      "discount": 75,
-      "orig_cents": 999,
-      "final_cents": 249,
-      "orig_price_str": "9,99 €",
-      "final_price_str": "2,49 €"
-    },
-    {
-      "appid": "EP0096-CUSA10811_00-0214910309857139",
-      "name": "Graveyard Keeper - Game Of Crone",
-      "discount": 75,
-      "orig_cents": 999,
-      "final_cents": 249,
-      "orig_price_str": "9,99 €",
-      "final_price_str": "2,49 €"
-    },
-    {
-      "appid": "EP1482-CUSA27326_00-7592298397743398",
-      "name": "Operation: Tango",
-      "discount": 75,
-      "orig_cents": 1699,
-      "final_cents": 424,
-      "orig_price_str": "16,99 €",
-      "final_price_str": "4,24 €"
-    },
-    {
-      "appid": "EP1482-PPSA03315_00-3899031076458834",
-      "name": "Operation: Tango",
-      "discount": 75,
-      "orig_cents": 1699,
-      "final_cents": 424,
-      "orig_price_str": "16,99 €",
-      "final_price_str": "4,24 €"
-    },
-    {
-      "appid": "EP0096-CUSA24061_00-0792195174652390",
-      "name": "Kill It With Fire",
+      "appid": "EP4293-CUSA26133_00-TEARSOFAVIASIEE4",
+      "name": "Tears of Avia",
       "discount": 75,
       "orig_cents": 1499,
       "final_cents": 374,
       "orig_price_str": "14,99 €",
       "final_price_str": "3,74 €"
-    },
-    {
-      "appid": "EP3430-CUSA19233_00-0000000000RETURN",
-      "name": "Re:Turn - One Way Trip",
-      "discount": 75,
-      "orig_cents": 1199,
-      "final_cents": 299,
-      "orig_price_str": "11,99 €",
-      "final_price_str": "2,99 €"
-    },
-    {
-      "appid": "EP2005-CUSA23479_00-ONEFINGERDEATHP2",
-      "name": "One Finger Death Punch 2",
-      "discount": 75,
-      "orig_cents": 899,
-      "final_cents": 224,
-      "orig_price_str": "8,99 €",
-      "final_price_str": "2,24 €"
-    },
-    {
-      "appid": "EP0096-CUSA10959_00-PARTYHARD2TBSIEE",
-      "name": "Party Hard 2",
-      "discount": 75,
-      "orig_cents": 1999,
-      "final_cents": 499,
-      "orig_price_str": "19,99 €",
-      "final_price_str": "4,99 €"
-    },
-    {
-      "appid": "EP0096-CUSA10959_00-9686019493087446",
-      "name": "Party Hard 2 Collector's Edition",
-      "discount": 75,
-      "orig_cents": 2399,
-      "final_cents": 599,
-      "orig_price_str": "23,99 €",
-      "final_price_str": "5,99 €"
-    },
-    {
-      "appid": "EP0096-CUSA14112_00-SORCHARACTERPACK",
-      "name": "Streets Of Rogue: Character Pack",
-      "discount": 75,
-      "orig_cents": 599,
-      "final_cents": 149,
-      "orig_price_str": "5,99 €",
-      "final_price_str": "1,49 €"
-    },
-    {
-      "appid": "EP0096-CUSA14112_00-6971613197421420",
-      "name": "Streets of Rogue: Character Pack Edition",
-      "discount": 75,
-      "orig_cents": 2199,
-      "final_cents": 549,
-      "orig_price_str": "21,99 €",
-      "final_price_str": "5,49 €"
-    },
-    {
-      "appid": "EP4389-CUSA11112_00-THQNORDEUDESP000",
-      "name": "Desperados III",
-      "discount": 75,
-      "orig_cents": 3999,
-      "final_cents": 999,
-      "orig_price_str": "39,99 €",
-      "final_price_str": "9,99 €"
-    },
-    {
-      "appid": "EP0114-CUSA15252_00-ESPIRE1000000000",
-      "name": "Espire 1: VR Operative",
-      "discount": 75,
-      "orig_cents": 1999,
-      "final_cents": 499,
-      "orig_price_str": "19,99 €",
-      "final_price_str": "4,99 €"
-    },
-    {
-      "appid": "EP0114-CUSA15252_00-ESKFIBNDLEEU0000",
-      "name": "VR-Paket „Espire 1: VR Operative & Killing Floor: Incursion",
-      "discount": 75,
-      "orig_cents": 3999,
-      "final_cents": 999,
-      "orig_price_str": "39,99 €",
-      "final_price_str": "9,99 €"
-    },
-    {
-      "appid": "EP0096-CUSA10811_00-STRANGERSINS0000",
-      "name": "Graveyard Keeper - Stranger Sins",
-      "discount": 75,
-      "orig_cents": 999,
-      "final_cents": 249,
-      "orig_price_str": "9,99 €",
-      "final_price_str": "2,49 €"
-    },
-    {
-      "appid": "EP0096-CUSA14112_00-STREETSOFROGUEEU",
-      "name": "Streets of Rogue",
-      "discount": 75,
-      "orig_cents": 1999,
-      "final_cents": 499,
-      "orig_price_str": "19,99 €",
-      "final_price_str": "4,99 €"
-    },
-    {
-      "appid": "EP0096-CUSA10811_00-GRAVEYARDKEEPER0",
-      "name": "Graveyard Keeper",
-      "discount": 75,
-      "orig_cents": 1999,
-      "final_cents": 499,
-      "orig_price_str": "19,99 €",
-      "final_price_str": "4,99 €"
-    },
-    {
-      "appid": "EP0096-CUSA10811_00-BREAKINGDEAD0000",
-      "name": "Graveyard Keeper - Breaking Dead",
-      "discount": 75,
-      "orig_cents": 499,
-      "final_cents": 124,
-      "orig_price_str": "4,99 €",
-      "final_price_str": "1,24 €"
-    },
-    {
-      "appid": "EP0778-CUSA12817_00-PIXARK0000000001",
-      "name": "PixARK",
-      "discount": 75,
-      "orig_cents": 1999,
-      "final_cents": 499,
-      "orig_price_str": "19,99 €",
-      "final_price_str": "4,99 €"
-    },
-    {
-      "appid": "EP2187-CUSA13501_00-KINGDOMTWOCROWNS",
-      "name": "Kingdom Two Crowns",
-      "discount": 75,
-      "orig_cents": 1899,
-      "final_cents": 474,
-      "orig_price_str": "18,99 €",
-      "final_price_str": "4,74 €"
-    },
-    {
-      "appid": "EP0096-CUSA13970_00-HNHIDEANDSEEK4EU",
-      "name": "Hello Neighbor Hide and Seek",
-      "discount": 75,
-      "orig_cents": 3499,
-      "final_cents": 874,
-      "orig_price_str": "34,99 €",
-      "final_price_str": "8,74 €"
-    },
-    {
-      "appid": "EP0114-CUSA13020_00-ROADREDEMPTION00",
-      "name": "Road Redemption",
-      "discount": 75,
-      "orig_cents": 1999,
-      "final_cents": 499,
-      "orig_price_str": "19,99 €",
-      "final_price_str": "4,99 €"
-    },
-    {
-      "appid": "EP0096-CUSA11675_00-GUTSANDGLORY0000",
-      "name": "Guts & Glory",
-      "discount": 75,
-      "orig_cents": 1499,
-      "final_cents": 374,
-      "orig_price_str": "14,99 €",
-      "final_price_str": "3,74 €"
-    },
-    {
-      "appid": "EP1547-CUSA10572_00-EVERSPACEENC0001",
-      "name": "EVERSPACE™ - Encounters",
-      "discount": 75,
-      "orig_cents": 999,
-      "final_cents": 249,
-      "orig_price_str": "9,99 €",
-      "final_price_str": "2,49 €"
-    },
-    {
-      "appid": "EP0096-CUSA05560_00-SPEEDRUNNERS0001",
-      "name": "FortKnight's Fast Faction",
-      "discount": 75,
-      "orig_cents": 299,
-      "final_cents": 74,
-      "orig_price_str": "2,99 €",
-      "final_price_str": "0,74 €"
-    },
-    {
-      "appid": "EP0096-CUSA05560_00-SPEEDRUNNERS0002",
-      "name": "Mr Quick's Speedy Bunch",
-      "discount": 75,
-      "orig_cents": 299,
-      "final_cents": 74,
-      "orig_price_str": "2,99 €",
-      "final_price_str": "0,74 €"
-    },
-    {
-      "appid": "EP0096-CUSA05560_00-SPEEDRUNNERS0003",
-      "name": "Salem's Sprint Squad",
-      "discount": 75,
-      "orig_cents": 299,
-      "final_cents": 74,
-      "orig_price_str": "2,99 €",
-      "final_price_str": "0,74 €"
-    },
-    {
-      "appid": "EP0096-CUSA05560_00-SPEEDRUNNERS0000",
-      "name": "SpeedRunners",
-      "discount": 75,
-      "orig_cents": 999,
-      "final_cents": 249,
-      "orig_price_str": "9,99 €",
-      "final_price_str": "2,49 €"
-    },
-    {
-      "appid": "EP0096-CUSA05560_00-SPEEDRUNNERS0005",
-      "name": "SpeedRunners Deluxe Edition",
-      "discount": 75,
-      "orig_cents": 1699,
-      "final_cents": 424,
-      "orig_price_str": "16,99 €",
-      "final_price_str": "4,24 €"
-    },
-    {
-      "appid": "EP0096-CUSA05560_00-SPEEDRUNNERS0004",
-      "name": "Trails Pack",
-      "discount": 75,
-      "orig_cents": 299,
-      "final_cents": 74,
-      "orig_price_str": "2,99 €",
-      "final_price_str": "0,74 €"
-    },
-    {
-      "appid": "EP0096-CUSA05472_00-PUNCHCLUB0000000",
-      "name": "Punch Club",
-      "discount": 75,
-      "orig_cents": 999,
-      "final_cents": 249,
-      "orig_price_str": "9,99 €",
-      "final_price_str": "2,49 €"
-    },
-    {
-      "appid": "EP0096-CUSA06489_00-CLUSTERTRUCK0000",
-      "name": "ClusterTruck",
-      "discount": 75,
-      "orig_cents": 1499,
-      "final_cents": 374,
-      "orig_price_str": "14,99 €",
-      "final_price_str": "3,74 €"
-    },
-    {
-      "appid": "EP0096-CUSA06136_00-THEFINALSTATION0",
-      "name": "The Final Station",
-      "discount": 75,
-      "orig_cents": 1499,
-      "final_cents": 374,
-      "orig_price_str": "14,99 €",
-      "final_price_str": "3,74 €"
-    },
-    {
-      "appid": "EP0096-CUSA04545_00-PARTYHARD0000000",
-      "name": "Party Hard",
-      "discount": 75,
-      "orig_cents": 1299,
-      "final_cents": 324,
-      "orig_price_str": "12,99 €",
-      "final_price_str": "3,24 €"
-    },
-    {
-      "appid": "EP0006-CUSA00503_00-DAIDELUXEEDITION",
-      "name": "Dragon Age™: Inquisition Deluxe Edition",
-      "discount": 75,
-      "orig_cents": 1999,
-      "final_cents": 499,
-      "orig_price_str": "19,99 €",
-      "final_price_str": "4,99 €"
     },
     {
       "appid": "EP2005-PPSA10995_00-TWICEREBORN00000",
@@ -1198,6 +1216,15 @@
       "final_price_str": "4,49 €"
     },
     {
+      "appid": "EP4139-PPSA09192_00-CITIESSKYLINESEU",
+      "name": "Cities: Skylines - Remastered",
+      "discount": 70,
+      "orig_cents": 3999,
+      "final_cents": 1199,
+      "orig_price_str": "39,99 €",
+      "final_price_str": "11,99 €"
+    },
+    {
       "appid": "EP2005-PPSA10993_00-THEREDRESSOFMIRA",
       "name": "The Redress of Mira PS4 & PS5",
       "discount": 70,
@@ -1207,6 +1234,24 @@
       "final_price_str": "2,99 €"
     },
     {
+      "appid": "EP0896-PPSA10383_00-RGPETITEADVENTUR",
+      "name": "Petite Adventure PS4™ & PS5™",
+      "discount": 70,
+      "orig_cents": 499,
+      "final_cents": 149,
+      "orig_price_str": "4,99 €",
+      "final_price_str": "1,49 €"
+    },
+    {
+      "appid": "EP2866-PPSA07618_00-TSW3BIRCROSSCITY",
+      "name": "Train Sim World® 3: Birmingham Cross-City Line: Lichfield - Bromsgrove & Redditch",
+      "discount": 70,
+      "orig_cents": 3599,
+      "final_cents": 1079,
+      "orig_price_str": "35,99 €",
+      "final_price_str": "10,79 €"
+    },
+    {
       "appid": "EP7373-CUSA35381_00-7632701641793583",
       "name": "WW2: Bunker Simulator",
       "discount": 70,
@@ -1214,6 +1259,15 @@
       "final_cents": 809,
       "orig_price_str": "26,99 €",
       "final_price_str": "8,09 €"
+    },
+    {
+      "appid": "EP2866-PPSA07618_00-TSW3RAILHEADTREA",
+      "name": "Train Sim World® 3: Rail Head Treatment Train",
+      "discount": 70,
+      "orig_cents": 599,
+      "final_cents": 179,
+      "orig_price_str": "5,99 €",
+      "final_price_str": "1,79 €"
     },
     {
       "appid": "EP6008-CUSA35021_00-PFWRATHINEXSESS0",
@@ -1243,6 +1297,123 @@
       "final_price_str": "3,89 €"
     },
     {
+      "appid": "EP4040-PPSA06629_00-SERIALCLEANERSP5",
+      "name": "Serial Cleaners",
+      "discount": 70,
+      "orig_cents": 2499,
+      "final_cents": 749,
+      "orig_price_str": "24,99 €",
+      "final_price_str": "7,49 €"
+    },
+    {
+      "appid": "EP2866-PPSA07618_00-TSW3GRWESTERNEXP",
+      "name": "Train Sim World® 3: Great Western Express",
+      "discount": 70,
+      "orig_cents": 2999,
+      "final_cents": 899,
+      "orig_price_str": "29,99 €",
+      "final_price_str": "8,99 €"
+    },
+    {
+      "appid": "EP2866-PPSA07618_00-TSW3HAURHEINRUHR",
+      "name": "Train Sim World® 3: Hauptstrecke Rhein-Ruhr",
+      "discount": 70,
+      "orig_cents": 2999,
+      "final_cents": 899,
+      "orig_price_str": "29,99 €",
+      "final_price_str": "8,99 €"
+    },
+    {
+      "appid": "EP2866-PPSA07618_00-TSW3RUHRSIEGNORD",
+      "name": "Train Sim World® 3: Ruhr Sieg Nord: Hagen - Finnentrop",
+      "discount": 70,
+      "orig_cents": 2499,
+      "final_cents": 749,
+      "orig_price_str": "24,99 €",
+      "final_price_str": "7,49 €"
+    },
+    {
+      "appid": "EP2866-PPSA07618_00-TSW3CLINCHFIELDR",
+      "name": "Train Sim World® 3: Clinchfield Railroad: Elkhorn - Dante",
+      "discount": 70,
+      "orig_cents": 2999,
+      "final_cents": 899,
+      "orig_price_str": "29,99 €",
+      "final_price_str": "8,99 €"
+    },
+    {
+      "appid": "EP2866-PPSA07618_00-TSW3HARLEMLINEUS",
+      "name": "Train Sim World® 3: Harlem Line: Grand Central Terminal - North White Plains",
+      "discount": 70,
+      "orig_cents": 2999,
+      "final_cents": 899,
+      "orig_price_str": "29,99 €",
+      "final_price_str": "8,99 €"
+    },
+    {
+      "appid": "EP2866-PPSA07618_00-TSW3CAJONPASSROU",
+      "name": "Train Sim World® 3: Cajon Pass: Barstow - San Bernardino",
+      "discount": 70,
+      "orig_cents": 3599,
+      "final_cents": 1079,
+      "orig_price_str": "35,99 €",
+      "final_price_str": "10,79 €"
+    },
+    {
+      "appid": "EP2866-PPSA07618_00-TSW3CANADIANNOAK",
+      "name": "Train Sim World® 3: Canadian National Oakville Subdivision: Hamilton - Oakville",
+      "discount": 70,
+      "orig_cents": 2499,
+      "final_cents": 749,
+      "orig_price_str": "24,99 €",
+      "final_price_str": "7,49 €"
+    },
+    {
+      "appid": "EP2866-PPSA07618_00-TSW3WURZBURGROUT",
+      "name": "Train Sim World® 3: Schnellfahrstrecke Kassel - Würzburg",
+      "discount": 70,
+      "orig_cents": 3599,
+      "final_cents": 1079,
+      "orig_price_str": "35,99 €",
+      "final_price_str": "10,79 €"
+    },
+    {
+      "appid": "EP2866-PPSA07618_00-TSW3SOUTHHIGHEXT",
+      "name": "Train Sim World® 3: Southeastern Highspeed: London St Pancras - Ashford Intl & Faversham",
+      "discount": 70,
+      "orig_cents": 3599,
+      "final_cents": 1079,
+      "orig_price_str": "35,99 €",
+      "final_price_str": "10,79 €"
+    },
+    {
+      "appid": "EP2866-PPSA07618_00-TSW3LIVRPOOLCREW",
+      "name": "Train Sim World® 3: Spirit of Steam: Liverpool Lime Street - Crewe",
+      "discount": 70,
+      "orig_cents": 3599,
+      "final_cents": 1079,
+      "orig_price_str": "35,99 €",
+      "final_price_str": "10,79 €"
+    },
+    {
+      "appid": "EP2866-PPSA07618_00-TSW3DRESDENCHEMN",
+      "name": "Train Sim World® 3: Tharandter Rampe: Dresden - Chemnitz",
+      "discount": 70,
+      "orig_cents": 2999,
+      "final_cents": 899,
+      "orig_price_str": "29,99 €",
+      "final_price_str": "8,99 €"
+    },
+    {
+      "appid": "EP2866-PPSA07618_00-TSW3CATHCARTLINE",
+      "name": "Train Sim World®: Cathcart Circle Line: Glasgow - Newton & Neilston TSW2 & TSW3 Compatible",
+      "discount": 70,
+      "orig_cents": 2999,
+      "final_cents": 899,
+      "orig_price_str": "29,99 €",
+      "final_price_str": "8,99 €"
+    },
+    {
       "appid": "EP7373-CUSA34915_00-1977337005554698",
       "name": "Alchemist Simulator",
       "discount": 70,
@@ -1250,6 +1421,24 @@
       "final_cents": 719,
       "orig_price_str": "23,99 €",
       "final_price_str": "7,19 €"
+    },
+    {
+      "appid": "EP4389-PPSA05732_00-WAYOFTHEHUNTER00",
+      "name": "Way of the Hunter",
+      "discount": 70,
+      "orig_cents": 2999,
+      "final_cents": 899,
+      "orig_price_str": "29,99 €",
+      "final_price_str": "8,99 €"
+    },
+    {
+      "appid": "EP5609-CUSA31547_00-8949231962824211",
+      "name": "Das Spiel Des Lebens 2",
+      "discount": 70,
+      "orig_cents": 2999,
+      "final_cents": 899,
+      "orig_price_str": "29,99 €",
+      "final_price_str": "8,99 €"
     },
     {
       "appid": "EP4389-CUSA24277_00-SPELLFORCE3CE000",
@@ -1268,6 +1457,33 @@
       "final_cents": 1799,
       "orig_price_str": "59,99 €",
       "final_price_str": "17,99 €"
+    },
+    {
+      "appid": "EP4837-PPSA02962_00-ROBOTREBELLION00",
+      "name": "Deep Rock Galactic - Robot Rebellion Pack",
+      "discount": 70,
+      "orig_cents": 799,
+      "final_cents": 239,
+      "orig_price_str": "7,99 €",
+      "final_price_str": "2,39 €"
+    },
+    {
+      "appid": "EP0177-CUSA33333_00-3349162043290428",
+      "name": "Das Ultimate Sonic Bundle",
+      "discount": 70,
+      "orig_cents": 7999,
+      "final_cents": 2399,
+      "orig_price_str": "79,99 €",
+      "final_price_str": "23,99 €"
+    },
+    {
+      "appid": "EP0177-PPSA03775_00-KAITOFILES000001",
+      "name": "Lost Judgment - \"The Kaito Files\"-Storyerweiterung",
+      "discount": 70,
+      "orig_cents": 2999,
+      "final_cents": 899,
+      "orig_price_str": "29,99 €",
+      "final_price_str": "8,99 €"
     },
     {
       "appid": "EP2005-PPSA05243_00-BEATSOULS0000000",
@@ -1297,152 +1513,8 @@
       "final_price_str": "2,09 €"
     },
     {
-      "appid": "EP2005-PPSA04130_00-VENUSIMPROBDREAM",
-      "name": "Venus: Improbable Dream PS4 & PS5",
-      "discount": 70,
-      "orig_cents": 999,
-      "final_cents": 299,
-      "orig_price_str": "9,99 €",
-      "final_price_str": "2,99 €"
-    },
-    {
-      "appid": "EP2005-PPSA05054_00-WITHOUTESCAPE000",
-      "name": "Without Escape",
-      "discount": 70,
-      "orig_cents": 499,
-      "final_cents": 149,
-      "orig_price_str": "4,99 €",
-      "final_price_str": "1,49 €"
-    },
-    {
-      "appid": "EP0177-PPSA03775_00-ALLINONEPASS1003",
-      "name": "Lost Judgment Season Pass",
-      "discount": 70,
-      "orig_cents": 3499,
-      "final_cents": 1049,
-      "orig_price_str": "34,99 €",
-      "final_price_str": "10,49 €"
-    },
-    {
-      "appid": "EP3729-CUSA23816_00-6396365817141703",
-      "name": "Steamroll: Rustless Bundle",
-      "discount": 70,
-      "orig_cents": 1199,
-      "final_cents": 359,
-      "orig_price_str": "11,99 €",
-      "final_price_str": "3,59 €"
-    },
-    {
-      "appid": "EP2005-PPSA03293_00-KINGDOMOFARCADIA",
-      "name": "Kingdom of Arcadia PS4 & PS5",
-      "discount": 70,
-      "orig_cents": 599,
-      "final_cents": 179,
-      "orig_price_str": "5,99 €",
-      "final_price_str": "1,79 €"
-    },
-    {
-      "appid": "EP2005-CUSA24716_00-TKTN000000000000",
-      "name": "Takotan",
-      "discount": 70,
-      "orig_cents": 699,
-      "final_cents": 209,
-      "orig_price_str": "6,99 €",
-      "final_price_str": "2,09 €"
-    },
-    {
-      "appid": "EP0806-CUSA23256_00-7518662639200921",
-      "name": "Road to Guangdong",
-      "discount": 70,
-      "orig_cents": 1999,
-      "final_cents": 599,
-      "orig_price_str": "19,99 €",
-      "final_price_str": "5,99 €"
-    },
-    {
-      "appid": "EP3717-CUSA16300_00-VOIDBASTARDSGMEU",
-      "name": "Void Bastards",
-      "discount": 70,
-      "orig_cents": 2999,
-      "final_cents": 899,
-      "orig_price_str": "29,99 €",
-      "final_price_str": "8,99 €"
-    },
-    {
-      "appid": "EP2005-CUSA18007_00-WITHOUTESCAPECRO",
-      "name": "Without Escape [Cross-Buy]",
-      "discount": 70,
-      "orig_cents": 449,
-      "final_cents": 134,
-      "orig_price_str": "4,49 €",
-      "final_price_str": "1,34 €"
-    },
-    {
-      "appid": "EP3729-CUSA10025_00-HIVEULTIMATEDIT0",
-      "name": "HIVE: Altenum Wars Ultimate Edition",
-      "discount": 70,
-      "orig_cents": 1399,
-      "final_cents": 419,
-      "orig_price_str": "13,99 €",
-      "final_price_str": "4,19 €"
-    },
-    {
-      "appid": "EP2153-CUSA10073_00-MOTUSDELUXEMA018",
-      "name": "The Path of Motus Deluxe Edition",
-      "discount": 70,
-      "orig_cents": 1799,
-      "final_cents": 539,
-      "orig_price_str": "17,99 €",
-      "final_price_str": "5,39 €"
-    },
-    {
-      "appid": "EP2153-CUSA01698_00-PILLARDELUXEMA18",
-      "name": "Pillar Deluxe Edition",
-      "discount": 70,
-      "orig_cents": 1099,
-      "final_cents": 329,
-      "orig_price_str": "10,99 €",
-      "final_price_str": "3,29 €"
-    },
-    {
-      "appid": "EP4529-CUSA08409_00-ROGUETROOPEREDUX",
-      "name": "Rogue Trooper Redux",
-      "discount": 70,
-      "orig_cents": 2499,
-      "final_cents": 749,
-      "orig_price_str": "24,99 €",
-      "final_price_str": "7,49 €"
-    },
-    {
-      "appid": "EP0806-CUSA07330_00-SHOPPEKEEPEU0000",
-      "name": "Shoppe Keep",
-      "discount": 70,
-      "orig_cents": 1299,
-      "final_cents": 389,
-      "orig_price_str": "12,99 €",
-      "final_price_str": "3,89 €"
-    },
-    {
-      "appid": "EP1904-CUSA08106_00-0004334033028820",
-      "name": "Neon Drive",
-      "discount": 70,
-      "orig_cents": 999,
-      "final_cents": 299,
-      "orig_price_str": "9,99 €",
-      "final_price_str": "2,99 €"
-    },
-    {
-      "appid": "EP0806-CUSA06389_00-CIRCUITBREAKERS0",
-      "name": "CIRCUIT BREAKERS",
-      "discount": 70,
-      "orig_cents": 999,
-      "final_cents": 299,
-      "orig_price_str": "9,99 €",
-      "final_price_str": "2,99 €"
-    },
-    {
-      "appid": "EP0806-CUSA04231_00-SPACEOVERLORDS09",
-      "name": "Space Overlords [Cross-buy]",
+      "appid": "EP4837-PPSA02962_00-3485020448523566",
+      "name": "Deep Rock Galactic - Dark Future Pack",
       "discount": 70,
       "orig_cents": 799,
       "final_cents": 239,
@@ -1450,8 +1522,44 @@
       "final_price_str": "2,39 €"
     },
     {
-      "appid": "EP0806-CUSA05623_00-LASERDISCOBUNDLE",
-      "name": "LASER DISCO DEFENDERS",
+      "appid": "EP4837-PPSA02962_00-2230277827949920",
+      "name": "Deep Rock Galactic - Dawn of the Dread Pack",
+      "discount": 70,
+      "orig_cents": 799,
+      "final_cents": 239,
+      "orig_price_str": "7,99 €",
+      "final_price_str": "2,39 €"
+    },
+    {
+      "appid": "EP4837-PPSA02962_00-9149901069708662",
+      "name": "Deep Rock Galactic - MegaCorp Pack",
+      "discount": 70,
+      "orig_cents": 799,
+      "final_cents": 239,
+      "orig_price_str": "7,99 €",
+      "final_price_str": "2,39 €"
+    },
+    {
+      "appid": "EP4837-PPSA02962_00-DRGRIVALTECPS5EU",
+      "name": "Deep Rock Galactic - Rival Tech",
+      "discount": 70,
+      "orig_cents": 799,
+      "final_cents": 239,
+      "orig_price_str": "7,99 €",
+      "final_price_str": "2,39 €"
+    },
+    {
+      "appid": "EP4837-PPSA02962_00-3842398008492980",
+      "name": "Deep Rock Galactic - Roughneck Pack",
+      "discount": 70,
+      "orig_cents": 799,
+      "final_cents": 239,
+      "orig_price_str": "7,99 €",
+      "final_price_str": "2,39 €"
+    },
+    {
+      "appid": "EP4837-PPSA02962_00-DRGSTARTERPPS5EU",
+      "name": "Deep Rock Galactic - Starter Pack",
       "discount": 70,
       "orig_cents": 999,
       "final_cents": 299,
@@ -1459,58 +1567,40 @@
       "final_price_str": "2,99 €"
     },
     {
-      "appid": "EP0082-CUSA03219_00-STAROCEAN5DGTAL0",
-      "name": "STAR OCEAN: IAF DIGITAL EDITION",
+      "appid": "EP4837-PPSA02962_00-SUPPORTEREUROPS5",
+      "name": "Deep Rock Galactic - Supporter Upgrade",
       "discount": 70,
+      "orig_cents": 1499,
+      "final_cents": 449,
+      "orig_price_str": "14,99 €",
+      "final_price_str": "4,49 €"
+    },
+    {
+      "appid": "EP6197-CUSA29612_00-8207439093790097",
+      "name": "Formula Retro Racing",
+      "discount": 70,
+      "orig_cents": 599,
+      "final_cents": 179,
+      "orig_price_str": "5,99 €",
+      "final_price_str": "1,79 €"
+    },
+    {
+      "appid": "EP4829-PPSA02327_00-OLLIOLLIWORLDRAD",
+      "name": "OlliOlli World Rad Edition (PS4/PS5)",
+      "discount": 67,
       "orig_cents": 2999,
-      "final_cents": 899,
+      "final_cents": 989,
       "orig_price_str": "29,99 €",
-      "final_price_str": "8,99 €"
+      "final_price_str": "9,89 €"
     },
     {
-      "appid": "EP0806-CUSA02897_00-PERFECTUNIVERSE0",
-      "name": "Perfect Universe",
-      "discount": 70,
-      "orig_cents": 999,
-      "final_cents": 299,
-      "orig_price_str": "9,99 €",
-      "final_price_str": "2,99 €"
-    },
-    {
-      "appid": "EP8921-CUSA03056_00-0123012301234567",
-      "name": "Screencheat",
-      "discount": 70,
-      "orig_cents": 1499,
-      "final_cents": 449,
-      "orig_price_str": "14,99 €",
-      "final_price_str": "4,49 €"
-    },
-    {
-      "appid": "EP4042-CUSA00403_00-CASTLESTORM00001",
-      "name": "CastleStorm Definitive Edition",
-      "discount": 70,
-      "orig_cents": 1499,
-      "final_cents": 449,
-      "orig_price_str": "14,99 €",
-      "final_price_str": "4,49 €"
-    },
-    {
-      "appid": "EP0006-CUSA00485_00-PVZGWPS400000000",
-      "name": "Plants vs. Zombies™ Garden Warfare",
-      "discount": 70,
-      "orig_cents": 1999,
-      "final_cents": 599,
-      "orig_price_str": "19,99 €",
-      "final_price_str": "5,99 €"
-    },
-    {
-      "appid": "EP4064-CUSA10870_00-OVERCOOKED2GE000",
-      "name": "Overcooked! 2 - Gourmet Edition",
+      "appid": "EP3040-PPSA06577_00-0525232826244908",
+      "name": "Hundred Days - Winemaking Simulator",
       "discount": 66,
-      "orig_cents": 3999,
-      "final_cents": 1359,
-      "orig_price_str": "39,99 €",
-      "final_price_str": "13,59 €"
+      "orig_cents": 2999,
+      "final_cents": 1019,
+      "orig_price_str": "29,99 €",
+      "final_price_str": "10,19 €"
     },
     {
       "appid": "EP4886-PPSA15216_00-0725792543890273",
@@ -1549,6 +1639,51 @@
       "final_price_str": "2,79 €"
     },
     {
+      "appid": "EP0177-PPSA03490_00-HINOKAMISET00002",
+      "name": "Demon Slayer -Kimetsu no Yaiba- The Hinokami Chronicles: Charakterpass PS4&PS5",
+      "discount": 65,
+      "orig_cents": 2499,
+      "final_cents": 874,
+      "orig_price_str": "24,99 €",
+      "final_price_str": "8,74 €"
+    },
+    {
+      "appid": "EP3446-PPSA07370_00-7964977575636485",
+      "name": "MADiSON",
+      "discount": 65,
+      "orig_cents": 3499,
+      "final_cents": 1224,
+      "orig_price_str": "34,99 €",
+      "final_price_str": "12,24 €"
+    },
+    {
+      "appid": "EP3446-CUSA33324_00-3151337674646164",
+      "name": "MADiSON",
+      "discount": 65,
+      "orig_cents": 3499,
+      "final_cents": 1224,
+      "orig_price_str": "34,99 €",
+      "final_price_str": "12,24 €"
+    },
+    {
+      "appid": "EP0290-CUSA26922_00-GODFALLULTIMATE0",
+      "name": "Godfall Ultimate Edition",
+      "discount": 65,
+      "orig_cents": 3999,
+      "final_cents": 1399,
+      "orig_price_str": "39,99 €",
+      "final_price_str": "13,99 €"
+    },
+    {
+      "appid": "EP0290-PPSA01349_00-GODFALLULTIMATE0",
+      "name": "Godfall Ultimate Edition",
+      "discount": 65,
+      "orig_cents": 3999,
+      "final_cents": 1399,
+      "orig_price_str": "39,99 €",
+      "final_price_str": "13,99 €"
+    },
+    {
       "appid": "EP6087-PPSA05610_00-1221784256863423",
       "name": "Outbreak: Contagious Memories",
       "discount": 65,
@@ -1567,67 +1702,13 @@
       "final_price_str": "10,49 €"
     },
     {
-      "appid": "EP4060-CUSA26856_00-MARYSKELTERFIN00",
-      "name": "Mary Skelter Finale",
-      "discount": 65,
-      "orig_cents": 4999,
-      "final_cents": 1749,
-      "orig_price_str": "49,99 €",
-      "final_price_str": "17,49 €"
-    },
-    {
-      "appid": "EP8062-PPSA03861_00-5987585141479782",
-      "name": "CATS OF WAR",
-      "discount": 65,
-      "orig_cents": 899,
-      "final_cents": 314,
-      "orig_price_str": "8,99 €",
-      "final_price_str": "3,14 €"
-    },
-    {
-      "appid": "EP8062-PPSA02760_00-6475207641337657",
-      "name": "RACING BROS",
-      "discount": 65,
-      "orig_cents": 899,
-      "final_cents": 314,
-      "orig_price_str": "8,99 €",
-      "final_price_str": "3,14 €"
-    },
-    {
-      "appid": "EP8062-PPSA05373_00-9775821432955732",
-      "name": "The Angry 4",
-      "discount": 65,
-      "orig_cents": 1499,
-      "final_cents": 524,
-      "orig_price_str": "14,99 €",
-      "final_price_str": "5,24 €"
-    },
-    {
-      "appid": "EP8062-CUSA20191_00-3001199027585589",
-      "name": "DASHBALL",
+      "appid": "EP2005-PPSA05441_00-PGMAHJONGGBBUNDL",
+      "name": "Pretty Girls Mahjong Solitaire Green + Blue Bundle (PS4 & PS5)",
       "discount": 65,
       "orig_cents": 999,
       "final_cents": 349,
       "orig_price_str": "9,99 €",
       "final_price_str": "3,49 €"
-    },
-    {
-      "appid": "EP4060-CUSA15724_00-VARNIR0000000000",
-      "name": "Dragon Star Varnir™",
-      "discount": 65,
-      "orig_cents": 2999,
-      "final_cents": 1049,
-      "orig_price_str": "29,99 €",
-      "final_price_str": "10,49 €"
-    },
-    {
-      "appid": "EP2005-CUSA13677_00-FASTSTRIKERCROSS",
-      "name": "Fast Striker [Cross-Buy]",
-      "discount": 65,
-      "orig_cents": 699,
-      "final_cents": 244,
-      "orig_price_str": "6,99 €",
-      "final_price_str": "2,44 €"
     },
     {
       "appid": "EP0896-PPSA10701_00-RATAGAMETHEGUISE",
@@ -1639,6 +1720,78 @@
       "final_price_str": "2,39 €"
     },
     {
+      "appid": "EP4040-PPSA07531_00-ROGUESPIRIT00000",
+      "name": "Rogue Spirit",
+      "discount": 60,
+      "orig_cents": 1999,
+      "final_cents": 799,
+      "orig_price_str": "19,99 €",
+      "final_price_str": "7,99 €"
+    },
+    {
+      "appid": "EP6853-PPSA05425_00-WWZZEKEDLC0000EU",
+      "name": "World War Z - Zeke Hunter Weapons Pack",
+      "discount": 60,
+      "orig_cents": 499,
+      "final_cents": 199,
+      "orig_price_str": "4,99 €",
+      "final_price_str": "1,99 €"
+    },
+    {
+      "appid": "EP1003-CUSA07377_00-COLOSSUSPDLC0001",
+      "name": "Wolfenstein® II: Die Abenteuer des Revolverhelden Joe (DLC 1)",
+      "discount": 60,
+      "orig_cents": 999,
+      "final_cents": 399,
+      "orig_price_str": "9,99 €",
+      "final_price_str": "3,99 €"
+    },
+    {
+      "appid": "EP1003-CUSA07377_00-COLOSSUSPDLC0002",
+      "name": "Wolfenstein® II: Die Tagebücher von Agentin Stiller Tod -DLC 2",
+      "discount": 60,
+      "orig_cents": 999,
+      "final_cents": 399,
+      "orig_price_str": "9,99 €",
+      "final_price_str": "3,99 €"
+    },
+    {
+      "appid": "EP1003-CUSA07377_00-COLOSSUSPDLC0003",
+      "name": "Wolfenstein® II: Die unglaublichen Taten von Captain Wilkins",
+      "discount": 60,
+      "orig_cents": 999,
+      "final_cents": 399,
+      "orig_price_str": "9,99 €",
+      "final_price_str": "3,99 €"
+    },
+    {
+      "appid": "EP1549-PPSA02401_00-0390571744337777",
+      "name": "Car Mechanic Simulator 2021 - Drag Racing DLC",
+      "discount": 60,
+      "orig_cents": 1499,
+      "final_cents": 599,
+      "orig_price_str": "14,99 €",
+      "final_price_str": "5,99 €"
+    },
+    {
+      "appid": "EP2866-PPSA07618_00-TSW3EASTCOASTWAY",
+      "name": "Train Sim World® 3: East Coastway: Brighton - Eastbourne & Seaford",
+      "discount": 60,
+      "orig_cents": 2999,
+      "final_cents": 1199,
+      "orig_price_str": "29,99 €",
+      "final_price_str": "11,99 €"
+    },
+    {
+      "appid": "EP4068-PPSA06463_00-SNOOKER000000001",
+      "name": "Snooker Nation Championship",
+      "discount": 60,
+      "orig_cents": 749,
+      "final_cents": 299,
+      "orig_price_str": "7,49 €",
+      "final_price_str": "2,99 €"
+    },
+    {
       "appid": "EP6853-PPSA05850_00-R2DELUXE00000000",
       "name": "Redout 2 - Deluxe Edition",
       "discount": 60,
@@ -1646,6 +1799,33 @@
       "final_cents": 1399,
       "orig_price_str": "34,99 €",
       "final_price_str": "13,99 €"
+    },
+    {
+      "appid": "EP0811-PPSA06829_00-6438084285076966",
+      "name": "Insomnis",
+      "discount": 60,
+      "orig_cents": 1999,
+      "final_cents": 799,
+      "orig_price_str": "19,99 €",
+      "final_price_str": "7,99 €"
+    },
+    {
+      "appid": "EP4068-PPSA06467_00-POOLNATIONFX0001",
+      "name": "Pool Nation",
+      "discount": 60,
+      "orig_cents": 899,
+      "final_cents": 359,
+      "orig_price_str": "8,99 €",
+      "final_price_str": "3,59 €"
+    },
+    {
+      "appid": "EP5539-CUSA30994_00-INFERNAXTACSIEE0",
+      "name": "Infernax",
+      "discount": 60,
+      "orig_cents": 1999,
+      "final_cents": 799,
+      "orig_price_str": "19,99 €",
+      "final_price_str": "7,99 €"
     },
     {
       "appid": "EP2005-PPSA03111_00-TRIGGERWITCH0000",
@@ -1657,148 +1837,13 @@
       "final_price_str": "5,99 €"
     },
     {
-      "appid": "EP4064-PPSA01526_00-5089796690430872",
-      "name": "Worms Rumble - Spaceworm and Alien Double Pack",
-      "discount": 60,
-      "orig_cents": 499,
-      "final_cents": 199,
-      "orig_price_str": "4,99 €",
-      "final_price_str": "1,99 €"
-    },
-    {
-      "appid": "EP4064-PPSA01526_00-7541289156125648",
-      "name": "Worms Rumble - Bank Heist Double Pack",
-      "discount": 60,
-      "orig_cents": 499,
-      "final_cents": 199,
-      "orig_price_str": "4,99 €",
-      "final_price_str": "1,99 €"
-    },
-    {
-      "appid": "EP4064-PPSA01526_00-8610191331250896",
-      "name": "Worms Rumble - Cats & Dogs Double Pack",
-      "discount": 60,
-      "orig_cents": 499,
-      "final_cents": 199,
-      "orig_price_str": "4,99 €",
-      "final_price_str": "1,99 €"
-    },
-    {
-      "appid": "EP4064-PPSA01526_00-1430875931599000",
-      "name": "Worms Rumble - Honor & Death Pack",
-      "discount": 60,
-      "orig_cents": 499,
-      "final_cents": 199,
-      "orig_price_str": "4,99 €",
-      "final_price_str": "1,99 €"
-    },
-    {
-      "appid": "EP4064-PPSA01526_00-6680816560567338",
-      "name": "Worms Rumble - Armageddon Weapon Skin Pack",
-      "discount": 60,
-      "orig_cents": 249,
-      "final_cents": 99,
-      "orig_price_str": "2,49 €",
-      "final_price_str": "0,99 €"
-    },
-    {
-      "appid": "EP4064-PPSA01526_00-6971478859694973",
-      "name": "Worms Rumble - Captain & Shark Double Pack",
-      "discount": 60,
-      "orig_cents": 499,
-      "final_cents": 199,
-      "orig_price_str": "4,99 €",
-      "final_price_str": "1,99 €"
-    },
-    {
-      "appid": "EP4064-PPSA01526_00-1037716983587297",
-      "name": "Worms Rumble - Emote Pack",
-      "discount": 60,
-      "orig_cents": 399,
-      "final_cents": 159,
-      "orig_price_str": "3,99 €",
-      "final_price_str": "1,59 €"
-    },
-    {
-      "appid": "EP4064-PPSA01526_00-4894921215769157",
-      "name": "Worms Rumble - Action All-Stars Pack",
-      "discount": 60,
-      "orig_cents": 499,
-      "final_cents": 199,
-      "orig_price_str": "4,99 €",
-      "final_price_str": "1,99 €"
-    },
-    {
-      "appid": "EP4064-PPSA01526_00-6388244890578105",
-      "name": "Worms Rumble - Legends Pack",
-      "discount": 60,
-      "orig_cents": 799,
-      "final_cents": 319,
-      "orig_price_str": "7,99 €",
-      "final_price_str": "3,19 €"
-    },
-    {
-      "appid": "EP4403-PPSA02271_00-TESLAFORCE000000",
-      "name": "Tesla Force PS4 & PS5",
-      "discount": 60,
-      "orig_cents": 1499,
-      "final_cents": 599,
-      "orig_price_str": "14,99 €",
-      "final_price_str": "5,99 €"
-    },
-    {
-      "appid": "EP5778-CUSA16688_00-MEGAQUARIUM00000",
-      "name": "Megaquarium",
-      "discount": 60,
-      "orig_cents": 2399,
-      "final_cents": 959,
-      "orig_price_str": "23,99 €",
-      "final_price_str": "9,59 €"
-    },
-    {
-      "appid": "EP0006-CUSA10852_00-PVZGW3BASEGAME00",
-      "name": "Plants vs. Zombies™: Schlacht um Neighborville",
-      "discount": 60,
-      "orig_cents": 1999,
-      "final_cents": 799,
-      "orig_price_str": "19,99 €",
-      "final_price_str": "7,99 €"
-    },
-    {
-      "appid": "EP9000-CUSA02974_00-HELLDIVERSSCEE00",
-      "name": "HELLDIVERS™: Über-Erde-Ultimate-Edition",
-      "discount": 60,
-      "orig_cents": 2999,
-      "final_cents": 1199,
-      "orig_price_str": "29,99 €",
-      "final_price_str": "11,99 €"
-    },
-    {
-      "appid": "EP1003-CUSA00375_00-EVILWITHINDLC003",
-      "name": "The Executioner",
-      "discount": 60,
+      "appid": "EP3359-CUSA08368_00-THCOTWHIRSCHVTCP",
+      "name": "theHunter: Call of the Wild™ - Hirschfelden Veteran Cosmetic Pack",
+      "discount": 55,
       "orig_cents": 299,
-      "final_cents": 119,
+      "final_cents": 134,
       "orig_price_str": "2,99 €",
-      "final_price_str": "1,19 €"
-    },
-    {
-      "appid": "EP1003-CUSA00375_00-EVILWITHINDLC002",
-      "name": "The Consequence",
-      "discount": 60,
-      "orig_cents": 499,
-      "final_cents": 199,
-      "orig_price_str": "4,99 €",
-      "final_price_str": "1,99 €"
-    },
-    {
-      "appid": "EP1003-CUSA00375_00-EVILWITHINDLC001",
-      "name": "The Assignment",
-      "discount": 60,
-      "orig_cents": 499,
-      "final_cents": 199,
-      "orig_price_str": "4,99 €",
-      "final_price_str": "1,99 €"
+      "final_price_str": "1,34 €"
     },
     {
       "appid": "EP3359-CUSA08368_00-THCOTWHUNTPOWERP",
@@ -1828,58 +1873,40 @@
       "final_price_str": "11,24 €"
     },
     {
-      "appid": "EP3359-CUSA08368_00-THCOTWWEAPON4DLC",
-      "name": "theHunter: Call of the Wild - Smoking Barrels Weapon Pack",
+      "appid": "EP6194-CUSA25317_00-9615120543371414",
+      "name": "STRIDE",
       "discount": 55,
-      "orig_cents": 399,
-      "final_cents": 179,
-      "orig_price_str": "3,99 €",
-      "final_price_str": "1,79 €"
+      "orig_cents": 1999,
+      "final_cents": 899,
+      "orig_price_str": "19,99 €",
+      "final_price_str": "8,99 €"
     },
     {
-      "appid": "EP3359-CUSA08368_00-THCOWRESERVE7DLC",
-      "name": "theHunter: Call of the Wild - Cuatro Colinas Game Reserve",
+      "appid": "EP6501-CUSA30203_00-3287173753715939",
+      "name": "Don't Be Afraid",
       "discount": 55,
-      "orig_cents": 799,
-      "final_cents": 359,
-      "orig_price_str": "7,99 €",
-      "final_price_str": "3,59 €"
+      "orig_cents": 999,
+      "final_cents": 449,
+      "orig_price_str": "9,99 €",
+      "final_price_str": "4,49 €"
     },
     {
-      "appid": "EP3359-CUSA08368_00-THCOWTLSASEKADLC",
-      "name": "theHunter: Call of the Wild - Saseka Safari Trophy Lodge",
-      "discount": 55,
-      "orig_cents": 399,
-      "final_cents": 179,
-      "orig_price_str": "3,99 €",
-      "final_price_str": "1,79 €"
+      "appid": "EP5506-CUSA39281_00-FRIDO00000000000",
+      "name": "Frido",
+      "discount": 51,
+      "orig_cents": 499,
+      "final_cents": 244,
+      "orig_price_str": "4,99 €",
+      "final_price_str": "2,44 €"
     },
     {
-      "appid": "EP3359-CUSA08368_00-THCOTWNGTHUNTDLC",
-      "name": "theHunter: Call of the Wild - High-Tech Hunting Pack",
-      "discount": 55,
-      "orig_cents": 399,
-      "final_cents": 179,
-      "orig_price_str": "3,99 €",
-      "final_price_str": "1,79 €"
-    },
-    {
-      "appid": "EP3359-CUSA08368_00-THCOTWEQPPCK2DLC",
-      "name": "theHunter: Call of the Wild - Treestand & Tripod Pack",
-      "discount": 55,
-      "orig_cents": 399,
-      "final_cents": 179,
-      "orig_price_str": "3,99 €",
-      "final_price_str": "1,79 €"
-    },
-    {
-      "appid": "EP3359-CUSA08368_00-THCOTWPATAGONDLC",
-      "name": "theHunter: Call of the Wild - Parque Fernando",
-      "discount": 55,
-      "orig_cents": 799,
-      "final_cents": 359,
-      "orig_price_str": "7,99 €",
-      "final_price_str": "3,59 €"
+      "appid": "EP5506-CUSA39340_00-COLLABBALL000000",
+      "name": "Collab Ball",
+      "discount": 51,
+      "orig_cents": 499,
+      "final_cents": 244,
+      "orig_price_str": "4,99 €",
+      "final_price_str": "2,44 €"
     },
     {
       "appid": "EP1762-PPSA10975_00-BROKPS5000000000",
@@ -1891,8 +1918,98 @@
       "final_price_str": "9,99 €"
     },
     {
+      "appid": "EP8151-CUSA41034_00-0776216850246597",
+      "name": "W.A.R.P.",
+      "discount": 50,
+      "orig_cents": 799,
+      "final_cents": 399,
+      "orig_price_str": "7,99 €",
+      "final_price_str": "3,99 €"
+    },
+    {
       "appid": "EP4042-PPSA08758_00-PINBALLFXELDER0K",
       "name": "Pinball FX - Wrath of the Elder Gods",
+      "discount": 50,
+      "orig_cents": 499,
+      "final_cents": 249,
+      "orig_price_str": "4,99 €",
+      "final_price_str": "2,49 €"
+    },
+    {
+      "appid": "EP4122-CUSA13645_00-V2EUABSENTFRIEND",
+      "name": "Warhammer: Vermintide 2 - Absent Friends Collection",
+      "discount": 50,
+      "orig_cents": 2499,
+      "final_cents": 1249,
+      "orig_price_str": "24,99 €",
+      "final_price_str": "12,49 €"
+    },
+    {
+      "appid": "EP4122-CUSA13645_00-V2EUBURNINGSOUL0",
+      "name": "Warhammer: Vermintide 2 Cosmetic - Burning Soul",
+      "discount": 50,
+      "orig_cents": 799,
+      "final_cents": 399,
+      "orig_price_str": "7,99 €",
+      "final_price_str": "3,99 €"
+    },
+    {
+      "appid": "EP4122-CUSA13645_00-V2EUDREADLORDSAR",
+      "name": "Warhammer: Vermintide 2 Cosmetic - Dreadlord's Array",
+      "discount": 50,
+      "orig_cents": 799,
+      "final_cents": 399,
+      "orig_price_str": "7,99 €",
+      "final_price_str": "3,99 €"
+    },
+    {
+      "appid": "EP4122-CUSA13645_00-V2EUKNIGHTOFBLAZ",
+      "name": "Warhammer: Vermintide 2 Cosmetic - Knight of the Blazing Sun",
+      "discount": 50,
+      "orig_cents": 799,
+      "final_cents": 399,
+      "orig_price_str": "7,99 €",
+      "final_price_str": "3,99 €"
+    },
+    {
+      "appid": "EP4122-CUSA13645_00-V2EURAMBLINGRANG",
+      "name": "Warhammer: Vermintide 2 Cosmetic - Rambling Ranger",
+      "discount": 50,
+      "orig_cents": 799,
+      "final_cents": 399,
+      "orig_price_str": "7,99 €",
+      "final_price_str": "3,99 €"
+    },
+    {
+      "appid": "EP4122-CUSA13645_00-V2EURELENTLESSRE",
+      "name": "Warhammer: Vermintide 2 Cosmetic - Relentless Reiklander",
+      "discount": 50,
+      "orig_cents": 799,
+      "final_cents": 399,
+      "orig_price_str": "7,99 €",
+      "final_price_str": "3,99 €"
+    },
+    {
+      "appid": "EP0082-PPSA06527_00-VPRPS5EU00000001",
+      "name": "VALKYRIE PROFILE: LENNETH",
+      "discount": 50,
+      "orig_cents": 1999,
+      "final_cents": 999,
+      "orig_price_str": "19,99 €",
+      "final_price_str": "9,99 €"
+    },
+    {
+      "appid": "EP4008-PPSA06596_00-TETRA00000000000",
+      "name": "Tetraminos",
+      "discount": 50,
+      "orig_cents": 999,
+      "final_cents": 499,
+      "orig_price_str": "9,99 €",
+      "final_price_str": "4,99 €"
+    },
+    {
+      "appid": "EP4295-PPSA02771_00-HORSEDLCBUNDLEEN",
+      "name": "Irish Cob DLC - Horse Tales: Rette Emerald Valley",
       "discount": 50,
       "orig_cents": 499,
       "final_cents": 249,
@@ -1918,17 +2035,179 @@
       "final_price_str": "7,49 €"
     },
     {
-      "appid": "EP8916-PPSA04119_00-5532510806615494",
-      "name": "Shantae: Half-Genie Hero - Ultimate Edition",
+      "appid": "EP2696-CUSA36534_00-9460055470032828",
+      "name": "Run Sausage Run!",
       "discount": 50,
-      "orig_cents": 2999,
-      "final_cents": 1499,
-      "orig_price_str": "29,99 €",
-      "final_price_str": "14,99 €"
+      "orig_cents": 499,
+      "final_cents": 249,
+      "orig_price_str": "4,99 €",
+      "final_price_str": "2,49 €"
     },
     {
-      "appid": "EP0896-CUSA20264_00-DISTRAINTCOLLECT",
-      "name": "DISTRAINT Collection",
+      "appid": "EP4295-CUSA26372_00-0258001151050490",
+      "name": "Irish Cob DLC - Horse Tales: Rette Emerald Valley",
+      "discount": 50,
+      "orig_cents": 499,
+      "final_cents": 249,
+      "orig_price_str": "4,99 €",
+      "final_price_str": "2,49 €"
+    },
+    {
+      "appid": "EP8151-CUSA37535_00-5946527224077423",
+      "name": "Escape String",
+      "discount": 50,
+      "orig_cents": 899,
+      "final_cents": 449,
+      "orig_price_str": "8,99 €",
+      "final_price_str": "4,49 €"
+    },
+    {
+      "appid": "EP3597-PPSA09727_00-LETTERBOXBYPOWGI",
+      "name": "Letterbox by POWGI PS4 & PS5",
+      "discount": 50,
+      "orig_cents": 799,
+      "final_cents": 399,
+      "orig_price_str": "7,99 €",
+      "final_price_str": "3,99 €"
+    },
+    {
+      "appid": "EP8151-CUSA35627_00-0407305687414252",
+      "name": "Last Beat Enhanced",
+      "discount": 50,
+      "orig_cents": 1199,
+      "final_cents": 599,
+      "orig_price_str": "11,99 €",
+      "final_price_str": "5,99 €"
+    },
+    {
+      "appid": "EP0006-CUSA09216_00-TS4EP12000000000",
+      "name": "Die Sims™ 4 Highschool-Jahre-Erweiterungspack",
+      "discount": 50,
+      "orig_cents": 3999,
+      "final_cents": 1999,
+      "orig_price_str": "39,99 €",
+      "final_price_str": "19,99 €"
+    },
+    {
+      "appid": "EP4060-CUSA32315_00-DUSKDIVER2000001",
+      "name": "Dusk Diver 2",
+      "discount": 50,
+      "orig_cents": 4999,
+      "final_cents": 2499,
+      "orig_price_str": "49,99 €",
+      "final_price_str": "24,99 €"
+    },
+    {
+      "appid": "EP4060-PPSA06565_00-DUSKDIVER2000001",
+      "name": "Dusk Diver 2",
+      "discount": 50,
+      "orig_cents": 4999,
+      "final_cents": 2499,
+      "orig_price_str": "49,99 €",
+      "final_price_str": "24,99 €"
+    },
+    {
+      "appid": "EP8151-CUSA34692_00-3249711398104833",
+      "name": "Dyna Bomb 2",
+      "discount": 50,
+      "orig_cents": 1499,
+      "final_cents": 749,
+      "orig_price_str": "14,99 €",
+      "final_price_str": "7,49 €"
+    },
+    {
+      "appid": "EP4389-PPSA05732_00-WOTHSEASONPASS00",
+      "name": "Way of the Hunter - Map Pack 1",
+      "discount": 50,
+      "orig_cents": 1999,
+      "final_cents": 999,
+      "orig_price_str": "19,99 €",
+      "final_price_str": "9,99 €"
+    },
+    {
+      "appid": "EP8151-CUSA34759_00-5006178488419655",
+      "name": "After Wave: Downfall",
+      "discount": 50,
+      "orig_cents": 1499,
+      "final_cents": 749,
+      "orig_price_str": "14,99 €",
+      "final_price_str": "7,49 €"
+    },
+    {
+      "appid": "EP3597-PPSA08007_00-SIXTYWORDSBYPOWG",
+      "name": "Sixty Words by POWGI PS4 & PS5",
+      "discount": 50,
+      "orig_cents": 799,
+      "final_cents": 399,
+      "orig_price_str": "7,99 €",
+      "final_price_str": "3,99 €"
+    },
+    {
+      "appid": "EP4122-CUSA13645_00-V2EUDEFENDEROFTH",
+      "name": "Warhammer: Vermintide 2 Cosmetic - Defender of the Eight Peaks",
+      "discount": 50,
+      "orig_cents": 799,
+      "final_cents": 399,
+      "orig_price_str": "7,99 €",
+      "final_price_str": "3,99 €"
+    },
+    {
+      "appid": "EP4122-CUSA13645_00-V2EUHUNTSMARSHAL",
+      "name": "Warhammer: Vermintide 2 Cosmetic - Huntsmarshal's Raiment",
+      "discount": 50,
+      "orig_cents": 799,
+      "final_cents": 399,
+      "orig_price_str": "7,99 €",
+      "final_price_str": "3,99 €"
+    },
+    {
+      "appid": "EP4122-CUSA13645_00-V2EUPHOENIXKINGS",
+      "name": "Warhammer: Vermintide 2 Cosmetic - Phoenix King's Bodyguard",
+      "discount": 50,
+      "orig_cents": 799,
+      "final_cents": 399,
+      "orig_price_str": "7,99 €",
+      "final_price_str": "3,99 €"
+    },
+    {
+      "appid": "EP4122-CUSA13645_00-V2EUROBESOFTHEIL",
+      "name": "Warhammer: Vermintide 2 Cosmetic - Robes of the Illuminator",
+      "discount": 50,
+      "orig_cents": 799,
+      "final_cents": 399,
+      "orig_price_str": "7,99 €",
+      "final_price_str": "3,99 €"
+    },
+    {
+      "appid": "EP4122-CUSA13645_00-V2EUSIGMARSPROPH",
+      "name": "Warhammer: Vermintide 2 Cosmetic - Sigmar's Prophet",
+      "discount": 50,
+      "orig_cents": 799,
+      "final_cents": 399,
+      "orig_price_str": "7,99 €",
+      "final_price_str": "3,99 €"
+    },
+    {
+      "appid": "EP4122-CUSA13645_00-V2EUUNSUNGHEROES",
+      "name": "Warhammer: Vermintide 2 - Unsung Heroes Collection",
+      "discount": 50,
+      "orig_cents": 2399,
+      "final_cents": 1199,
+      "orig_price_str": "23,99 €",
+      "final_price_str": "11,99 €"
+    },
+    {
+      "appid": "EP0700-CUSA08767_00-NTBSSPASS0000005",
+      "name": "NARUTO TO BORUTO: SHINOBI STRIKER Season Pass 5",
+      "discount": 50,
+      "orig_cents": 1499,
+      "final_cents": 749,
+      "orig_price_str": "14,99 €",
+      "final_price_str": "7,49 €"
+    },
+    {
+      "appid": "EP3245-CUSA33071_00-SLBEHINDTHEFRAME",
+      "name": "Behind the Frame: Das schönste Bild",
       "discount": 50,
       "orig_cents": 1099,
       "final_cents": 549,
@@ -1936,17 +2215,62 @@
       "final_price_str": "5,49 €"
     },
     {
-      "appid": "EP1063-CUSA27397_00-0CALIGULAEFFECT2",
-      "name": "The Caligula Effect 2",
+      "appid": "EP4122-CUSA13645_00-V2EUELITHISPILGR",
+      "name": "Warhammer: Vermintide 2 Cosmetic - Elithis Pilgrimage",
       "discount": 50,
-      "orig_cents": 4999,
-      "final_cents": 2499,
-      "orig_price_str": "49,99 €",
-      "final_price_str": "24,99 €"
+      "orig_cents": 599,
+      "final_cents": 299,
+      "orig_price_str": "5,99 €",
+      "final_price_str": "2,99 €"
     },
     {
-      "appid": "EP6126-CUSA27632_00-5373069467649643",
-      "name": "Unspottable",
+      "appid": "EP4122-CUSA13645_00-V2EUMOLTENSOUL00",
+      "name": "Warhammer: Vermintide 2 Cosmetic - Molten Soul",
+      "discount": 50,
+      "orig_cents": 799,
+      "final_cents": 399,
+      "orig_price_str": "7,99 €",
+      "final_price_str": "3,99 €"
+    },
+    {
+      "appid": "EP4122-CUSA13645_00-V2EUTEMPLARHERAL",
+      "name": "Warhammer: Vermintide 2 Cosmetic - Templar Herald",
+      "discount": 50,
+      "orig_cents": 799,
+      "final_cents": 399,
+      "orig_price_str": "7,99 €",
+      "final_price_str": "3,99 €"
+    },
+    {
+      "appid": "EP4122-CUSA13645_00-V2EUVARAGZA00000",
+      "name": "Warhammer: Vermintide 2 Cosmetic - Varagza",
+      "discount": 50,
+      "orig_cents": 799,
+      "final_cents": 399,
+      "orig_price_str": "7,99 €",
+      "final_price_str": "3,99 €"
+    },
+    {
+      "appid": "EP4122-CUSA13645_00-V2EUWANDERERSINT",
+      "name": "Warhammer: Vermintide 2 Cosmetic - Wanderers in the Wild Collection",
+      "discount": 50,
+      "orig_cents": 2399,
+      "final_cents": 1199,
+      "orig_price_str": "23,99 €",
+      "final_price_str": "11,99 €"
+    },
+    {
+      "appid": "EP4122-CUSA13645_00-V2EUWILDHEATHWAR",
+      "name": "Warhammer: Vermintide 2 Cosmetic - Wild Heath Warden",
+      "discount": 50,
+      "orig_cents": 799,
+      "final_cents": 399,
+      "orig_price_str": "7,99 €",
+      "final_price_str": "3,99 €"
+    },
+    {
+      "appid": "EP0001-CUSA26430_00-TPGAME0000000000",
+      "name": "Trivial Pursuit Live! 2",
       "discount": 50,
       "orig_cents": 1999,
       "final_cents": 999,
@@ -1954,62 +2278,35 @@
       "final_price_str": "9,99 €"
     },
     {
-      "appid": "EP0177-CUSA27066_00-8820548039202930",
-      "name": "Virtua Fighter 5 Ultimate Showdown (Grundspiel + Legendärer Pack)",
+      "appid": "EP3597-PPSA06627_00-WORDBREAKERPOWGI",
+      "name": "Wordbreaker by POWGI PS4 & PS5",
       "discount": 50,
-      "orig_cents": 2999,
-      "final_cents": 1499,
-      "orig_price_str": "29,99 €",
-      "final_price_str": "14,99 €"
+      "orig_cents": 799,
+      "final_cents": 399,
+      "orig_price_str": "7,99 €",
+      "final_price_str": "3,99 €"
     },
     {
-      "appid": "EP5707-CUSA23784_00-KAIRO00000046000",
-      "name": "Grand Prix Story",
+      "appid": "EP4122-CUSA13645_00-V2EUWARRIORPRIES",
+      "name": "Warhammer: Vermintide 2 - Warrior Priest of Sigmar",
       "discount": 50,
-      "orig_cents": 1299,
-      "final_cents": 649,
-      "orig_price_str": "12,99 €",
-      "final_price_str": "6,49 €"
+      "orig_cents": 899,
+      "final_cents": 449,
+      "orig_price_str": "8,99 €",
+      "final_price_str": "4,49 €"
     },
     {
-      "appid": "EP9000-CUSA16206_00-00000000MIMVRDLX",
-      "name": "Marvel's Iron Man VR: Digital Deluxe Edition",
+      "appid": "EP8151-CUSA31819_00-5020131927758416",
+      "name": "Dyna Bomb",
       "discount": 50,
-      "orig_cents": 4999,
-      "final_cents": 2499,
-      "orig_price_str": "49,99 €",
-      "final_price_str": "24,99 €"
+      "orig_cents": 999,
+      "final_cents": 499,
+      "orig_price_str": "9,99 €",
+      "final_price_str": "4,99 €"
     },
     {
-      "appid": "EP9000-CUSA11098_00-0000000000000000",
-      "name": "Blood & Truth™",
-      "discount": 50,
-      "orig_cents": 3999,
-      "final_cents": 1999,
-      "orig_price_str": "39,99 €",
-      "final_price_str": "19,99 €"
-    },
-    {
-      "appid": "EP9000-CUSA12392_00-PLATFORMERVR00EU",
-      "name": "ASTRO BOT Rescue Mission™",
-      "discount": 50,
-      "orig_cents": 3999,
-      "final_cents": 1999,
-      "orig_price_str": "39,99 €",
-      "final_price_str": "19,99 €"
-    },
-    {
-      "appid": "EP4064-CUSA08055_00-AVENCOLONY00DLC1",
-      "name": "Aven Colony - Cerulean Vale",
-      "discount": 50,
-      "orig_cents": 299,
-      "final_cents": 149,
-      "orig_price_str": "2,99 €",
-      "final_price_str": "1,49 €"
-    },
-    {
-      "appid": "EP8908-CUSA11382_00-HAMPRDC000000001",
-      "name": "ACA NEOGEO AERO FIGHTERS 3",
+      "appid": "EP3585-CUSA28595_00-SUPPORTERCHARACT",
+      "name": "Rubber Bandits: Supporter-Paket",
       "discount": 50,
       "orig_cents": 699,
       "final_cents": 349,
@@ -2017,58 +2314,139 @@
       "final_price_str": "3,49 €"
     },
     {
-      "appid": "EP1629-CUSA07870_00-ISLANDFLIGHTSIMU",
-      "name": "Island Flight Simulator",
-      "discount": 50,
-      "orig_cents": 1999,
-      "final_cents": 999,
-      "orig_price_str": "19,99 €",
-      "final_price_str": "9,99 €"
+      "appid": "EP7550-CUSA42558_00-0718859659710858",
+      "name": "3D Table Soccer Foosball",
+      "discount": 40,
+      "orig_cents": 499,
+      "final_cents": 299,
+      "orig_price_str": "4,99 €",
+      "final_price_str": "2,99 €"
     },
     {
-      "appid": "EP9000-CUSA07991_00-SCES524600000001",
-      "name": "Jak 3™",
-      "discount": 50,
-      "orig_cents": 1499,
-      "final_cents": 749,
-      "orig_price_str": "14,99 €",
-      "final_price_str": "7,49 €"
+      "appid": "EP4042-PPSA08758_00-PINBALLFXGRIMM0K",
+      "name": "Pinball FX - Grimm Tales",
+      "discount": 40,
+      "orig_cents": 499,
+      "final_cents": 299,
+      "orig_price_str": "4,99 €",
+      "final_price_str": "2,99 €"
     },
     {
-      "appid": "EP9000-CUSA07990_00-SCES516080000001",
-      "name": "Jak II™: Renegade",
-      "discount": 50,
-      "orig_cents": 1499,
-      "final_cents": 749,
-      "orig_price_str": "14,99 €",
-      "final_price_str": "7,49 €"
+      "appid": "EP7550-CUSA41164_00-0361277801754447",
+      "name": "Offroad Moto Bike",
+      "discount": 40,
+      "orig_cents": 399,
+      "final_cents": 239,
+      "orig_price_str": "3,99 €",
+      "final_price_str": "2,39 €"
     },
     {
-      "appid": "EP9000-CUSA07992_00-SCUS974290000001",
-      "name": "Jak™X: Combat Racing",
-      "discount": 50,
-      "orig_cents": 1499,
-      "final_cents": 749,
-      "orig_price_str": "14,99 €",
-      "final_price_str": "7,49 €"
+      "appid": "EP7550-CUSA41203_00-0187700422964711",
+      "name": "Egg Runner",
+      "discount": 40,
+      "orig_cents": 249,
+      "final_cents": 149,
+      "orig_price_str": "2,49 €",
+      "final_price_str": "1,49 €"
     },
     {
-      "appid": "EP0031-CUSA04853_00-FFFADF0000000EU1",
-      "name": "Fairy Fencer F: Advent Dark Force",
-      "discount": 50,
-      "orig_cents": 1999,
-      "final_cents": 999,
-      "orig_price_str": "19,99 €",
-      "final_price_str": "9,99 €"
+      "appid": "EP7550-CUSA40486_00-0466187692138731",
+      "name": "WWII Tank Battle Arena",
+      "discount": 40,
+      "orig_cents": 499,
+      "final_cents": 299,
+      "orig_price_str": "4,99 €",
+      "final_price_str": "2,99 €"
     },
     {
-      "appid": "EP0700-CUSA02854_00-NRTUNS4SEASNPS00",
-      "name": "NARUTO STORM 4 - Season Pass",
-      "discount": 50,
-      "orig_cents": 1999,
-      "final_cents": 999,
-      "orig_price_str": "19,99 €",
-      "final_price_str": "9,99 €"
+      "appid": "EP7550-CUSA39155_00-9395307670636406",
+      "name": "Superpanda",
+      "discount": 40,
+      "orig_cents": 399,
+      "final_cents": 239,
+      "orig_price_str": "3,99 €",
+      "final_price_str": "2,39 €"
+    },
+    {
+      "appid": "EP3245-PPSA07313_00-6385186392690319",
+      "name": "Absolute Tactics: Töchter der Barmherzigkeit",
+      "discount": 40,
+      "orig_cents": 2099,
+      "final_cents": 1259,
+      "orig_price_str": "20,99 €",
+      "final_price_str": "12,59 €"
+    },
+    {
+      "appid": "EP7550-CUSA38305_00-4434531325641824",
+      "name": "Curling",
+      "discount": 40,
+      "orig_cents": 799,
+      "final_cents": 479,
+      "orig_price_str": "7,99 €",
+      "final_price_str": "4,79 €"
+    },
+    {
+      "appid": "EP7550-CUSA37452_00-3257587828038641",
+      "name": "World Soccer Cup 2022",
+      "discount": 40,
+      "orig_cents": 499,
+      "final_cents": 299,
+      "orig_price_str": "4,99 €",
+      "final_price_str": "2,99 €"
+    },
+    {
+      "appid": "EP7550-CUSA36501_00-5893827646639060",
+      "name": "Offroad Racing",
+      "discount": 40,
+      "orig_cents": 499,
+      "final_cents": 299,
+      "orig_price_str": "4,99 €",
+      "final_price_str": "2,99 €"
+    },
+    {
+      "appid": "EP7550-CUSA37877_00-1503558463253451",
+      "name": "Free Throw Basketball",
+      "discount": 40,
+      "orig_cents": 499,
+      "final_cents": 299,
+      "orig_price_str": "4,99 €",
+      "final_price_str": "2,99 €"
+    },
+    {
+      "appid": "EP7550-CUSA37727_00-6263474854911910",
+      "name": "Hunter Shooting Camp",
+      "discount": 40,
+      "orig_cents": 999,
+      "final_cents": 599,
+      "orig_price_str": "9,99 €",
+      "final_price_str": "5,99 €"
+    },
+    {
+      "appid": "EP7550-CUSA36884_00-9916040728399532",
+      "name": "Bubble Bubble Ocean",
+      "discount": 40,
+      "orig_cents": 499,
+      "final_cents": 299,
+      "orig_price_str": "4,99 €",
+      "final_price_str": "2,99 €"
+    },
+    {
+      "appid": "EP7550-CUSA37174_00-0303913024847259",
+      "name": "Urban Street Fighting",
+      "discount": 40,
+      "orig_cents": 499,
+      "final_cents": 299,
+      "orig_price_str": "4,99 €",
+      "final_price_str": "2,99 €"
+    },
+    {
+      "appid": "EP7550-CUSA35665_00-7568329890190650",
+      "name": "International Boxing",
+      "discount": 40,
+      "orig_cents": 499,
+      "final_cents": 299,
+      "orig_price_str": "4,99 €",
+      "final_price_str": "2,99 €"
     },
     {
       "appid": "EP5133-CUSA34666_00-NIGHTDETECTIVE12",
@@ -2080,6 +2458,15 @@
       "final_price_str": "1,19 €"
     },
     {
+      "appid": "EP7550-CUSA34593_00-4932614555456409",
+      "name": "Bocce - Boccia",
+      "discount": 40,
+      "orig_cents": 799,
+      "final_cents": 479,
+      "orig_price_str": "7,99 €",
+      "final_price_str": "4,79 €"
+    },
+    {
       "appid": "EP4395-PPSA04869_00-LMSANCIENTBRIT00",
       "name": "Lawn Mowing Simulator - Ancient Britain PS4 & PS5",
       "discount": 40,
@@ -2089,6 +2476,42 @@
       "final_price_str": "2,99 €"
     },
     {
+      "appid": "EP7550-CUSA33903_00-7665627901792307",
+      "name": "Galagi Shooter PS4 & PS5",
+      "discount": 40,
+      "orig_cents": 249,
+      "final_cents": 149,
+      "orig_price_str": "2,49 €",
+      "final_price_str": "1,49 €"
+    },
+    {
+      "appid": "EP7550-CUSA33776_00-2091976118631433",
+      "name": "Breakin Bricks",
+      "discount": 40,
+      "orig_cents": 499,
+      "final_cents": 299,
+      "orig_price_str": "4,99 €",
+      "final_price_str": "2,99 €"
+    },
+    {
+      "appid": "EP7550-CUSA33470_00-5135857784014559",
+      "name": "Clay Skeet Shooting PS4 & PS5",
+      "discount": 40,
+      "orig_cents": 499,
+      "final_cents": 299,
+      "orig_price_str": "4,99 €",
+      "final_price_str": "2,99 €"
+    },
+    {
+      "appid": "EP5117-CUSA32602_00-8389786692315762",
+      "name": "ESCHATOS",
+      "discount": 40,
+      "orig_cents": 2399,
+      "final_cents": 1439,
+      "orig_price_str": "23,99 €",
+      "final_price_str": "14,39 €"
+    },
+    {
       "appid": "EP4291-CUSA15859_00-THEHUNTGAME00039",
       "name": "Hunt: Showdown 1896 - Meridian Turncoat",
       "discount": 40,
@@ -2096,6 +2519,33 @@
       "final_cents": 599,
       "orig_price_str": "9,99 €",
       "final_price_str": "5,99 €"
+    },
+    {
+      "appid": "EP7550-CUSA32139_00-0432753763688551",
+      "name": "International Table Tennis PS4 & PS5",
+      "discount": 40,
+      "orig_cents": 499,
+      "final_cents": 299,
+      "orig_price_str": "4,99 €",
+      "final_price_str": "2,99 €"
+    },
+    {
+      "appid": "EP7550-CUSA31867_00-2707693119189858",
+      "name": "SPACETIME ODISSEY PS4 & PS5",
+      "discount": 40,
+      "orig_cents": 649,
+      "final_cents": 389,
+      "orig_price_str": "6,49 €",
+      "final_price_str": "3,89 €"
+    },
+    {
+      "appid": "EP7550-CUSA31973_00-7369504557742386",
+      "name": "Top Gun Air Combat PS4 & PS5",
+      "discount": 40,
+      "orig_cents": 899,
+      "final_cents": 539,
+      "orig_price_str": "8,99 €",
+      "final_price_str": "5,39 €"
     },
     {
       "appid": "EP4312-PPSA05983_00-7118446779720282",
@@ -2123,6 +2573,15 @@
       "final_cents": 479,
       "orig_price_str": "7,99 €",
       "final_price_str": "4,79 €"
+    },
+    {
+      "appid": "EP1629-PPSA04302_00-COASTFLIGHTSIMEU",
+      "name": "Coastline Flight Simulator",
+      "discount": 40,
+      "orig_cents": 2999,
+      "final_cents": 1799,
+      "orig_price_str": "29,99 €",
+      "final_price_str": "17,99 €"
     },
     {
       "appid": "EP4312-CUSA31308_00-9035870496836238",
@@ -2161,22 +2620,13 @@
       "final_price_str": "4,79 €"
     },
     {
-      "appid": "EP4042-CUSA27138_00-3923073261654356",
-      "name": "Star Wars™ Pinball VR",
-      "discount": 40,
-      "orig_cents": 2499,
-      "final_cents": 1499,
-      "orig_price_str": "24,99 €",
-      "final_price_str": "14,99 €"
-    },
-    {
-      "appid": "EP9000-CUSA02172_00-JOURNEYCOLHD0001",
-      "name": "Journey™ Collector's Edition",
-      "discount": 40,
-      "orig_cents": 2499,
-      "final_cents": 1499,
-      "orig_price_str": "24,99 €",
-      "final_price_str": "14,99 €"
+      "appid": "EP0546-CUSA35034_00-WATERMARGINPS4EU",
+      "name": "The Tale of Clouds and Wind (QUByte Classics)",
+      "discount": 35,
+      "orig_cents": 499,
+      "final_cents": 324,
+      "orig_price_str": "4,99 €",
+      "final_price_str": "3,24 €"
     },
     {
       "appid": "EP1629-PPSA11495_00-KINGDOMOFAURELIA",
@@ -2197,13 +2647,58 @@
       "final_price_str": "10,04 €"
     },
     {
-      "appid": "EP4043-CUSA06882_00-0000000000000006",
-      "name": "Fruit Ninja VR",
-      "discount": 20,
-      "orig_cents": 1699,
-      "final_cents": 1359,
-      "orig_price_str": "16,99 €",
-      "final_price_str": "13,59 €"
+      "appid": "EP6853-PPSA05425_00-DLCMIAMI00000000",
+      "name": "World War Z - Deadly Vice Weapons Skin Pack",
+      "discount": 30,
+      "orig_cents": 499,
+      "final_cents": 349,
+      "orig_price_str": "4,99 €",
+      "final_price_str": "3,49 €"
+    },
+    {
+      "appid": "EP2609-CUSA13930_00-DLCMIAMI00000000",
+      "name": "World War Z - Deadly Vice Weapons Skin Pack",
+      "discount": 30,
+      "orig_cents": 499,
+      "final_cents": 349,
+      "orig_price_str": "4,99 €",
+      "final_price_str": "3,49 €"
+    },
+    {
+      "appid": "EP6853-PPSA05425_00-DLCRAT0000000000",
+      "name": "World War Z - The Rat Packs Weapon Skins Bundle",
+      "discount": 30,
+      "orig_cents": 499,
+      "final_cents": 349,
+      "orig_price_str": "4,99 €",
+      "final_price_str": "3,49 €"
+    },
+    {
+      "appid": "EP2609-CUSA13930_00-DLCRAT0000000000",
+      "name": "World War Z - The Rat Packs Weapon Skins Bundle",
+      "discount": 30,
+      "orig_cents": 499,
+      "final_cents": 349,
+      "orig_price_str": "4,99 €",
+      "final_price_str": "3,49 €"
+    },
+    {
+      "appid": "EP4291-CUSA15859_00-THEHUNTGAME00049",
+      "name": "Hunt: Showdown 1896 - La Luz Mala",
+      "discount": 30,
+      "orig_cents": 999,
+      "final_cents": 699,
+      "orig_price_str": "9,99 €",
+      "final_price_str": "6,99 €"
+    },
+    {
+      "appid": "EP6853-PPSA05425_00-DLCRAVEN00000000",
+      "name": "World War Z - Raven Weapons Skin Pack",
+      "discount": 30,
+      "orig_cents": 499,
+      "final_cents": 349,
+      "orig_price_str": "4,99 €",
+      "final_price_str": "3,49 €"
     }
   ],
   "total": 1677
