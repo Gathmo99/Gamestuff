@@ -71,6 +71,16 @@
       "final_price_str": "1,99 €"
     },
     {
+      "appid": "3c057311905f4053960d998e685328b0",
+      "namespace": "f34781ed1a864522b8aa7f8d1501b274",
+      "name": "Cheatmates",
+      "discount": 85,
+      "orig_cents": 719,
+      "final_cents": 107,
+      "orig_price_str": "7,19 €",
+      "final_price_str": "1,07 €"
+    },
+    {
       "appid": "8a20c6c8d5b5417e800c687e9d72013e",
       "namespace": "f20a4eda0f2d486ea73cab8af1224e31",
       "name": "Mindcop",
@@ -209,6 +219,16 @@
       "final_cents": 499,
       "orig_price_str": "19,99 €",
       "final_price_str": "4,99 €"
+    },
+    {
+      "appid": "53e4c1a9bda14e1f84df55dbb012d919",
+      "namespace": "928bfa8173f249e6b79d4629b42a760d",
+      "name": "Backrooms Bodycam 3",
+      "discount": 75,
+      "orig_cents": 179,
+      "final_cents": 44,
+      "orig_price_str": "1,79 €",
+      "final_price_str": "0,44 €"
     },
     {
       "appid": "20451914248a4294b072ec7435e48258",
@@ -744,16 +764,6 @@
       "appid": "a1ef8a92dd8b450ba4472b3cbf424b0c",
       "namespace": "5ca95d21db94459293b04fe3799945e6",
       "name": "100 Nights In The Forest",
-      "discount": 51,
-      "orig_cents": 89,
-      "final_cents": 44,
-      "orig_price_str": "0,89 €",
-      "final_price_str": "0,44 €"
-    },
-    {
-      "appid": "b355239267e5445cbd657ccdcaf37a06",
-      "namespace": "59af30a1b70a4775a1ab4773aa3e6b07",
-      "name": "Five Nights In The Backrooms",
       "discount": 51,
       "orig_cents": 89,
       "final_cents": 44,
@@ -1811,16 +1821,6 @@
       "final_price_str": "27,99 €"
     },
     {
-      "appid": "af6b823b8698465f9aedc3bddf2e8686",
-      "namespace": "bfb80547289b477193ce3b14d83cd292",
-      "name": "TerraScape",
-      "discount": 30,
-      "orig_cents": 1529,
-      "final_cents": 1070,
-      "orig_price_str": "15,29 €",
-      "final_price_str": "10,70 €"
-    },
-    {
       "appid": "4bfc72918d354f459cf1c49c7a44bd2c",
       "namespace": "a3bc6d2109d541ecb37a646d6add1db3",
       "name": "STAR WARS: Galactic Racer™",
@@ -1909,16 +1909,6 @@
       "final_cents": 818,
       "orig_price_str": "11,69 €",
       "final_price_str": "8,18 €"
-    },
-    {
-      "appid": "4c2fe1aa0037421d8a99690cb010d49e",
-      "namespace": "a2a4bd5acfe340c88ba592fc1f703999",
-      "name": "The Beauty and the CEO",
-      "discount": 30,
-      "orig_cents": 1079,
-      "final_cents": 755,
-      "orig_price_str": "10,79 €",
-      "final_price_str": "7,55 €"
     },
     {
       "appid": "05ff8946af114205a49b86e89f9458ae",
@@ -2999,7 +2989,17 @@
       "final_cents": 458,
       "orig_price_str": "5,39 €",
       "final_price_str": "4,58 €"
+    },
+    {
+      "appid": "9f50735b78d040baaed4f87404ea1d0e",
+      "namespace": "26f2dd14d2e0468abb10a290c4908300",
+      "name": "Memory Academy",
+      "discount": 15,
+      "orig_cents": 269,
+      "final_cents": 228,
+      "orig_price_str": "2,69 €",
+      "final_price_str": "2,28 €"
     }
   ],
-  "total": 2131
+  "total": 2130
 }

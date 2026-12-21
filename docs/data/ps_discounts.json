@@ -343,7 +343,7 @@
       "final_price_str": "4,49 €"
     },
     {
-      "appid": "EP4541-PPSA06603_00-CHARONSSTAIRCASE",
+      "appid": "EP4541-CUSA32328_00-CHARONSTAIRCASEU",
       "name": "Charon's Staircase",
       "discount": 85,
       "orig_cents": 1999,
@@ -352,7 +352,7 @@
       "final_price_str": "2,99 €"
     },
     {
-      "appid": "EP4541-CUSA32328_00-CHARONSTAIRCASEU",
+      "appid": "EP4541-PPSA06603_00-CHARONSSTAIRCASE",
       "name": "Charon's Staircase",
       "discount": 85,
       "orig_cents": 1999,
@@ -370,7 +370,7 @@
       "final_price_str": "2,99 €"
     },
     {
-      "appid": "EP4541-PPSA06649_00-AIROHEART0000000",
+      "appid": "EP4541-CUSA32391_00-AIROHEARTEU00000",
       "name": "Airoheart",
       "discount": 85,
       "orig_cents": 1999,
@@ -379,7 +379,7 @@
       "final_price_str": "2,99 €"
     },
     {
-      "appid": "EP4541-CUSA32391_00-AIROHEARTEU00000",
+      "appid": "EP4541-PPSA06649_00-AIROHEART0000000",
       "name": "Airoheart",
       "discount": 85,
       "orig_cents": 1999,
@@ -2089,7 +2089,7 @@
       "final_price_str": "19,99 €"
     },
     {
-      "appid": "EP4060-CUSA32315_00-DUSKDIVER2000001",
+      "appid": "EP4060-PPSA06565_00-DUSKDIVER2000001",
       "name": "Dusk Diver 2",
       "discount": 50,
       "orig_cents": 4999,
@@ -2098,7 +2098,7 @@
       "final_price_str": "24,99 €"
     },
     {
-      "appid": "EP4060-PPSA06565_00-DUSKDIVER2000001",
+      "appid": "EP4060-CUSA32315_00-DUSKDIVER2000001",
       "name": "Dusk Diver 2",
       "discount": 50,
       "orig_cents": 4999,
