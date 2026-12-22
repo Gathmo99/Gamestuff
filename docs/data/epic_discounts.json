@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "appid": "69e2f45e7b2c413e86d9c8c1ccbc7c8d",
+      "namespace": "a15b663954c44af489b845146a55c1fb",
+      "name": "Dungeon Clawler",
+      "discount": 100,
+      "orig_cents": 1349,
+      "final_cents": 0,
+      "orig_price_str": "13,49 €",
+      "final_price_str": "0,00 €"
+    },
+    {
       "appid": "bdfa6e449c614ae8a5ffbabb2aac52bf",
       "namespace": "89d445a56a744535a52ff914d91a3e0e",
       "name": "Bunny Hopper",
@@ -71,6 +81,16 @@
       "final_price_str": "1,99 €"
     },
     {
+      "appid": "4ee4a586554740ce9e54d667ee3ec6e5",
+      "namespace": "79abf90942894b97ac73ab59f1692f04",
+      "name": "Strike Warfare : Battle Fury",
+      "discount": 85,
+      "orig_cents": 899,
+      "final_cents": 134,
+      "orig_price_str": "8,99 €",
+      "final_price_str": "1,34 €"
+    },
+    {
       "appid": "3c057311905f4053960d998e685328b0",
       "namespace": "f34781ed1a864522b8aa7f8d1501b274",
       "name": "Cheatmates",
@@ -101,16 +121,6 @@
       "final_price_str": "0,48 €"
     },
     {
-      "appid": "4af15e39891349bbbb28b818d9f05d80",
-      "namespace": "cc83388b9abd443db2ad00f0f0db1626",
-      "name": "Nightfare",
-      "discount": 80,
-      "orig_cents": 449,
-      "final_cents": 89,
-      "orig_price_str": "4,49 €",
-      "final_price_str": "0,89 €"
-    },
-    {
       "appid": "af4c34934afe4db0870b8a1d82dceb94",
       "namespace": "9bd512d68e3143909842932ac45a4182",
       "name": "BURIED STARS",
@@ -119,6 +129,16 @@
       "final_cents": 679,
       "orig_price_str": "33,99 €",
       "final_price_str": "6,79 €"
+    },
+    {
+      "appid": "5e93c25f14ad43c39bb10fbc91cf4811",
+      "namespace": "b95ce3820e8f43fca6e6af104c326fd9",
+      "name": "SuperStore Simulator",
+      "discount": 80,
+      "orig_cents": 719,
+      "final_cents": 143,
+      "orig_price_str": "7,19 €",
+      "final_price_str": "1,43 €"
     },
     {
       "appid": "feaae1aeb36049979d08f19115718c60",
@@ -159,16 +179,6 @@
       "final_cents": 447,
       "orig_price_str": "22,39 €",
       "final_price_str": "4,47 €"
-    },
-    {
-      "appid": "4b4418cd3994431190b76acec613524c",
-      "namespace": "e6d61dbe4b434f2bab11109f8f1ab748",
-      "name": "Go To Sleep",
-      "discount": 80,
-      "orig_cents": 629,
-      "final_cents": 125,
-      "orig_price_str": "6,29 €",
-      "final_price_str": "1,25 €"
     },
     {
       "appid": "f72ac926b4a64d729d565377fe75e512",
@@ -301,6 +311,16 @@
       "final_price_str": "2,69 €"
     },
     {
+      "appid": "49f79b03b9b14637b10a1ceb7e17365d",
+      "namespace": "e60e3740ad664323a65ff6d933f3869f",
+      "name": "KeepUp Survival",
+      "discount": 70,
+      "orig_cents": 1479,
+      "final_cents": 443,
+      "orig_price_str": "14,79 €",
+      "final_price_str": "4,43 €"
+    },
+    {
       "appid": "6704d80ce9a94580b868361878be06a2",
       "namespace": "9657be1ea2114adeaa6cefc5aebb6dfa",
       "name": "Tile Match Rush",
@@ -421,6 +441,16 @@
       "final_price_str": "7,19 €"
     },
     {
+      "appid": "120a513d513c499ba2800c1fe5175f94",
+      "namespace": "0c94ba576c16471ebc87f9a969909b27",
+      "name": "War Of The Twelve",
+      "discount": 60,
+      "orig_cents": 899,
+      "final_cents": 359,
+      "orig_price_str": "8,99 €",
+      "final_price_str": "3,59 €"
+    },
+    {
       "appid": "e6a2f923552f4d82b323ea2e03a261e1",
       "namespace": "e7f4ac33ff3d4ce4b243075f0b5dba84",
       "name": "EA SPORTS FC™ 27",
@@ -469,26 +499,6 @@
       "final_cents": 503,
       "orig_price_str": "12,59 €",
       "final_price_str": "5,03 €"
-    },
-    {
-      "appid": "cdee71d3c2fb45eda38d9299f0e9650d",
-      "namespace": "d8c9fe16edfc483a83f91659f95b5617",
-      "name": "Katana Dragon",
-      "discount": 60,
-      "orig_cents": 899,
-      "final_cents": 359,
-      "orig_price_str": "8,99 €",
-      "final_price_str": "3,59 €"
-    },
-    {
-      "appid": "190db1f7c1d041b997eb01000fb5baf4",
-      "namespace": "4684202932724e268fa1a1cadadc2739",
-      "name": "Sengodai",
-      "discount": 60,
-      "orig_cents": 899,
-      "final_cents": 359,
-      "orig_price_str": "8,99 €",
-      "final_price_str": "3,59 €"
     },
     {
       "appid": "417bffc736f14015a50edb54ef9476a0",
@@ -671,16 +681,6 @@
       "final_price_str": "9,99 €"
     },
     {
-      "appid": "6a846880836044a2adad614ac771f487",
-      "namespace": "a0c80bf673a548bc97b4bb25abfaf2b4",
-      "name": "Bad Cheese",
-      "discount": 60,
-      "orig_cents": 1169,
-      "final_cents": 467,
-      "orig_price_str": "11,69 €",
-      "final_price_str": "4,67 €"
-    },
-    {
       "appid": "619fbc76e6e048e094f27068c262604c",
       "namespace": "0c21508a6aff429dbd3322db00805b28",
       "name": "Terminal Mission",
@@ -769,6 +769,16 @@
       "final_cents": 44,
       "orig_price_str": "0,89 €",
       "final_price_str": "0,44 €"
+    },
+    {
+      "appid": "40da1cc0ba6c4fefa115544fa665c87b",
+      "namespace": "e54a925435924e42ab3cd20f584d6e14",
+      "name": "Eternal Exodus",
+      "discount": 50,
+      "orig_cents": 1799,
+      "final_cents": 899,
+      "orig_price_str": "17,99 €",
+      "final_price_str": "8,99 €"
     },
     {
       "appid": "80bac38803ca476182b83ce00c7d4494",
@@ -991,6 +1001,16 @@
       "final_price_str": "1,44 €"
     },
     {
+      "appid": "727fdd080de844b1b647b5c7bba88dfd",
+      "namespace": "577ee1825ee84c3aaa806350f50de939",
+      "name": "Bunny Guys!",
+      "discount": 50,
+      "orig_cents": 499,
+      "final_cents": 249,
+      "orig_price_str": "4,99 €",
+      "final_price_str": "2,49 €"
+    },
+    {
       "appid": "e4253f47bcb64fd0a2dada5036e63f48",
       "namespace": "22944fe6683d417cb87b6d1fba4fbb91",
       "name": "Better Mart Simulator",
@@ -1129,6 +1149,16 @@
       "final_cents": 314,
       "orig_price_str": "6,29 €",
       "final_price_str": "3,14 €"
+    },
+    {
+      "appid": "621d967cc4564b41aac30d1d92d2d64c",
+      "namespace": "07ae13db6ccd4294ab395f2e94c07718",
+      "name": "Market Simulator",
+      "discount": 50,
+      "orig_cents": 539,
+      "final_cents": 269,
+      "orig_price_str": "5,39 €",
+      "final_price_str": "2,69 €"
     },
     {
       "appid": "342c874445404a0caf96f07fdbf8d55b",
@@ -1451,16 +1481,6 @@
       "final_price_str": "8,09 €"
     },
     {
-      "appid": "f6752eaa5d30439e91e913356b7bbb09",
-      "namespace": "6100865c12fb43d6a8e5825c7d8c0c7b",
-      "name": "The Promise Tree of Alden",
-      "discount": 40,
-      "orig_cents": 359,
-      "final_cents": 215,
-      "orig_price_str": "3,59 €",
-      "final_price_str": "2,15 €"
-    },
-    {
       "appid": "f4155d5a217545239e7ec95248aea7aa",
       "namespace": "151ce8ede0d148f2bf2b868f1c25fac0",
       "name": "Beyond These Stars",
@@ -1569,16 +1589,6 @@
       "final_cents": 1949,
       "orig_price_str": "29,99 €",
       "final_price_str": "19,49 €"
-    },
-    {
-      "appid": "3eb434af4f4241d5bd5c5b9c16d94243",
-      "namespace": "3f38dd4921ff44279179b52220f62544",
-      "name": "Day Trade Coach",
-      "discount": 35,
-      "orig_cents": 1349,
-      "final_cents": 876,
-      "orig_price_str": "13,49 €",
-      "final_price_str": "8,76 €"
     },
     {
       "appid": "eb43c977863043d9b980acc0904f804a",
@@ -1769,16 +1779,6 @@
       "final_cents": 440,
       "orig_price_str": "6,29 €",
       "final_price_str": "4,40 €"
-    },
-    {
-      "appid": "ea30f4a1c6db4383be6cdf6ce768203a",
-      "namespace": "9b3a8a4a0ef04313970db8ec82fddbca",
-      "name": "Hazard Levels",
-      "discount": 30,
-      "orig_cents": 1169,
-      "final_cents": 818,
-      "orig_price_str": "11,69 €",
-      "final_price_str": "8,18 €"
     },
     {
       "appid": "8f773a29621d421389421250b4a9ab9e",
@@ -2079,16 +2079,6 @@
       "final_cents": 1259,
       "orig_price_str": "17,99 €",
       "final_price_str": "12,59 €"
-    },
-    {
-      "appid": "27f93065239441328e13f8c8dcac6a39",
-      "namespace": "67a4b221335e49988ddddf265f5521bf",
-      "name": "PALGRAP - Discover Quantum",
-      "discount": 26,
-      "orig_cents": 809,
-      "final_cents": 598,
-      "orig_price_str": "8,09 €",
-      "final_price_str": "5,98 €"
     },
     {
       "appid": "9d0a41900b7d4aedbec88e2a316de128",
@@ -2449,16 +2439,6 @@
       "final_cents": 863,
       "orig_price_str": "10,79 €",
       "final_price_str": "8,63 €"
-    },
-    {
-      "appid": "4aff4a43825449c0b423917a1fbb2582",
-      "namespace": "cd2b90e83e264211898759676aaf486d",
-      "name": "Don't Fret",
-      "discount": 20,
-      "orig_cents": 2239,
-      "final_cents": 1791,
-      "orig_price_str": "22,39 €",
-      "final_price_str": "17,91 €"
     },
     {
       "appid": "c5ca6b0144414889a38b40aa5c083bda",
@@ -2991,6 +2971,16 @@
       "final_price_str": "4,58 €"
     },
     {
+      "appid": "c8e70892783147d39d4b35bd1c534766",
+      "namespace": "eadd57526d464f5b92cfc81e3dc87e07",
+      "name": "DynaBomber",
+      "discount": 15,
+      "orig_cents": 449,
+      "final_cents": 381,
+      "orig_price_str": "4,49 €",
+      "final_price_str": "3,81 €"
+    },
+    {
       "appid": "9f50735b78d040baaed4f87404ea1d0e",
       "namespace": "26f2dd14d2e0468abb10a290c4908300",
       "name": "Memory Academy",
@@ -2999,7 +2989,17 @@
       "final_cents": 228,
       "orig_price_str": "2,69 €",
       "final_price_str": "2,28 €"
+    },
+    {
+      "appid": "6aa58508e6a64b36a80ab09d3269ee57",
+      "namespace": "fa254d5b17ba4303afd87db19e59e743",
+      "name": "The Last Camp : Dawn",
+      "discount": 14,
+      "orig_cents": 2239,
+      "final_cents": 1925,
+      "orig_price_str": "22,39 €",
+      "final_price_str": "19,25 €"
     }
   ],
-  "total": 2125
+  "total": 2136
 }

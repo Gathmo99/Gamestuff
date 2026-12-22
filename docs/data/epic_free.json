@@ -1,3 +1,10 @@
 {
-  "items": []
+  "items": [
+    {
+      "appid": "b2472cbf4aba450cb3b11381e23636a8",
+      "name": "Dungeon Clawler",
+      "orig_cents": 0,
+      "orig_price_str": "0,00 €"
+    }
+  ]
 }
