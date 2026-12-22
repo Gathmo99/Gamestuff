@@ -161,6 +161,16 @@
       "final_price_str": "4,47 €"
     },
     {
+      "appid": "4b4418cd3994431190b76acec613524c",
+      "namespace": "e6d61dbe4b434f2bab11109f8f1ab748",
+      "name": "Go To Sleep",
+      "discount": 80,
+      "orig_cents": 629,
+      "final_cents": 125,
+      "orig_price_str": "6,29 €",
+      "final_price_str": "1,25 €"
+    },
+    {
       "appid": "f72ac926b4a64d729d565377fe75e512",
       "namespace": "b0ef08873d724978be4720ed7940c0ac",
       "name": "Ginger Puzzle",
@@ -1711,16 +1721,6 @@
       "final_price_str": "9,03 €"
     },
     {
-      "appid": "8f1fcf01e32e4fd4b2ae0a9737992760",
-      "namespace": "f570d80aa4fe463ca53c4410d1c75e1e",
-      "name": "Rival Stars Horse Racing : Desktop Edition",
-      "discount": 33,
-      "orig_cents": 2239,
-      "final_cents": 1500,
-      "orig_price_str": "22,39 €",
-      "final_price_str": "15,00 €"
-    },
-    {
       "appid": "165086d4d8ed4b27b411a40b6aa95e47",
       "namespace": "ccb3c1945ea745188e02585a3f7f07fe",
       "name": "Dino Run DX",
@@ -3001,5 +3001,5 @@
       "final_price_str": "2,28 €"
     }
   ],
-  "total": 2127
+  "total": 2125
 }

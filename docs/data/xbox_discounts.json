@@ -121,6 +121,16 @@
       "gamepass": ""
     },
     {
+      "appid": "9NB8Z7TGS7LB",
+      "name": "NBA 2K27 Standard Edition",
+      "discount": 60,
+      "orig_cents": 7999,
+      "final_cents": 3199,
+      "orig_price_str": "79,99 €",
+      "final_price_str": "31,99 €",
+      "gamepass": ""
+    },
+    {
       "appid": "9NNFX161JGRJ",
       "name": "EA SPORTS FC™ 27 Standard Edition XBOX One & XBOX Series X|S",
       "discount": 60,
@@ -201,16 +211,6 @@
       "gamepass": ""
     },
     {
-      "appid": "9NWWNS0C3007",
-      "name": "Call of Duty®: Modern Warfare® 4 - Vault Edition",
-      "discount": 25,
-      "orig_cents": 10999,
-      "final_cents": 8249,
-      "orig_price_str": "109,99 €",
-      "final_price_str": "82,49 €",
-      "gamepass": ""
-    },
-    {
       "appid": "9NXP44L49SHJ",
       "name": "Minecraft: Java & Bedrock Edition for PC",
       "discount": 25,
@@ -251,5 +251,5 @@
       "gamepass": ""
     }
   ],
-  "total": 3932
+  "total": 3769
 }
