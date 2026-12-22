@@ -171,16 +171,6 @@
       "gamepass": ""
     },
     {
-      "appid": "9P9G5WX8C0VH",
-      "name": "Cyberpunk 2077: Ultimate Edition",
-      "discount": 60,
-      "orig_cents": 7999,
-      "final_cents": 3199,
-      "orig_price_str": "79,99 €",
-      "final_price_str": "31,99 €",
-      "gamepass": ""
-    },
-    {
       "appid": "9NMFWR0NRLZS",
       "name": "Resident Evil Requiem",
       "discount": 50,
@@ -249,7 +239,17 @@
       "orig_price_str": "39,99 €",
       "final_price_str": "29,99 €",
       "gamepass": ""
+    },
+    {
+      "appid": "9NMKF7LPVX44",
+      "name": "PEAK",
+      "discount": 20,
+      "orig_cents": 949,
+      "final_cents": 759,
+      "orig_price_str": "9,49 €",
+      "final_price_str": "7,59 €",
+      "gamepass": ""
     }
   ],
-  "total": 3765
+  "total": 3932
 }

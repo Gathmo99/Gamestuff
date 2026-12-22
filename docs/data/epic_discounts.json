@@ -161,16 +161,6 @@
       "final_price_str": "4,47 €"
     },
     {
-      "appid": "4b4418cd3994431190b76acec613524c",
-      "namespace": "e6d61dbe4b434f2bab11109f8f1ab748",
-      "name": "Go To Sleep",
-      "discount": 80,
-      "orig_cents": 629,
-      "final_cents": 125,
-      "orig_price_str": "6,29 €",
-      "final_price_str": "1,25 €"
-    },
-    {
       "appid": "f72ac926b4a64d729d565377fe75e512",
       "namespace": "b0ef08873d724978be4720ed7940c0ac",
       "name": "Ginger Puzzle",
@@ -1771,6 +1761,16 @@
       "final_price_str": "20,29 €"
     },
     {
+      "appid": "135da2ce01d7400c9cb870c20a68b599",
+      "namespace": "f6c5806fe4444aeb9feb855a8cfd89e2",
+      "name": "Mini Mart Survivors",
+      "discount": 30,
+      "orig_cents": 629,
+      "final_cents": 440,
+      "orig_price_str": "6,29 €",
+      "final_price_str": "4,40 €"
+    },
+    {
       "appid": "ea30f4a1c6db4383be6cdf6ce768203a",
       "namespace": "9b3a8a4a0ef04313970db8ec82fddbca",
       "name": "Hazard Levels",
@@ -3001,5 +3001,5 @@
       "final_price_str": "2,28 €"
     }
   ],
-  "total": 2130
+  "total": 2127
 }
