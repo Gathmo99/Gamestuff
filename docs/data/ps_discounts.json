@@ -28,7 +28,7 @@
       "final_price_str": "2,49 €"
     },
     {
-      "appid": "EP1121-CUSA29084_00-HTSTAPOCALYPSEEU",
+      "appid": "EP1121-PPSA04411_00-HTSTAPOCALYPSEEU",
       "name": "Slaycation Paradise",
       "discount": 90,
       "orig_cents": 1999,
@@ -37,7 +37,7 @@
       "final_price_str": "1,99 €"
     },
     {
-      "appid": "EP1121-PPSA04411_00-HTSTAPOCALYPSEEU",
+      "appid": "EP1121-CUSA29084_00-HTSTAPOCALYPSEEU",
       "name": "Slaycation Paradise",
       "discount": 90,
       "orig_cents": 1999,
@@ -2701,5 +2701,5 @@
       "final_price_str": "4,89 €"
     }
   ],
-  "total": 1677
+  "total": 1676
 }

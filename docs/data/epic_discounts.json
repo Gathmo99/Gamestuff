@@ -1,13 +1,13 @@
 {
   "items": [
     {
-      "appid": "69e2f45e7b2c413e86d9c8c1ccbc7c8d",
-      "namespace": "a15b663954c44af489b845146a55c1fb",
-      "name": "Dungeon Clawler",
+      "appid": "f02de9d0561b4d989ad088ef8189c633",
+      "namespace": "5e9c3550e9fc4680b72f76ed64c63d7d",
+      "name": "Fortune Seller",
       "discount": 100,
-      "orig_cents": 1349,
+      "orig_cents": 629,
       "final_cents": 0,
-      "orig_price_str": "13,49 €",
+      "orig_price_str": "6,29 €",
       "final_price_str": "0,00 €"
     },
     {
@@ -29,6 +29,16 @@
       "final_cents": 8,
       "orig_price_str": "0,89 €",
       "final_price_str": "0,08 €"
+    },
+    {
+      "appid": "b7c6449af86c47c4a873a62d0e30c0dc",
+      "namespace": "28b88370465c4c67b583b1b7d5c7e725",
+      "name": "Fell in Love with a California Girl",
+      "discount": 90,
+      "orig_cents": 359,
+      "final_cents": 35,
+      "orig_price_str": "3,59 €",
+      "final_price_str": "0,35 €"
     },
     {
       "appid": "db1202a30c5541dd99cdf54c918a9348",
@@ -59,26 +69,6 @@
       "final_cents": 249,
       "orig_price_str": "24,99 €",
       "final_price_str": "2,49 €"
-    },
-    {
-      "appid": "ed109adce3c042f792f48d629221ac8b",
-      "namespace": "962cf46ed59b42c1a16834193a7cde54",
-      "name": "Styx: Master of Shadows",
-      "discount": 90,
-      "orig_cents": 1999,
-      "final_cents": 199,
-      "orig_price_str": "19,99 €",
-      "final_price_str": "1,99 €"
-    },
-    {
-      "appid": "9b99ffa5a53e4317824f4ccb2b6e68d2",
-      "namespace": "795fdebb6c6e497d98cee43057286743",
-      "name": "Styx: Shards of Darkness - Deluxe Edition",
-      "discount": 90,
-      "orig_cents": 1999,
-      "final_cents": 199,
-      "orig_price_str": "19,99 €",
-      "final_price_str": "1,99 €"
     },
     {
       "appid": "4ee4a586554740ce9e54d667ee3ec6e5",
@@ -179,16 +169,6 @@
       "final_cents": 447,
       "orig_price_str": "22,39 €",
       "final_price_str": "4,47 €"
-    },
-    {
-      "appid": "f72ac926b4a64d729d565377fe75e512",
-      "namespace": "b0ef08873d724978be4720ed7940c0ac",
-      "name": "Ginger Puzzle",
-      "discount": 75,
-      "orig_cents": 179,
-      "final_cents": 44,
-      "orig_price_str": "1,79 €",
-      "final_price_str": "0,44 €"
     },
     {
       "appid": "f4bb45b9ad4e4f4996dc901a4fb6b7ce",
@@ -379,6 +359,16 @@
       "final_cents": 177,
       "orig_price_str": "5,39 €",
       "final_price_str": "1,77 €"
+    },
+    {
+      "appid": "1009a78588d14fba9b3c6125ebe2a3a0",
+      "namespace": "28cec22039d142ff94b85a351d13784b",
+      "name": "THE RED ACE: Jasta 11",
+      "discount": 65,
+      "orig_cents": 1169,
+      "final_cents": 409,
+      "orig_price_str": "11,69 €",
+      "final_price_str": "4,09 €"
     },
     {
       "appid": "6384b3afb73f42da9ebd8d4d47baaf89",
@@ -671,16 +661,6 @@
       "final_price_str": "1,43 €"
     },
     {
-      "appid": "d27b5f084bef4fe69066b3147419ae08",
-      "namespace": "220125447cc247c39e2e98c4c85d264f",
-      "name": "Cubic Oddyssey",
-      "discount": 60,
-      "orig_cents": 2499,
-      "final_cents": 999,
-      "orig_price_str": "24,99 €",
-      "final_price_str": "9,99 €"
-    },
-    {
       "appid": "619fbc76e6e048e094f27068c262604c",
       "namespace": "0c21508a6aff429dbd3322db00805b28",
       "name": "Terminal Mission",
@@ -739,6 +719,16 @@
       "final_cents": 899,
       "orig_price_str": "19,99 €",
       "final_price_str": "8,99 €"
+    },
+    {
+      "appid": "d50e1642b69f4f338f45cf619eecdf45",
+      "namespace": "53523f3916f84e5d9576fa737ecae5e6",
+      "name": "Bunny Battle",
+      "discount": 51,
+      "orig_cents": 89,
+      "final_cents": 44,
+      "orig_price_str": "0,89 €",
+      "final_price_str": "0,44 €"
     },
     {
       "appid": "006a94e9395e42249c504fff33a9de30",
@@ -1251,16 +1241,6 @@
       "final_price_str": "18,69 €"
     },
     {
-      "appid": "444bdda719ca4f0788ae900ec468fc8b",
-      "namespace": "d20e3f9e78404dbd9ed96ff4c8a5886e",
-      "name": "The teacher fell in love with me 2",
-      "discount": 45,
-      "orig_cents": 809,
-      "final_cents": 444,
-      "orig_price_str": "8,09 €",
-      "final_price_str": "4,44 €"
-    },
-    {
       "appid": "8ee010c579db4aa690fd5553c07dcc40",
       "namespace": "a9ad9b9c5b0546b1860c870d2cea9ee3",
       "name": "Super Meat Boy 3D",
@@ -1489,6 +1469,16 @@
       "final_cents": 1949,
       "orig_price_str": "29,99 €",
       "final_price_str": "19,49 €"
+    },
+    {
+      "appid": "69e2f45e7b2c413e86d9c8c1ccbc7c8d",
+      "namespace": "a15b663954c44af489b845146a55c1fb",
+      "name": "Dungeon Clawler",
+      "discount": 35,
+      "orig_cents": 1349,
+      "final_cents": 876,
+      "orig_price_str": "13,49 €",
+      "final_price_str": "8,76 €"
     },
     {
       "appid": "88fa1585189a4c5c9af3458ecb91fcd3",
@@ -2441,6 +2431,16 @@
       "final_price_str": "8,63 €"
     },
     {
+      "appid": "b3236231c60d41e792a970b827dfffb9",
+      "namespace": "62b3377e0c5c41c0969eb8c843649bdf",
+      "name": "Spirit Crossing",
+      "discount": 20,
+      "orig_cents": 2699,
+      "final_cents": 2159,
+      "orig_price_str": "26,99 €",
+      "final_price_str": "21,59 €"
+    },
+    {
       "appid": "c5ca6b0144414889a38b40aa5c083bda",
       "namespace": "83bb13d539e34f27a46d8ba7b21d6ea0",
       "name": "Global Conflict Simulator",
@@ -2599,6 +2599,16 @@
       "final_cents": 719,
       "orig_price_str": "8,99 €",
       "final_price_str": "7,19 €"
+    },
+    {
+      "appid": "954dbf20e1e94736a9c9d2d29fa3cf16",
+      "namespace": "4be72f1801c9437e9e02da21d736b1dd",
+      "name": "Hidden Cats in Tokyo",
+      "discount": 20,
+      "orig_cents": 539,
+      "final_cents": 431,
+      "orig_price_str": "5,39 €",
+      "final_price_str": "4,31 €"
     },
     {
       "appid": "cf268bbbcb06456bab594acbf56a73e1",
@@ -2931,16 +2941,6 @@
       "final_price_str": "10,79 €"
     },
     {
-      "appid": "48392d730c21485ab007fb6e31880383",
-      "namespace": "63e99efaa79e49f2a475e0ff73acb36e",
-      "name": "Bladesong",
-      "discount": 20,
-      "orig_cents": 1999,
-      "final_cents": 1599,
-      "orig_price_str": "19,99 €",
-      "final_price_str": "15,99 €"
-    },
-    {
       "appid": "7f8c172f51e143228f5aa0a22cadf3db",
       "namespace": "96920e82b1ae49f78457f9337b19ec39",
       "name": "Simulators with Shotguns",
@@ -3001,5 +3001,5 @@
       "final_price_str": "19,25 €"
     }
   ],
-  "total": 2136
+  "total": 2149
 }
