@@ -1281,16 +1281,6 @@
       "final_price_str": "39,89 €"
     },
     {
-      "appid": "00b40d084f4342748429ad0c2f43a9bf",
-      "namespace": "8a16c0bdcde04b3ca625b5d067e5e40f",
-      "name": "Chess Kingdom",
-      "discount": 40,
-      "orig_cents": 499,
-      "final_cents": 299,
-      "orig_price_str": "4,99 €",
-      "final_price_str": "2,99 €"
-    },
-    {
       "appid": "57c43d89a8d8457ebeccdb7a2861f700",
       "namespace": "7526de4b624e43ffa786b6c10ba84cf8",
       "name": "KILLCACHE",
@@ -1349,6 +1339,16 @@
       "final_cents": 269,
       "orig_price_str": "4,49 €",
       "final_price_str": "2,69 €"
+    },
+    {
+      "appid": "dd344f080cd44686a4c8710c14759918",
+      "namespace": "4a6271d84e5d46c1bc5ddb295f367cf4",
+      "name": "Ohne Fleiß kein Preis",
+      "discount": 40,
+      "orig_cents": 359,
+      "final_cents": 215,
+      "orig_price_str": "3,59 €",
+      "final_price_str": "2,15 €"
     },
     {
       "appid": "fced2e8290f249e581b435b6e964e0cb",
