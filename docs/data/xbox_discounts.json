@@ -1,16 +1,6 @@
 {
   "items": [
     {
-      "appid": "9MW10GX140N1",
-      "name": "Hogwarts Legacy: Digitale Deluxe Edition",
-      "discount": 90,
-      "orig_cents": 8499,
-      "final_cents": 849,
-      "orig_price_str": "84,99 €",
-      "final_price_str": "8,49 €",
-      "gamepass": ""
-    },
-    {
       "appid": "BPCL0TXCGJ1W",
       "name": "Dying Light 2: Stay Human - Reloaded Edition",
       "discount": 90,
@@ -21,23 +11,13 @@
       "gamepass": ""
     },
     {
-      "appid": "BQQWKGXZGJ17",
-      "name": "Injustice™ 2 - Legendary Edition",
+      "appid": "9MW10GX140N1",
+      "name": "Hogwarts Legacy: Digitale Deluxe Edition",
       "discount": 90,
-      "orig_cents": 5999,
-      "final_cents": 599,
-      "orig_price_str": "59,99 €",
-      "final_price_str": "5,99 €",
-      "gamepass": ""
-    },
-    {
-      "appid": "9NP9F7WWKRP1",
-      "name": "FINAL FANTASY VII REBIRTH",
-      "discount": 85,
-      "orig_cents": 5999,
-      "final_cents": 899,
-      "orig_price_str": "59,99 €",
-      "final_price_str": "8,99 €",
+      "orig_cents": 8499,
+      "final_cents": 849,
+      "orig_price_str": "84,99 €",
+      "final_price_str": "8,49 €",
       "gamepass": ""
     },
     {
@@ -51,13 +31,13 @@
       "gamepass": ""
     },
     {
-      "appid": "9P83GXG3SMZM",
-      "name": "FINAL FANTASY VII REBIRTH Digital Deluxe Edition",
+      "appid": "BPD060GWC3T0",
+      "name": "LEGO® Marvel Collection",
       "discount": 85,
-      "orig_cents": 7999,
-      "final_cents": 1199,
-      "orig_price_str": "79,99 €",
-      "final_price_str": "11,99 €",
+      "orig_cents": 5999,
+      "final_cents": 899,
+      "orig_price_str": "59,99 €",
+      "final_price_str": "8,99 €",
       "gamepass": ""
     },
     {
@@ -71,6 +51,16 @@
       "gamepass": ""
     },
     {
+      "appid": "9PH339L3Z99C",
+      "name": "Red Dead Redemption 2: Ultimate Edition",
+      "discount": 80,
+      "orig_cents": 9999,
+      "final_cents": 1999,
+      "orig_price_str": "99,99 €",
+      "final_price_str": "19,99 €",
+      "gamepass": ""
+    },
+    {
       "appid": "C3QJ2Z8Q7HFR",
       "name": "LEGO® Harry Potter™ Collection",
       "discount": 80,
@@ -78,6 +68,16 @@
       "final_cents": 399,
       "orig_price_str": "19,99 €",
       "final_price_str": "3,99 €",
+      "gamepass": ""
+    },
+    {
+      "appid": "9N2ZDN7NWQKV",
+      "name": "Red Dead Redemption 2",
+      "discount": 75,
+      "orig_cents": 5999,
+      "final_cents": 1499,
+      "orig_price_str": "59,99 €",
+      "final_price_str": "14,99 €",
       "gamepass": ""
     },
     {
@@ -89,16 +89,6 @@
       "orig_price_str": "39,98 €",
       "final_price_str": "9,99 €",
       "gamepass": "PC + Xbox"
-    },
-    {
-      "appid": "9N7JCPPCPN37",
-      "name": "Resident Evil 4",
-      "discount": 75,
-      "orig_cents": 3999,
-      "final_cents": 999,
-      "orig_price_str": "39,99 €",
-      "final_price_str": "9,99 €",
-      "gamepass": ""
     },
     {
       "appid": "BX3M8L83BBRW",
@@ -181,8 +171,8 @@
       "gamepass": ""
     },
     {
-      "appid": "9NMFWR0NRLZS",
-      "name": "Resident Evil Requiem",
+      "appid": "9NQB2BFDD88X",
+      "name": "UFC™ 6",
       "discount": 50,
       "orig_cents": 7999,
       "final_cents": 3999,
@@ -191,8 +181,28 @@
       "gamepass": ""
     },
     {
-      "appid": "9NQB2BFDD88X",
-      "name": "UFC™ 6",
+      "appid": "9P8RQH67TTT1",
+      "name": "Grand Theft Auto V (Xbox One & Xbox Series X|S)",
+      "discount": 50,
+      "orig_cents": 3999,
+      "final_cents": 1999,
+      "orig_price_str": "39,99 €",
+      "final_price_str": "19,99 €",
+      "gamepass": ""
+    },
+    {
+      "appid": "9NPF9F0DCVKS",
+      "name": "007 First Light - Standard Edition",
+      "discount": 50,
+      "orig_cents": 6999,
+      "final_cents": 3499,
+      "orig_price_str": "69,99 €",
+      "final_price_str": "34,99 €",
+      "gamepass": ""
+    },
+    {
+      "appid": "9NMFWR0NRLZS",
+      "name": "Resident Evil Requiem",
       "discount": 50,
       "orig_cents": 7999,
       "final_cents": 3999,
@@ -231,16 +241,6 @@
       "gamepass": "Xbox"
     },
     {
-      "appid": "9NMT6XFN0LVD",
-      "name": "Monster Hunter Wilds",
-      "discount": 25,
-      "orig_cents": 3999,
-      "final_cents": 2999,
-      "orig_price_str": "39,99 €",
-      "final_price_str": "29,99 €",
-      "gamepass": ""
-    },
-    {
       "appid": "9NMKF7LPVX44",
       "name": "PEAK",
       "discount": 20,
@@ -251,5 +251,5 @@
       "gamepass": ""
     }
   ],
-  "total": 3790
+  "total": 3795
 }
