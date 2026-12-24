@@ -28,7 +28,7 @@
       "final_price_str": "2,49 €"
     },
     {
-      "appid": "EP1121-PPSA04411_00-HTSTAPOCALYPSEEU",
+      "appid": "EP1121-CUSA29084_00-HTSTAPOCALYPSEEU",
       "name": "Slaycation Paradise",
       "discount": 90,
       "orig_cents": 1999,
@@ -37,7 +37,7 @@
       "final_price_str": "1,99 €"
     },
     {
-      "appid": "EP1121-CUSA29084_00-HTSTAPOCALYPSEEU",
+      "appid": "EP1121-PPSA04411_00-HTSTAPOCALYPSEEU",
       "name": "Slaycation Paradise",
       "discount": 90,
       "orig_cents": 1999,
@@ -370,7 +370,7 @@
       "final_price_str": "2,99 €"
     },
     {
-      "appid": "EP4541-CUSA32391_00-AIROHEARTEU00000",
+      "appid": "EP4541-PPSA06649_00-AIROHEART0000000",
       "name": "Airoheart",
       "discount": 85,
       "orig_cents": 1999,
@@ -379,7 +379,7 @@
       "final_price_str": "2,99 €"
     },
     {
-      "appid": "EP4541-PPSA06649_00-AIROHEART0000000",
+      "appid": "EP4541-CUSA32391_00-AIROHEARTEU00000",
       "name": "Airoheart",
       "discount": 85,
       "orig_cents": 1999,
@@ -424,15 +424,6 @@
       "final_price_str": "2,99 €"
     },
     {
-      "appid": "EP8208-CUSA33560_00-ISUSA00GAMEEUR01",
-      "name": "INSTANT SPORTS All-Stars",
-      "discount": 85,
-      "orig_cents": 2499,
-      "final_cents": 374,
-      "orig_price_str": "24,99 €",
-      "final_price_str": "3,74 €"
-    },
-    {
       "appid": "EP8208-PPSA07519_00-ISUSA00GAMEEUR01",
       "name": "INSTANT SPORTS All-Stars",
       "discount": 85,
@@ -442,7 +433,16 @@
       "final_price_str": "3,74 €"
     },
     {
-      "appid": "EP6665-CUSA33241_00-VTMS000000000000",
+      "appid": "EP8208-CUSA33560_00-ISUSA00GAMEEUR01",
+      "name": "INSTANT SPORTS All-Stars",
+      "discount": 85,
+      "orig_cents": 2499,
+      "final_cents": 374,
+      "orig_price_str": "24,99 €",
+      "final_price_str": "3,74 €"
+    },
+    {
+      "appid": "EP6665-PPSA07302_00-VTMS000000000000",
       "name": "Vampire: The Masquerade - Swansong",
       "discount": 85,
       "orig_cents": 2999,
@@ -451,7 +451,7 @@
       "final_price_str": "4,49 €"
     },
     {
-      "appid": "EP6665-PPSA07302_00-VTMS000000000000",
+      "appid": "EP6665-CUSA33241_00-VTMS000000000000",
       "name": "Vampire: The Masquerade - Swansong",
       "discount": 85,
       "orig_cents": 2999,
@@ -883,7 +883,7 @@
       "final_price_str": "2,49 €"
     },
     {
-      "appid": "EP6704-CUSA31333_00-5835393445151063",
+      "appid": "EP6704-PPSA08307_00-9442511552792122",
       "name": "Broken Pieces",
       "discount": 75,
       "orig_cents": 2499,
@@ -892,7 +892,7 @@
       "final_price_str": "6,24 €"
     },
     {
-      "appid": "EP6704-PPSA08307_00-9442511552792122",
+      "appid": "EP6704-CUSA31333_00-5835393445151063",
       "name": "Broken Pieces",
       "discount": 75,
       "orig_cents": 2499,
@@ -910,7 +910,7 @@
       "final_price_str": "1,49 €"
     },
     {
-      "appid": "EP4385-PPSA05594_00-KAOLVL0100000000",
+      "appid": "EP4385-CUSA30891_00-KAOLVL0100000000",
       "name": "Kao the Kangaroo: Oh! Well DLC",
       "discount": 75,
       "orig_cents": 499,
@@ -919,7 +919,7 @@
       "final_price_str": "1,24 €"
     },
     {
-      "appid": "EP4385-CUSA30891_00-KAOLVL0100000000",
+      "appid": "EP4385-PPSA05594_00-KAOLVL0100000000",
       "name": "Kao the Kangaroo: Oh! Well DLC",
       "discount": 75,
       "orig_cents": 499,
@@ -1891,7 +1891,7 @@
       "final_price_str": "19,99 €"
     },
     {
-      "appid": "EP4060-PPSA06565_00-DUSKDIVER2000001",
+      "appid": "EP4060-CUSA32315_00-DUSKDIVER2000001",
       "name": "Dusk Diver 2",
       "discount": 50,
       "orig_cents": 4999,
@@ -1900,7 +1900,7 @@
       "final_price_str": "24,99 €"
     },
     {
-      "appid": "EP4060-CUSA32315_00-DUSKDIVER2000001",
+      "appid": "EP4060-PPSA06565_00-DUSKDIVER2000001",
       "name": "Dusk Diver 2",
       "discount": 50,
       "orig_cents": 4999,
@@ -2206,7 +2206,7 @@
       "final_price_str": "2,24 €"
     },
     {
-      "appid": "EP1245-CUSA27475_00-3426988227376069",
+      "appid": "EP1245-PPSA03800_00-6136687365100688",
       "name": "Castle Of Pixel Skulls",
       "discount": 50,
       "orig_cents": 499,
@@ -2215,7 +2215,7 @@
       "final_price_str": "2,49 €"
     },
     {
-      "appid": "EP1245-PPSA03800_00-6136687365100688",
+      "appid": "EP1245-CUSA27475_00-3426988227376069",
       "name": "Castle Of Pixel Skulls",
       "discount": 50,
       "orig_cents": 499,
@@ -2629,7 +2629,7 @@
       "final_price_str": "6,99 €"
     },
     {
-      "appid": "EP2609-CUSA13930_00-DLCRAVEN00000000",
+      "appid": "EP6853-PPSA05425_00-DLCRAVEN00000000",
       "name": "World War Z - Raven Weapons Skin Pack",
       "discount": 30,
       "orig_cents": 499,
@@ -2638,7 +2638,7 @@
       "final_price_str": "3,49 €"
     },
     {
-      "appid": "EP6853-PPSA05425_00-DLCRAVEN00000000",
+      "appid": "EP2609-CUSA13930_00-DLCRAVEN00000000",
       "name": "World War Z - Raven Weapons Skin Pack",
       "discount": 30,
       "orig_cents": 499,

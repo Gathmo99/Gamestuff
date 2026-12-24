@@ -161,16 +161,6 @@
       "final_price_str": "1,07 €"
     },
     {
-      "appid": "3d10f32b87b94b769524cd44a12e634a",
-      "namespace": "aca2ee0619aa482791f0a71dbf3eeac0",
-      "name": "Rustler - Grand Theft Horse",
-      "discount": 80,
-      "orig_cents": 2239,
-      "final_cents": 447,
-      "orig_price_str": "22,39 €",
-      "final_price_str": "4,47 €"
-    },
-    {
       "appid": "f4bb45b9ad4e4f4996dc901a4fb6b7ce",
       "namespace": "732f56bbf3a94c0a831467360b594d49",
       "name": "Nice Day for Fishing",
@@ -1181,16 +1171,6 @@
       "final_price_str": "14,99 €"
     },
     {
-      "appid": "08935419b5c5423b89fbabb90856ed59",
-      "namespace": "95ad78931c3b4a818dcefebdfd6f70cc",
-      "name": "Die Sims™: Legacy Collection",
-      "discount": 50,
-      "orig_cents": 1999,
-      "final_cents": 999,
-      "orig_price_str": "19,99 €",
-      "final_price_str": "9,99 €"
-    },
-    {
       "appid": "480bbebd13d8493191ac181dd7a78db7",
       "namespace": "bc736ece2ddb43eb9850842fd7eb8167",
       "name": "Bohnice - Within the Mind",
@@ -1759,6 +1739,16 @@
       "final_cents": 2029,
       "orig_price_str": "28,99 €",
       "final_price_str": "20,29 €"
+    },
+    {
+      "appid": "ce602465259c4d2fbbe6746d8bbe2476",
+      "namespace": "cf53fed7b462494c86ce7fc06ee4738c",
+      "name": "Christmas Cosplay Party",
+      "discount": 30,
+      "orig_cents": 179,
+      "final_cents": 125,
+      "orig_price_str": "1,79 €",
+      "final_price_str": "1,25 €"
     },
     {
       "appid": "135da2ce01d7400c9cb870c20a68b599",
@@ -2411,6 +2401,16 @@
       "final_price_str": "15,59 €"
     },
     {
+      "appid": "4871e4c14281449a8684ea3dc6b2ca86",
+      "namespace": "f8fbd4c5b5a942818b7036b69706c688",
+      "name": "Karten-Werwolf: Buzzrow-Akademie",
+      "discount": 20,
+      "orig_cents": 449,
+      "final_cents": 359,
+      "orig_price_str": "4,49 €",
+      "final_price_str": "3,59 €"
+    },
+    {
       "appid": "55f310023b34449d908351986f9084d8",
       "namespace": "4289a8ab9976410393ee24f759bbc038",
       "name": "Blame Kevin",
@@ -2419,16 +2419,6 @@
       "final_cents": 359,
       "orig_price_str": "4,49 €",
       "final_price_str": "3,59 €"
-    },
-    {
-      "appid": "6754a7a4d1e94e8abd682bed16b0490a",
-      "namespace": "8915cd44397647518ae43e9cb46d6dff",
-      "name": "Labyrinth von Everlight",
-      "discount": 20,
-      "orig_cents": 1079,
-      "final_cents": 863,
-      "orig_price_str": "10,79 €",
-      "final_price_str": "8,63 €"
     },
     {
       "appid": "b3236231c60d41e792a970b827dfffb9",
@@ -2659,6 +2649,16 @@
       "final_cents": 1519,
       "orig_price_str": "18,99 €",
       "final_price_str": "15,19 €"
+    },
+    {
+      "appid": "1cf056948d2d430b9fec1f930fdb7f69",
+      "namespace": "2c802dec7fa340a1bd3eada9c9dc64f0",
+      "name": "Monastery: Ora et Labora",
+      "discount": 20,
+      "orig_cents": 1499,
+      "final_cents": 1199,
+      "orig_price_str": "14,99 €",
+      "final_price_str": "11,99 €"
     },
     {
       "appid": "53b4a3953efd4a0cb496148319aec741",
@@ -3001,5 +3001,5 @@
       "final_price_str": "19,25 €"
     }
   ],
-  "total": 2149
+  "total": 2155
 }
