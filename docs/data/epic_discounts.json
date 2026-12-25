@@ -631,16 +631,6 @@
       "final_price_str": "5,99 €"
     },
     {
-      "appid": "aeff4bb4f6c9453396fcd92309882d96",
-      "namespace": "3dfc7a71c97c43748cf74e05e460e207",
-      "name": "Fuzz Dungeon",
-      "discount": 60,
-      "orig_cents": 359,
-      "final_cents": 143,
-      "orig_price_str": "3,59 €",
-      "final_price_str": "1,43 €"
-    },
-    {
       "appid": "619fbc76e6e048e094f27068c262604c",
       "namespace": "0c21508a6aff429dbd3322db00805b28",
       "name": "Terminal Mission",
@@ -2999,7 +2989,17 @@
       "final_cents": 4949,
       "orig_price_str": "54,99 €",
       "final_price_str": "49,49 €"
+    },
+    {
+      "appid": "f6032b3d80a245469f83071a2ee98aa1",
+      "namespace": "0e2fb3da4fa64b3dbba99d82a68d6ad6",
+      "name": "Splat Cube",
+      "discount": 10,
+      "orig_cents": 449,
+      "final_cents": 404,
+      "orig_price_str": "4,49 €",
+      "final_price_str": "4,04 €"
     }
   ],
-  "total": 2163
+  "total": 2165
 }
