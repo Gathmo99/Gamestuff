@@ -388,7 +388,7 @@
       "final_price_str": "2,99 €"
     },
     {
-      "appid": "EP4541-CUSA33485_00-BUNNYPARKEU00000",
+      "appid": "EP4541-PPSA07478_00-BUNNYPARKPS5EU00",
       "name": "Bunny Park",
       "discount": 85,
       "orig_cents": 999,
@@ -397,7 +397,7 @@
       "final_price_str": "1,49 €"
     },
     {
-      "appid": "EP4541-PPSA07478_00-BUNNYPARKPS5EU00",
+      "appid": "EP4541-CUSA33485_00-BUNNYPARKEU00000",
       "name": "Bunny Park",
       "discount": 85,
       "orig_cents": 999,
@@ -424,7 +424,7 @@
       "final_price_str": "2,99 €"
     },
     {
-      "appid": "EP8208-PPSA07519_00-ISUSA00GAMEEUR01",
+      "appid": "EP8208-CUSA33560_00-ISUSA00GAMEEUR01",
       "name": "INSTANT SPORTS All-Stars",
       "discount": 85,
       "orig_cents": 2499,
@@ -433,7 +433,7 @@
       "final_price_str": "3,74 €"
     },
     {
-      "appid": "EP8208-CUSA33560_00-ISUSA00GAMEEUR01",
+      "appid": "EP8208-PPSA07519_00-ISUSA00GAMEEUR01",
       "name": "INSTANT SPORTS All-Stars",
       "discount": 85,
       "orig_cents": 2499,
@@ -748,7 +748,7 @@
       "final_price_str": "4,99 €"
     },
     {
-      "appid": "EP4295-CUSA28433_00-BASSPS40000000EU",
+      "appid": "EP4295-PPSA03979_00-BASSPS50000000EU",
       "name": "Beyond a Steel Sky",
       "discount": 80,
       "orig_cents": 1999,
@@ -757,7 +757,7 @@
       "final_price_str": "3,99 €"
     },
     {
-      "appid": "EP4295-PPSA03979_00-BASSPS50000000EU",
+      "appid": "EP4295-CUSA28433_00-BASSPS40000000EU",
       "name": "Beyond a Steel Sky",
       "discount": 80,
       "orig_cents": 1999,
@@ -1495,7 +1495,7 @@
       "final_price_str": "12,24 €"
     },
     {
-      "appid": "EP0290-PPSA01349_00-GODFALLULTIMATE0",
+      "appid": "EP0290-CUSA26922_00-GODFALLULTIMATE0",
       "name": "Godfall Ultimate Edition",
       "discount": 65,
       "orig_cents": 3999,
@@ -1504,7 +1504,7 @@
       "final_price_str": "13,99 €"
     },
     {
-      "appid": "EP0290-CUSA26922_00-GODFALLULTIMATE0",
+      "appid": "EP0290-PPSA01349_00-GODFALLULTIMATE0",
       "name": "Godfall Ultimate Edition",
       "discount": 65,
       "orig_cents": 3999,
