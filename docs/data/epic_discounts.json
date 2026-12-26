@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "appid": "0d42c23fb677435c9a8acbc5531f52e7",
+      "namespace": "3d959ae706fd45b5ba4d7d0de7cdae4f",
+      "name": "UNBEATABLE",
+      "discount": 100,
+      "orig_cents": 2799,
+      "final_cents": 0,
+      "orig_price_str": "27,99 €",
+      "final_price_str": "0,00 €"
+    },
+    {
       "appid": "bdfa6e449c614ae8a5ffbabb2aac52bf",
       "namespace": "89d445a56a744535a52ff914d91a3e0e",
       "name": "Bunny Hopper",
@@ -401,6 +411,16 @@
       "final_price_str": "13,99 €"
     },
     {
+      "appid": "8715332a9aea40a4a36c660a53820b3f",
+      "namespace": "7f827e858a9a4c898a323c126e40c79e",
+      "name": "The Universim",
+      "discount": 60,
+      "orig_cents": 2399,
+      "final_cents": 959,
+      "orig_price_str": "23,99 €",
+      "final_price_str": "9,59 €"
+    },
+    {
       "appid": "66ef53bf015f486a89573e2f627feedc",
       "namespace": "abecb70b28f74edd9d3ec05a24bbd6e9",
       "name": "LeMrosh in the Lazy Kingdom",
@@ -621,26 +641,6 @@
       "final_price_str": "0,87 €"
     },
     {
-      "appid": "4bbdf82d9a494ff6a9ca84d076ffff22",
-      "namespace": "17071ebac87a4b2f99468aabea83dd5f",
-      "name": "SUDOKU-MEISTER",
-      "discount": 60,
-      "orig_cents": 449,
-      "final_cents": 179,
-      "orig_price_str": "4,49 €",
-      "final_price_str": "1,79 €"
-    },
-    {
-      "appid": "66946adaaf634f828d09fcf8c9890bd6",
-      "namespace": "f8764fc7177a4015ad68bcbf0f66297f",
-      "name": "Dealer's Life 2",
-      "discount": 60,
-      "orig_cents": 1499,
-      "final_cents": 599,
-      "orig_price_str": "14,99 €",
-      "final_price_str": "5,99 €"
-    },
-    {
       "appid": "619fbc76e6e048e094f27068c262604c",
       "namespace": "0c21508a6aff429dbd3322db00805b28",
       "name": "Terminal Mission",
@@ -731,6 +731,16 @@
       "final_price_str": "0,44 €"
     },
     {
+      "appid": "f58162b0ccb44d6ab848b93a05ce3916",
+      "namespace": "5a6446b8b3174eedaf4183b5033aca0e",
+      "name": "Market Simulator: Miami Beach",
+      "discount": 51,
+      "orig_cents": 89,
+      "final_cents": 44,
+      "orig_price_str": "0,89 €",
+      "final_price_str": "0,44 €"
+    },
+    {
       "appid": "006a94e9395e42249c504fff33a9de30",
       "namespace": "7c003d7a76cc42279dd786ad672ab63c",
       "name": "Five Nights In The Mall",
@@ -781,6 +791,26 @@
       "final_price_str": "4,49 €"
     },
     {
+      "appid": "a10b01bb740b405fa6921b711e32826d",
+      "namespace": "f5cbb41110544509abfd6d478dc05598",
+      "name": "Port Solano City: Gangster War",
+      "discount": 50,
+      "orig_cents": 449,
+      "final_cents": 224,
+      "orig_price_str": "4,49 €",
+      "final_price_str": "2,24 €"
+    },
+    {
+      "appid": "95d47ad74dcc42e098be6fedef4d924e",
+      "namespace": "da13ee0f147f4bd8aed6b41eae359130",
+      "name": "Ravenford: The Last Raven Warden",
+      "discount": 50,
+      "orig_cents": 449,
+      "final_cents": 224,
+      "orig_price_str": "4,49 €",
+      "final_price_str": "2,24 €"
+    },
+    {
       "appid": "990b5bc41b234cb886b41962f5e00d93",
       "namespace": "1ab3194df36b45f994e446f07e7f793e",
       "name": "VOID/BREAKER",
@@ -789,6 +819,26 @@
       "final_cents": 1349,
       "orig_price_str": "26,99 €",
       "final_price_str": "13,49 €"
+    },
+    {
+      "appid": "176d93990b604f1eb8b53dd9dc59707d",
+      "namespace": "f2cf0136b6204b4dafd7789f4f7bf58b",
+      "name": "Mafia: Blood and Honor",
+      "discount": 50,
+      "orig_cents": 269,
+      "final_cents": 134,
+      "orig_price_str": "2,69 €",
+      "final_price_str": "1,34 €"
+    },
+    {
+      "appid": "364199cb3094478aa0db5bbfb37cf6ba",
+      "namespace": "c01649c008054b7c93ed0f8ae820eb36",
+      "name": "Buster: Carrot Town Chronicles",
+      "discount": 50,
+      "orig_cents": 269,
+      "final_cents": 134,
+      "orig_price_str": "2,69 €",
+      "final_price_str": "1,34 €"
     },
     {
       "appid": "49bdf3c78f0f4be9a1af54e722d52dec",
@@ -829,6 +879,16 @@
       "final_cents": 224,
       "orig_price_str": "4,49 €",
       "final_price_str": "2,24 €"
+    },
+    {
+      "appid": "dddd356d53bb4eecbb6cc1a5a78753fc",
+      "namespace": "75a4eb3f73e94253b4500c2b21eb239c",
+      "name": "Pharmacy Simulator: Big Pharma",
+      "discount": 50,
+      "orig_cents": 269,
+      "final_cents": 134,
+      "orig_price_str": "2,69 €",
+      "final_price_str": "1,34 €"
     },
     {
       "appid": "537b226a4d6c46c299654fc09e39c9e5",
@@ -909,6 +969,16 @@
       "final_cents": 584,
       "orig_price_str": "11,69 €",
       "final_price_str": "5,84 €"
+    },
+    {
+      "appid": "84cf3df602c4488d92a5624be166dc61",
+      "namespace": "598209e7b8ad40049db01e166b12ee33",
+      "name": "Tech Store Repair Simulator",
+      "discount": 50,
+      "orig_cents": 269,
+      "final_cents": 134,
+      "orig_price_str": "2,69 €",
+      "final_price_str": "1,34 €"
     },
     {
       "appid": "6d87cf7bc4044dee9bf2e39188e9b926",
@@ -1139,26 +1209,6 @@
       "final_cents": 314,
       "orig_price_str": "6,29 €",
       "final_price_str": "3,14 €"
-    },
-    {
-      "appid": "621d967cc4564b41aac30d1d92d2d64c",
-      "namespace": "07ae13db6ccd4294ab395f2e94c07718",
-      "name": "Market Simulator",
-      "discount": 50,
-      "orig_cents": 539,
-      "final_cents": 269,
-      "orig_price_str": "5,39 €",
-      "final_price_str": "2,69 €"
-    },
-    {
-      "appid": "342c874445404a0caf96f07fdbf8d55b",
-      "namespace": "ea8cb10bb9ca45ea9ed2049421393af7",
-      "name": "The Green Light",
-      "discount": 50,
-      "orig_cents": 449,
-      "final_cents": 224,
-      "orig_price_str": "4,49 €",
-      "final_price_str": "2,24 €"
     },
     {
       "appid": "480bbebd13d8493191ac181dd7a78db7",
@@ -1651,16 +1701,6 @@
       "final_price_str": "9,89 €"
     },
     {
-      "appid": "be2815b8e16a4fcda32a51b7ecda0bf1",
-      "namespace": "a9130fa752b44f3983909956ba335b61",
-      "name": "Cairn",
-      "discount": 34,
-      "orig_cents": 2999,
-      "final_cents": 1979,
-      "orig_price_str": "29,99 €",
-      "final_price_str": "19,79 €"
-    },
-    {
       "appid": "6a9ad0e61f844bf69069161e9fa66831",
       "namespace": "bfbcd0620b234d838b6b7ec2a099903e",
       "name": "Cricket Club President",
@@ -2001,36 +2041,6 @@
       "final_price_str": "27,99 €"
     },
     {
-      "appid": "765cfd811afe44ca968c0e96a9d51b7c",
-      "namespace": "770bff0a0de44bff83c4e79669b720a7",
-      "name": "Hidden Cats in Paris",
-      "discount": 30,
-      "orig_cents": 179,
-      "final_cents": 125,
-      "orig_price_str": "1,79 €",
-      "final_price_str": "1,25 €"
-    },
-    {
-      "appid": "c1456d61c9bd4c518d2f50ee5808b4ff",
-      "namespace": "414fba27d6474abc887f41b49d1ed456",
-      "name": "Hidden Cats in London",
-      "discount": 30,
-      "orig_cents": 179,
-      "final_cents": 125,
-      "orig_price_str": "1,79 €",
-      "final_price_str": "1,25 €"
-    },
-    {
-      "appid": "e6b572201479432b80d8858d05659836",
-      "namespace": "678afb6b7fea4643a800b5e1783347b7",
-      "name": "Saloon Simulator",
-      "discount": 30,
-      "orig_cents": 1799,
-      "final_cents": 1259,
-      "orig_price_str": "17,99 €",
-      "final_price_str": "12,59 €"
-    },
-    {
       "appid": "9d0a41900b7d4aedbec88e2a316de128",
       "namespace": "85405d828d144cd18499530040ca481c",
       "name": "Unicorn Academy: Island of Magic",
@@ -2339,16 +2349,6 @@
       "final_cents": 2999,
       "orig_price_str": "39,99 €",
       "final_price_str": "29,99 €"
-    },
-    {
-      "appid": "1d7fbcc5f5514fb78b2b9172a959582a",
-      "namespace": "08dd514064a945e38353c21d6d247ea0",
-      "name": "The Legend of Heroes: Trails beyond the Horizon",
-      "discount": 25,
-      "orig_cents": 5399,
-      "final_cents": 4049,
-      "orig_price_str": "53,99 €",
-      "final_price_str": "40,49 €"
     },
     {
       "appid": "69e7d426a0a5481391adffbc38c6f2bb",
@@ -3001,5 +3001,5 @@
       "final_price_str": "4,04 €"
     }
   ],
-  "total": 2159
+  "total": 2213
 }
