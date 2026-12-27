@@ -343,7 +343,7 @@
       "final_price_str": "4,49 €"
     },
     {
-      "appid": "EP4541-PPSA06603_00-CHARONSSTAIRCASE",
+      "appid": "EP4541-CUSA32328_00-CHARONSTAIRCASEU",
       "name": "Charon's Staircase",
       "discount": 85,
       "orig_cents": 1999,
@@ -352,7 +352,7 @@
       "final_price_str": "2,99 €"
     },
     {
-      "appid": "EP4541-CUSA32328_00-CHARONSTAIRCASEU",
+      "appid": "EP4541-PPSA06603_00-CHARONSSTAIRCASE",
       "name": "Charon's Staircase",
       "discount": 85,
       "orig_cents": 1999,
@@ -388,7 +388,7 @@
       "final_price_str": "2,99 €"
     },
     {
-      "appid": "EP4541-PPSA07478_00-BUNNYPARKPS5EU00",
+      "appid": "EP4541-CUSA33485_00-BUNNYPARKEU00000",
       "name": "Bunny Park",
       "discount": 85,
       "orig_cents": 999,
@@ -397,7 +397,7 @@
       "final_price_str": "1,49 €"
     },
     {
-      "appid": "EP4541-CUSA33485_00-BUNNYPARKEU00000",
+      "appid": "EP4541-PPSA07478_00-BUNNYPARKPS5EU00",
       "name": "Bunny Park",
       "discount": 85,
       "orig_cents": 999,
@@ -748,7 +748,7 @@
       "final_price_str": "4,99 €"
     },
     {
-      "appid": "EP4295-PPSA03979_00-BASSPS50000000EU",
+      "appid": "EP4295-CUSA28433_00-BASSPS40000000EU",
       "name": "Beyond a Steel Sky",
       "discount": 80,
       "orig_cents": 1999,
@@ -757,7 +757,7 @@
       "final_price_str": "3,99 €"
     },
     {
-      "appid": "EP4295-CUSA28433_00-BASSPS40000000EU",
+      "appid": "EP4295-PPSA03979_00-BASSPS50000000EU",
       "name": "Beyond a Steel Sky",
       "discount": 80,
       "orig_cents": 1999,
@@ -1477,7 +1477,7 @@
       "final_price_str": "8,74 €"
     },
     {
-      "appid": "EP3446-CUSA33324_00-3151337674646164",
+      "appid": "EP3446-PPSA07370_00-7964977575636485",
       "name": "MADiSON",
       "discount": 65,
       "orig_cents": 3499,
@@ -1486,7 +1486,7 @@
       "final_price_str": "12,24 €"
     },
     {
-      "appid": "EP3446-PPSA07370_00-7964977575636485",
+      "appid": "EP3446-CUSA33324_00-3151337674646164",
       "name": "MADiSON",
       "discount": 65,
       "orig_cents": 3499,
