@@ -1,24 +1,14 @@
 {
   "items": [
     {
-      "appid": "0d42c23fb677435c9a8acbc5531f52e7",
-      "namespace": "3d959ae706fd45b5ba4d7d0de7cdae4f",
-      "name": "UNBEATABLE",
+      "appid": "359f0e7d08a14b6db656522f016e5ea5",
+      "namespace": "a5a82a0ca371468cb35a9a47e4747082",
+      "name": "Monument Valley 3",
       "discount": 100,
-      "orig_cents": 2799,
+      "orig_cents": 1349,
       "final_cents": 0,
-      "orig_price_str": "27,99 €",
+      "orig_price_str": "13,49 €",
       "final_price_str": "0,00 €"
-    },
-    {
-      "appid": "bdfa6e449c614ae8a5ffbabb2aac52bf",
-      "namespace": "89d445a56a744535a52ff914d91a3e0e",
-      "name": "Bunny Hopper",
-      "discount": 95,
-      "orig_cents": 1529,
-      "final_cents": 76,
-      "orig_price_str": "15,29 €",
-      "final_price_str": "0,76 €"
     },
     {
       "appid": "843cbe6a2b6a448c8b62f2f4dca06daf",
@@ -851,6 +841,16 @@
       "final_price_str": "4,49 €"
     },
     {
+      "appid": "2942844ba82548d7aebe119cc20a8cc9",
+      "namespace": "6bbafeab5dd04033b92508216aca8768",
+      "name": "Alchemess: Tidy Up Your Potion Shop!",
+      "discount": 50,
+      "orig_cents": 539,
+      "final_cents": 269,
+      "orig_price_str": "5,39 €",
+      "final_price_str": "2,69 €"
+    },
+    {
       "appid": "7d7a0fe0394c4271baffee7994ece0f1",
       "namespace": "cc0e58f599a240aa83a1bace2f196499",
       "name": "Football Club Inside",
@@ -1199,16 +1199,6 @@
       "final_cents": 2999,
       "orig_price_str": "59,99 €",
       "final_price_str": "29,99 €"
-    },
-    {
-      "appid": "3084d60748f543a1bb8d3854dde05d30",
-      "namespace": "49f558eae2784de4b462252750c7ec5d",
-      "name": "Wave Gods: Ammo Night",
-      "discount": 50,
-      "orig_cents": 629,
-      "final_cents": 314,
-      "orig_price_str": "6,29 €",
-      "final_price_str": "3,14 €"
     },
     {
       "appid": "480bbebd13d8493191ac181dd7a78db7",
@@ -1771,6 +1761,16 @@
       "final_price_str": "4,40 €"
     },
     {
+      "appid": "01493aeb1d9149da95dbbf4cdcd0035c",
+      "namespace": "deb215c4188040538a3bee25353fb0ac",
+      "name": "Dumpling Shift",
+      "discount": 30,
+      "orig_cents": 449,
+      "final_cents": 314,
+      "orig_price_str": "4,49 €",
+      "final_price_str": "3,14 €"
+    },
+    {
       "appid": "8f773a29621d421389421250b4a9ab9e",
       "namespace": "0abac31cbf654893a857d351a3320308",
       "name": "Lost Twins 2",
@@ -2201,16 +2201,6 @@
       "final_price_str": "13,49 €"
     },
     {
-      "appid": "359f0e7d08a14b6db656522f016e5ea5",
-      "namespace": "a5a82a0ca371468cb35a9a47e4747082",
-      "name": "Monument Valley 3",
-      "discount": 25,
-      "orig_cents": 1349,
-      "final_cents": 1011,
-      "orig_price_str": "13,49 €",
-      "final_price_str": "10,11 €"
-    },
-    {
       "appid": "e548e8ea76754cd3925765e35d0a5eb9",
       "namespace": "f70e5faa37d24a97b79f24cfd9bcb6fc",
       "name": "Assassin's Creed Black Flag Resynced",
@@ -2374,6 +2364,16 @@
       "appid": "1b01105be9534a56ae69588a56c392e8",
       "namespace": "1a387810397b4137a76011e03448e63d",
       "name": "Lumi: A Cat in the Mist",
+      "discount": 20,
+      "orig_cents": 1349,
+      "final_cents": 1079,
+      "orig_price_str": "13,49 €",
+      "final_price_str": "10,79 €"
+    },
+    {
+      "appid": "21fe2e10588948518a80e464abe2bfca",
+      "namespace": "597068cfd96941cba23b74e3fe427e17",
+      "name": "Angelo and Deemon 2: Too Hell of a Quest",
       "discount": 20,
       "orig_cents": 1349,
       "final_cents": 1079,
@@ -2921,6 +2921,16 @@
       "final_price_str": "10,79 €"
     },
     {
+      "appid": "9248cf30d40f4a54945e956e7793339e",
+      "namespace": "bffa16d5a67c472290aa04976f7191bb",
+      "name": "DERELIKT",
+      "discount": 15,
+      "orig_cents": 1799,
+      "final_cents": 1529,
+      "orig_price_str": "17,99 €",
+      "final_price_str": "15,29 €"
+    },
+    {
       "appid": "7f8c172f51e143228f5aa0a22cadf3db",
       "namespace": "96920e82b1ae49f78457f9337b19ec39",
       "name": "Simulators with Shotguns",
@@ -2989,17 +2999,7 @@
       "final_cents": 4949,
       "orig_price_str": "54,99 €",
       "final_price_str": "49,49 €"
-    },
-    {
-      "appid": "f6032b3d80a245469f83071a2ee98aa1",
-      "namespace": "0e2fb3da4fa64b3dbba99d82a68d6ad6",
-      "name": "Splat Cube",
-      "discount": 10,
-      "orig_cents": 449,
-      "final_cents": 404,
-      "orig_price_str": "4,49 €",
-      "final_price_str": "4,04 €"
     }
   ],
-  "total": 2208
+  "total": 2209
 }
