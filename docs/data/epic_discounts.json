@@ -621,16 +621,6 @@
       "final_price_str": "0,87 €"
     },
     {
-      "appid": "619fbc76e6e048e094f27068c262604c",
-      "namespace": "0c21508a6aff429dbd3322db00805b28",
-      "name": "Terminal Mission",
-      "discount": 55,
-      "orig_cents": 89,
-      "final_cents": 40,
-      "orig_price_str": "0,89 €",
-      "final_price_str": "0,40 €"
-    },
-    {
       "appid": "a38e202381b545dfa7aa8ddbf3217f87",
       "namespace": "1666530d8fe54592a16b7e7f2a3d909c",
       "name": "Doctor Ximen Qing HD",
@@ -744,16 +734,6 @@
       "appid": "2db823f45cb54bb4befffa676ce7b10a",
       "namespace": "9f0fa810ec4c4378af102f379810f1e8",
       "name": "Animatronics Playtime",
-      "discount": 51,
-      "orig_cents": 89,
-      "final_cents": 44,
-      "orig_price_str": "0,89 €",
-      "final_price_str": "0,44 €"
-    },
-    {
-      "appid": "a1ef8a92dd8b450ba4472b3cbf424b0c",
-      "namespace": "5ca95d21db94459293b04fe3799945e6",
-      "name": "100 Nights In The Forest",
       "discount": 51,
       "orig_cents": 89,
       "final_cents": 44,
@@ -1049,16 +1029,6 @@
       "final_cents": 2499,
       "orig_price_str": "49,99 €",
       "final_price_str": "24,99 €"
-    },
-    {
-      "appid": "f114a520af424f149424d49ec7ced301",
-      "namespace": "d525960335e248cab5ec90847f5ef96a",
-      "name": "Crown of Ruin: The Parkour Game",
-      "discount": 50,
-      "orig_cents": 289,
-      "final_cents": 144,
-      "orig_price_str": "2,89 €",
-      "final_price_str": "1,44 €"
     },
     {
       "appid": "727fdd080de844b1b647b5c7bba88dfd",
@@ -1911,6 +1881,16 @@
       "final_price_str": "34,99 €"
     },
     {
+      "appid": "754a9e7983b5439d81bcf9e6168c88b9",
+      "namespace": "8ef296a169af4192a0e0fa65df61c0e2",
+      "name": "Tukoni: Waldpfleger",
+      "discount": 30,
+      "orig_cents": 979,
+      "final_cents": 685,
+      "orig_price_str": "9,79 €",
+      "final_price_str": "6,85 €"
+    },
+    {
       "appid": "4eda43d1c5d34925bc98dcfb2113c103",
       "namespace": "9a6f4df90fbd40e79c2fcc6bb72f163c",
       "name": "MARVEL Tōkon: Fighting Souls",
@@ -2329,16 +2309,6 @@
       "final_cents": 876,
       "orig_price_str": "11,69 €",
       "final_price_str": "8,76 €"
-    },
-    {
-      "appid": "14cf222f40d049d89734a2da1dcd154d",
-      "namespace": "d21aef9c18434bd89ee67023baba05fe",
-      "name": "MENACE",
-      "discount": 25,
-      "orig_cents": 3999,
-      "final_cents": 2999,
-      "orig_price_str": "39,99 €",
-      "final_price_str": "29,99 €"
     },
     {
       "appid": "69e7d426a0a5481391adffbc38c6f2bb",
@@ -2811,6 +2781,16 @@
       "final_price_str": "31,99 €"
     },
     {
+      "appid": "550d878dec4c44feb8e260d58228caf5",
+      "namespace": "8725f612ae4a46cea29df47ef6cdfdbf",
+      "name": "Stay Reserved, Beauty",
+      "discount": 20,
+      "orig_cents": 1169,
+      "final_cents": 935,
+      "orig_price_str": "11,69 €",
+      "final_price_str": "9,35 €"
+    },
+    {
       "appid": "5f22c6f6c9d24916bbc178c2b34816e8",
       "namespace": "df7ea5e43f684c30854aa6b36413c10d",
       "name": "Voidling Bound",
@@ -2849,6 +2829,16 @@
       "final_cents": 799,
       "orig_price_str": "9,99 €",
       "final_price_str": "7,99 €"
+    },
+    {
+      "appid": "2e6858c9a4ff4f6faa046d53ff4e53d5",
+      "namespace": "39a3e246e2af4a2e8e7a302c8b1c9f65",
+      "name": "Flirty Landlord Gorgeous Tenants",
+      "discount": 20,
+      "orig_cents": 809,
+      "final_cents": 647,
+      "orig_price_str": "8,09 €",
+      "final_price_str": "6,47 €"
     },
     {
       "appid": "c96969f97c564255afe2e86a97f5f617",
@@ -2911,14 +2901,14 @@
       "final_price_str": "5,03 €"
     },
     {
-      "appid": "48bc3d84929c45d8a60de66e1c08cee9",
-      "namespace": "bc5fa4838ef74a9ba5d0f270c3c863fb",
-      "name": "Dead Pets: A Punk Rock Slice of Life Sim",
-      "discount": 20,
-      "orig_cents": 1349,
-      "final_cents": 1079,
-      "orig_price_str": "13,49 €",
-      "final_price_str": "10,79 €"
+      "appid": "5555c2859ec742bc9066e9785a72bb9c",
+      "namespace": "fd359d10ffe2468eaecb23007e00cf17",
+      "name": "Creator Tycoon",
+      "discount": 15,
+      "orig_cents": 629,
+      "final_cents": 534,
+      "orig_price_str": "6,29 €",
+      "final_price_str": "5,34 €"
     },
     {
       "appid": "9248cf30d40f4a54945e956e7793339e",
@@ -2981,6 +2971,16 @@
       "final_price_str": "2,28 €"
     },
     {
+      "appid": "2bd5c32fbb914598b8872365439859a2",
+      "namespace": "916849adc2fc4f6e974d46d5d87cfb07",
+      "name": "Ladies Haven",
+      "discount": 15,
+      "orig_cents": 1079,
+      "final_cents": 917,
+      "orig_price_str": "10,79 €",
+      "final_price_str": "9,17 €"
+    },
+    {
       "appid": "6aa58508e6a64b36a80ab09d3269ee57",
       "namespace": "fa254d5b17ba4303afd87db19e59e743",
       "name": "The Last Camp : Dawn",
@@ -3001,5 +3001,5 @@
       "final_price_str": "49,49 €"
     }
   ],
-  "total": 2222
+  "total": 2225
 }
