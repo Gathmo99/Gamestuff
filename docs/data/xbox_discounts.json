@@ -101,16 +101,6 @@
       "gamepass": ""
     },
     {
-      "appid": "9NB8Z7TGS7LB",
-      "name": "NBA 2K27 Standard Edition",
-      "discount": 60,
-      "orig_cents": 7999,
-      "final_cents": 3199,
-      "orig_price_str": "79,99 €",
-      "final_price_str": "31,99 €",
-      "gamepass": ""
-    },
-    {
       "appid": "9NNFX161JGRJ",
       "name": "EA SPORTS FC™ 27 Standard Edition XBOX One & XBOX Series X|S",
       "discount": 60,
@@ -123,6 +113,16 @@
     {
       "appid": "9NJ6F163VF8C",
       "name": "EA SPORTS™ Madden NFL 27",
+      "discount": 60,
+      "orig_cents": 7999,
+      "final_cents": 3199,
+      "orig_price_str": "79,99 €",
+      "final_price_str": "31,99 €",
+      "gamepass": ""
+    },
+    {
+      "appid": "9NB8Z7TGS7LB",
+      "name": "NBA 2K27 Standard Edition",
       "discount": 60,
       "orig_cents": 7999,
       "final_cents": 3199,
@@ -211,6 +211,16 @@
       "gamepass": ""
     },
     {
+      "appid": "9N4XW3N02MNJ",
+      "name": "Forza Horizon 6 Premium Edition",
+      "discount": 25,
+      "orig_cents": 11999,
+      "final_cents": 8999,
+      "orig_price_str": "119,99 €",
+      "final_price_str": "89,99 €",
+      "gamepass": ""
+    },
+    {
       "appid": "9NXP44L49SHJ",
       "name": "Minecraft: Java & Bedrock Edition for PC",
       "discount": 25,
@@ -239,17 +249,7 @@
       "orig_price_str": "39,99 €",
       "final_price_str": "29,99 €",
       "gamepass": ""
-    },
-    {
-      "appid": "9NMKF7LPVX44",
-      "name": "PEAK",
-      "discount": 20,
-      "orig_cents": 949,
-      "final_cents": 759,
-      "orig_price_str": "9,49 €",
-      "final_price_str": "7,59 €",
-      "gamepass": ""
     }
   ],
-  "total": 3942
+  "total": 3761
 }
