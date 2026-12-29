@@ -1,16 +1,6 @@
 {
   "items": [
     {
-      "appid": "359f0e7d08a14b6db656522f016e5ea5",
-      "namespace": "a5a82a0ca371468cb35a9a47e4747082",
-      "name": "Monument Valley 3",
-      "discount": 100,
-      "orig_cents": 1349,
-      "final_cents": 0,
-      "orig_price_str": "13,49 €",
-      "final_price_str": "0,00 €"
-    },
-    {
       "appid": "843cbe6a2b6a448c8b62f2f4dca06daf",
       "namespace": "4226a003e0f7413081c2f2dfb13a27c1",
       "name": "sqwrk",
@@ -734,6 +724,16 @@
       "appid": "2db823f45cb54bb4befffa676ce7b10a",
       "namespace": "9f0fa810ec4c4378af102f379810f1e8",
       "name": "Animatronics Playtime",
+      "discount": 51,
+      "orig_cents": 89,
+      "final_cents": 44,
+      "orig_price_str": "0,89 €",
+      "final_price_str": "0,44 €"
+    },
+    {
+      "appid": "a1ef8a92dd8b450ba4472b3cbf424b0c",
+      "namespace": "5ca95d21db94459293b04fe3799945e6",
+      "name": "100 Nights In The Forest",
       "discount": 51,
       "orig_cents": 89,
       "final_cents": 44,
@@ -1511,16 +1511,6 @@
       "final_price_str": "2,33 €"
     },
     {
-      "appid": "439c8da488ff4d7288558f000b532659",
-      "namespace": "144f5a0a7b55497eb327f2a90ccf0a15",
-      "name": "Stocking Angel",
-      "discount": 35,
-      "orig_cents": 449,
-      "final_cents": 291,
-      "orig_price_str": "4,49 €",
-      "final_price_str": "2,91 €"
-    },
-    {
       "appid": "9faf1a7dce6a4b78abc4cf078056c0af",
       "namespace": "90fa458df21e4fbda3a9f84ae087fe22",
       "name": "D-topia",
@@ -2179,6 +2169,16 @@
       "final_cents": 1349,
       "orig_price_str": "17,99 €",
       "final_price_str": "13,49 €"
+    },
+    {
+      "appid": "359f0e7d08a14b6db656522f016e5ea5",
+      "namespace": "a5a82a0ca371468cb35a9a47e4747082",
+      "name": "Monument Valley 3",
+      "discount": 25,
+      "orig_cents": 1349,
+      "final_cents": 1011,
+      "orig_price_str": "13,49 €",
+      "final_price_str": "10,11 €"
     },
     {
       "appid": "e548e8ea76754cd3925765e35d0a5eb9",
@@ -2901,6 +2901,16 @@
       "final_price_str": "5,03 €"
     },
     {
+      "appid": "48bc3d84929c45d8a60de66e1c08cee9",
+      "namespace": "bc5fa4838ef74a9ba5d0f270c3c863fb",
+      "name": "Dead Pets: A Punk Rock Slice of Life Sim",
+      "discount": 20,
+      "orig_cents": 1349,
+      "final_cents": 1079,
+      "orig_price_str": "13,49 €",
+      "final_price_str": "10,79 €"
+    },
+    {
       "appid": "5555c2859ec742bc9066e9785a72bb9c",
       "namespace": "fd359d10ffe2468eaecb23007e00cf17",
       "name": "Creator Tycoon",
@@ -2989,17 +2999,7 @@
       "final_cents": 1925,
       "orig_price_str": "22,39 €",
       "final_price_str": "19,25 €"
-    },
-    {
-      "appid": "57237655472c422082c06251e5e48b1e",
-      "namespace": "fee1c2bb12e5436cac8270f734331a04",
-      "name": "Tropico 7",
-      "discount": 10,
-      "orig_cents": 5499,
-      "final_cents": 4949,
-      "orig_price_str": "54,99 €",
-      "final_price_str": "49,49 €"
     }
   ],
-  "total": 2225
+  "total": 2221
 }

@@ -1,16 +1,6 @@
 {
   "items": [
     {
-      "appid": "BPCL0TXCGJ1W",
-      "name": "Dying Light 2: Stay Human - Reloaded Edition",
-      "discount": 90,
-      "orig_cents": 6999,
-      "final_cents": 699,
-      "orig_price_str": "69,99 €",
-      "final_price_str": "6,99 €",
-      "gamepass": ""
-    },
-    {
       "appid": "9MW10GX140N1",
       "name": "Hogwarts Legacy: Digitale Deluxe Edition",
       "discount": 90,
@@ -18,6 +8,16 @@
       "final_cents": 849,
       "orig_price_str": "84,99 €",
       "final_price_str": "8,49 €",
+      "gamepass": ""
+    },
+    {
+      "appid": "BPCL0TXCGJ1W",
+      "name": "Dying Light 2: Stay Human - Reloaded Edition",
+      "discount": 90,
+      "orig_cents": 6999,
+      "final_cents": 699,
+      "orig_price_str": "69,99 €",
+      "final_price_str": "6,99 €",
       "gamepass": ""
     },
     {
@@ -41,16 +41,6 @@
       "gamepass": ""
     },
     {
-      "appid": "9PG7MTR0MVP9",
-      "name": "Tomb Raider: Definitive Survivor Trilogy",
-      "discount": 80,
-      "orig_cents": 4999,
-      "final_cents": 999,
-      "orig_price_str": "49,99 €",
-      "final_price_str": "9,99 €",
-      "gamepass": ""
-    },
-    {
       "appid": "9PH339L3Z99C",
       "name": "Red Dead Redemption 2: Ultimate Edition",
       "discount": 80,
@@ -58,6 +48,16 @@
       "final_cents": 1999,
       "orig_price_str": "99,99 €",
       "final_price_str": "19,99 €",
+      "gamepass": ""
+    },
+    {
+      "appid": "9PG7MTR0MVP9",
+      "name": "Tomb Raider: Definitive Survivor Trilogy",
+      "discount": 80,
+      "orig_cents": 4999,
+      "final_cents": 999,
+      "orig_price_str": "49,99 €",
+      "final_price_str": "9,99 €",
       "gamepass": ""
     },
     {
@@ -81,23 +81,13 @@
       "gamepass": ""
     },
     {
-      "appid": "9MT8PTGVHX2P",
-      "name": "Halo: The Master Chief Collection",
-      "discount": 75,
-      "orig_cents": 3998,
-      "final_cents": 999,
-      "orig_price_str": "39,98 €",
-      "final_price_str": "9,99 €",
-      "gamepass": "PC + Xbox"
-    },
-    {
-      "appid": "BX3M8L83BBRW",
-      "name": "Cyberpunk 2077",
-      "discount": 70,
-      "orig_cents": 5999,
-      "final_cents": 1799,
-      "orig_price_str": "59,99 €",
-      "final_price_str": "17,99 €",
+      "appid": "9NG3C8RL2SLN",
+      "name": "Who's Your Daddy?!",
+      "discount": 67,
+      "orig_cents": 999,
+      "final_cents": 329,
+      "orig_price_str": "9,99 €",
+      "final_price_str": "3,29 €",
       "gamepass": ""
     },
     {
@@ -161,12 +151,22 @@
       "gamepass": ""
     },
     {
-      "appid": "C261457LCNMJ",
-      "name": "The Witcher 3: Wild Hunt — Remastered",
+      "appid": "9PK85WVFH32Q",
+      "name": "NHL 27 Standard Edition XBOX Series X|S",
       "discount": 60,
-      "orig_cents": 4999,
+      "orig_cents": 7999,
+      "final_cents": 3199,
+      "orig_price_str": "79,99 €",
+      "final_price_str": "31,99 €",
+      "gamepass": ""
+    },
+    {
+      "appid": "9P8RQH67TTT1",
+      "name": "Grand Theft Auto V (Xbox One & Xbox Series X|S)",
+      "discount": 50,
+      "orig_cents": 3999,
       "final_cents": 1999,
-      "orig_price_str": "49,99 €",
+      "orig_price_str": "39,99 €",
       "final_price_str": "19,99 €",
       "gamepass": ""
     },
@@ -181,16 +181,6 @@
       "gamepass": ""
     },
     {
-      "appid": "9P8RQH67TTT1",
-      "name": "Grand Theft Auto V (Xbox One & Xbox Series X|S)",
-      "discount": 50,
-      "orig_cents": 3999,
-      "final_cents": 1999,
-      "orig_price_str": "39,99 €",
-      "final_price_str": "19,99 €",
-      "gamepass": ""
-    },
-    {
       "appid": "9NPF9F0DCVKS",
       "name": "007 First Light - Standard Edition",
       "discount": 50,
@@ -201,13 +191,13 @@
       "gamepass": ""
     },
     {
-      "appid": "9NMFWR0NRLZS",
-      "name": "Resident Evil Requiem",
+      "appid": "9NSRPC2SQW5Q",
+      "name": "EA SPORTS™ Playoff-Bundle (Madden NFL 27 & College Football 27)",
       "discount": 50,
-      "orig_cents": 7999,
-      "final_cents": 3999,
-      "orig_price_str": "79,99 €",
-      "final_price_str": "39,99 €",
+      "orig_cents": 10999,
+      "final_cents": 5499,
+      "orig_price_str": "109,99 €",
+      "final_price_str": "54,99 €",
       "gamepass": ""
     },
     {
@@ -241,6 +231,16 @@
       "gamepass": "Xbox"
     },
     {
+      "appid": "9N57DRSG4HNZ",
+      "name": "Minecraft: Java & Bedrock Edition Deluxe Collection",
+      "discount": 25,
+      "orig_cents": 3999,
+      "final_cents": 2999,
+      "orig_price_str": "39,99 €",
+      "final_price_str": "29,99 €",
+      "gamepass": ""
+    },
+    {
       "appid": "9NMKF7LPVX44",
       "name": "PEAK",
       "discount": 20,
@@ -251,5 +251,5 @@
       "gamepass": ""
     }
   ],
-  "total": 3784
+  "total": 3942
 }
