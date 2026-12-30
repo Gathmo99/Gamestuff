@@ -1,13 +1,13 @@
 {
   "items": [
     {
-      "appid": "2db7e2a243e844cc83613dbd73c710d7",
-      "namespace": "bc05c0fbe89a44bb9ea90c7b79e06e55",
-      "name": "The Survivalists",
+      "appid": "0b2f91f828b54f7baaabc88e7b288849",
+      "namespace": "5cc2b4fdaa2d4c5eaf54f5350083007c",
+      "name": "Another Crab's Treasure",
       "discount": 100,
-      "orig_cents": 2499,
+      "orig_cents": 2999,
       "final_cents": 0,
-      "orig_price_str": "24,99 €",
+      "orig_price_str": "29,99 €",
       "final_price_str": "0,00 €"
     },
     {
@@ -181,6 +181,16 @@
       "final_price_str": "1,87 €"
     },
     {
+      "appid": "46f3bbd4766b466fb6bf1fe4a94d9fcc",
+      "namespace": "b167f2d46dab4b64a51f134820f73e59",
+      "name": "Perfect Ninja Painter",
+      "discount": 70,
+      "orig_cents": 449,
+      "final_cents": 134,
+      "orig_price_str": "4,49 €",
+      "final_price_str": "1,34 €"
+    },
+    {
       "appid": "ebbd4d0fde70421792945fc771f72498",
       "namespace": "62a0b025cd2b422ea7d97b7adf2ef7a5",
       "name": "Service Please",
@@ -339,16 +349,6 @@
       "final_cents": 629,
       "orig_price_str": "17,99 €",
       "final_price_str": "6,29 €"
-    },
-    {
-      "appid": "dbdbd402c93d43aa96f3938540c34c99",
-      "namespace": "a35afcd6c769498dbccc3bb4c59eebbf",
-      "name": "Styx: Blades of Greed",
-      "discount": 65,
-      "orig_cents": 3999,
-      "final_cents": 1399,
-      "orig_price_str": "39,99 €",
-      "final_price_str": "13,99 €"
     },
     {
       "appid": "8715332a9aea40a4a36c660a53820b3f",
@@ -731,6 +731,16 @@
       "final_price_str": "0,44 €"
     },
     {
+      "appid": "0f7637234bb74ed3827e5e22a0041886",
+      "namespace": "8e96d0390a4f4bddb9370875354dbfaf",
+      "name": "Femboy Forest",
+      "discount": 51,
+      "orig_cents": 89,
+      "final_cents": 44,
+      "orig_price_str": "0,89 €",
+      "final_price_str": "0,44 €"
+    },
+    {
       "appid": "f58162b0ccb44d6ab848b93a05ce3916",
       "namespace": "5a6446b8b3174eedaf4183b5033aca0e",
       "name": "Market Simulator: Miami Beach",
@@ -769,6 +779,16 @@
       "final_cents": 134,
       "orig_price_str": "2,69 €",
       "final_price_str": "1,34 €"
+    },
+    {
+      "appid": "58c86eab71ae414385b66ce8853950fd",
+      "namespace": "8127a8995bd5426ba5d1348c3016038b",
+      "name": "CZO: Ultimate Edition",
+      "discount": 50,
+      "orig_cents": 989,
+      "final_cents": 494,
+      "orig_price_str": "9,89 €",
+      "final_price_str": "4,94 €"
     },
     {
       "appid": "594e95f809954fa4bab1ae9750fa8e94",
@@ -1241,16 +1261,6 @@
       "final_price_str": "8,49 €"
     },
     {
-      "appid": "795d3f4dbb65443aad43c54b9223699d",
-      "namespace": "27a39147c314453c875383606e4809aa",
-      "name": "GetHigh.EXE",
-      "discount": 50,
-      "orig_cents": 179,
-      "final_cents": 89,
-      "orig_price_str": "1,79 €",
-      "final_price_str": "0,89 €"
-    },
-    {
       "appid": "480bbebd13d8493191ac181dd7a78db7",
       "namespace": "bc736ece2ddb43eb9850842fd7eb8167",
       "name": "Bohnice - Within the Mind",
@@ -1461,16 +1471,6 @@
       "final_price_str": "20,99 €"
     },
     {
-      "appid": "dc7867a538ef467f9b0c1ba150acb202",
-      "namespace": "3224622e4b4d47ceb0311503b6b3599b",
-      "name": "Nested Lands",
-      "discount": 40,
-      "orig_cents": 1349,
-      "final_cents": 809,
-      "orig_price_str": "13,49 €",
-      "final_price_str": "8,09 €"
-    },
-    {
       "appid": "f4155d5a217545239e7ec95248aea7aa",
       "namespace": "151ce8ede0d148f2bf2b868f1c25fac0",
       "name": "Beyond These Stars",
@@ -1679,6 +1679,16 @@
       "final_cents": 989,
       "orig_price_str": "14,99 €",
       "final_price_str": "9,89 €"
+    },
+    {
+      "appid": "55b6a94e8a3c497ba76157fb66c2df21",
+      "namespace": "3d21839ec8a245f18b658303b98440a9",
+      "name": "Vice: Magic City Mayhem",
+      "discount": 33,
+      "orig_cents": 1349,
+      "final_cents": 903,
+      "orig_price_str": "13,49 €",
+      "final_price_str": "9,03 €"
     },
     {
       "appid": "6a9ad0e61f844bf69069161e9fa66831",
@@ -2041,24 +2051,14 @@
       "final_price_str": "3,77 €"
     },
     {
-      "appid": "06cd7ef2079646dcb6c5b04e04e1d676",
-      "namespace": "511a5b709ee242fb9603378b071d99d7",
-      "name": "Return to Ash",
-      "discount": 30,
-      "orig_cents": 539,
-      "final_cents": 377,
-      "orig_price_str": "5,39 €",
-      "final_price_str": "3,77 €"
-    },
-    {
-      "appid": "b912a44649734cd3a1e8738b1bc6ad76",
-      "namespace": "9115f084108944d88395a8e2e8566b3f",
-      "name": "Star Trek: Voyager - Across the Unknown",
-      "discount": 30,
-      "orig_cents": 3499,
-      "final_cents": 2449,
-      "orig_price_str": "34,99 €",
-      "final_price_str": "24,49 €"
+      "appid": "0caab3799ece4499ab48b80b1cb2776a",
+      "namespace": "81420a7b37784a3cb6910a72f366fded",
+      "name": "The Long Night",
+      "discount": 26,
+      "orig_cents": 89,
+      "final_cents": 66,
+      "orig_price_str": "0,89 €",
+      "final_price_str": "0,66 €"
     },
     {
       "appid": "9d0a41900b7d4aedbec88e2a316de128",
@@ -3001,5 +3001,5 @@
       "final_price_str": "2,28 €"
     }
   ],
-  "total": 2250
+  "total": 2245
 }
