@@ -343,7 +343,7 @@
       "final_price_str": "4,49 €"
     },
     {
-      "appid": "EP4541-PPSA06603_00-CHARONSSTAIRCASE",
+      "appid": "EP4541-CUSA32328_00-CHARONSTAIRCASEU",
       "name": "Charon's Staircase",
       "discount": 85,
       "orig_cents": 1999,
@@ -352,7 +352,7 @@
       "final_price_str": "2,99 €"
     },
     {
-      "appid": "EP4541-CUSA32328_00-CHARONSTAIRCASEU",
+      "appid": "EP4541-PPSA06603_00-CHARONSSTAIRCASE",
       "name": "Charon's Staircase",
       "discount": 85,
       "orig_cents": 1999,
@@ -1495,7 +1495,7 @@
       "final_price_str": "12,24 €"
     },
     {
-      "appid": "EP0290-CUSA26922_00-GODFALLULTIMATE0",
+      "appid": "EP0290-PPSA01349_00-GODFALLULTIMATE0",
       "name": "Godfall Ultimate Edition",
       "discount": 65,
       "orig_cents": 3999,
@@ -1504,7 +1504,7 @@
       "final_price_str": "13,99 €"
     },
     {
-      "appid": "EP0290-PPSA01349_00-GODFALLULTIMATE0",
+      "appid": "EP0290-CUSA26922_00-GODFALLULTIMATE0",
       "name": "Godfall Ultimate Edition",
       "discount": 65,
       "orig_cents": 3999,

@@ -1291,16 +1291,6 @@
       "final_price_str": "13,74 €"
     },
     {
-      "appid": "e9178000fa8c4e2ab6d54e63313003b7",
-      "namespace": "059219b5334940bbbf06e995c6b74e21",
-      "name": "NORSE: Oath of Blood",
-      "discount": 45,
-      "orig_cents": 3399,
-      "final_cents": 1869,
-      "orig_price_str": "33,99 €",
-      "final_price_str": "18,69 €"
-    },
-    {
       "appid": "8ee010c579db4aa690fd5553c07dcc40",
       "namespace": "a9ad9b9c5b0546b1860c870d2cea9ee3",
       "name": "Super Meat Boy 3D",
@@ -2029,6 +2019,16 @@
       "final_cents": 1749,
       "orig_price_str": "24,99 €",
       "final_price_str": "17,49 €"
+    },
+    {
+      "appid": "65b780bd13974d3d852173a1122c2789",
+      "namespace": "e8a5536a55294d949df5306fda6410c1",
+      "name": "Typers Combat",
+      "discount": 30,
+      "orig_cents": 539,
+      "final_cents": 377,
+      "orig_price_str": "5,39 €",
+      "final_price_str": "3,77 €"
     },
     {
       "appid": "06cd7ef2079646dcb6c5b04e04e1d676",
@@ -3001,5 +3001,5 @@
       "final_price_str": "9,17 €"
     }
   ],
-  "total": 2252
+  "total": 2250
 }
