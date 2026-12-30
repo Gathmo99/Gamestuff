@@ -1731,6 +1731,16 @@
       "final_price_str": "20,29 €"
     },
     {
+      "appid": "19ac992919f84bbe9012c7745b692300",
+      "namespace": "7c73df5c0dca4ad6b399eece16bfc988",
+      "name": "Pass the Boss!",
+      "discount": 30,
+      "orig_cents": 899,
+      "final_cents": 629,
+      "orig_price_str": "8,99 €",
+      "final_price_str": "6,29 €"
+    },
+    {
       "appid": "ce602465259c4d2fbbe6746d8bbe2476",
       "namespace": "cf53fed7b462494c86ce7fc06ee4738c",
       "name": "Christmas Cosplay Party",
@@ -2989,16 +2999,6 @@
       "final_cents": 228,
       "orig_price_str": "2,69 €",
       "final_price_str": "2,28 €"
-    },
-    {
-      "appid": "2bd5c32fbb914598b8872365439859a2",
-      "namespace": "916849adc2fc4f6e974d46d5d87cfb07",
-      "name": "Ladies Haven",
-      "discount": 15,
-      "orig_cents": 1079,
-      "final_cents": 917,
-      "orig_price_str": "10,79 €",
-      "final_price_str": "9,17 €"
     }
   ],
   "total": 2250
