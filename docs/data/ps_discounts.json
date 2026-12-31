@@ -1891,7 +1891,7 @@
       "final_price_str": "19,99 €"
     },
     {
-      "appid": "EP4060-CUSA32315_00-DUSKDIVER2000001",
+      "appid": "EP4060-PPSA06565_00-DUSKDIVER2000001",
       "name": "Dusk Diver 2",
       "discount": 50,
       "orig_cents": 4999,
@@ -1900,7 +1900,7 @@
       "final_price_str": "24,99 €"
     },
     {
-      "appid": "EP4060-PPSA06565_00-DUSKDIVER2000001",
+      "appid": "EP4060-CUSA32315_00-DUSKDIVER2000001",
       "name": "Dusk Diver 2",
       "discount": 50,
       "orig_cents": 4999,
@@ -2602,7 +2602,7 @@
       "final_price_str": "3,49 €"
     },
     {
-      "appid": "EP6853-PPSA05425_00-DLCRAT0000000000",
+      "appid": "EP2609-CUSA13930_00-DLCRAT0000000000",
       "name": "World War Z - The Rat Packs Weapon Skins Bundle",
       "discount": 30,
       "orig_cents": 499,
@@ -2611,7 +2611,7 @@
       "final_price_str": "3,49 €"
     },
     {
-      "appid": "EP2609-CUSA13930_00-DLCRAT0000000000",
+      "appid": "EP6853-PPSA05425_00-DLCRAT0000000000",
       "name": "World War Z - The Rat Packs Weapon Skins Bundle",
       "discount": 30,
       "orig_cents": 499,
