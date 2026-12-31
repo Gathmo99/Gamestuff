@@ -316,7 +316,7 @@
       "final_price_str": "4,49 €"
     },
     {
-      "appid": "EP4541-CUSA32503_00-SAINTKOTAREU0000",
+      "appid": "EP4541-PPSA06716_00-SAINTKOTAREU0000",
       "name": "Saint Kotar",
       "discount": 85,
       "orig_cents": 1999,
@@ -325,7 +325,7 @@
       "final_price_str": "2,99 €"
     },
     {
-      "appid": "EP4541-PPSA06716_00-SAINTKOTAREU0000",
+      "appid": "EP4541-CUSA32503_00-SAINTKOTAREU0000",
       "name": "Saint Kotar",
       "discount": 85,
       "orig_cents": 1999,
@@ -343,7 +343,7 @@
       "final_price_str": "4,49 €"
     },
     {
-      "appid": "EP4541-CUSA32328_00-CHARONSTAIRCASEU",
+      "appid": "EP4541-PPSA06603_00-CHARONSSTAIRCASE",
       "name": "Charon's Staircase",
       "discount": 85,
       "orig_cents": 1999,
@@ -352,7 +352,7 @@
       "final_price_str": "2,99 €"
     },
     {
-      "appid": "EP4541-PPSA06603_00-CHARONSSTAIRCASE",
+      "appid": "EP4541-CUSA32328_00-CHARONSTAIRCASEU",
       "name": "Charon's Staircase",
       "discount": 85,
       "orig_cents": 1999,
@@ -748,7 +748,7 @@
       "final_price_str": "4,99 €"
     },
     {
-      "appid": "EP4295-PPSA03979_00-BASSPS50000000EU",
+      "appid": "EP4295-CUSA28433_00-BASSPS40000000EU",
       "name": "Beyond a Steel Sky",
       "discount": 80,
       "orig_cents": 1999,
@@ -757,7 +757,7 @@
       "final_price_str": "3,99 €"
     },
     {
-      "appid": "EP4295-CUSA28433_00-BASSPS40000000EU",
+      "appid": "EP4295-PPSA03979_00-BASSPS50000000EU",
       "name": "Beyond a Steel Sky",
       "discount": 80,
       "orig_cents": 1999,
@@ -910,7 +910,7 @@
       "final_price_str": "1,49 €"
     },
     {
-      "appid": "EP4385-PPSA05594_00-KAOLVL0100000000",
+      "appid": "EP4385-CUSA30891_00-KAOLVL0100000000",
       "name": "Kao the Kangaroo: Oh! Well DLC",
       "discount": 75,
       "orig_cents": 499,
@@ -919,7 +919,7 @@
       "final_price_str": "1,24 €"
     },
     {
-      "appid": "EP4385-CUSA30891_00-KAOLVL0100000000",
+      "appid": "EP4385-PPSA05594_00-KAOLVL0100000000",
       "name": "Kao the Kangaroo: Oh! Well DLC",
       "discount": 75,
       "orig_cents": 499,
@@ -1477,15 +1477,6 @@
       "final_price_str": "8,74 €"
     },
     {
-      "appid": "EP3446-CUSA33324_00-3151337674646164",
-      "name": "MADiSON",
-      "discount": 65,
-      "orig_cents": 3499,
-      "final_cents": 1224,
-      "orig_price_str": "34,99 €",
-      "final_price_str": "12,24 €"
-    },
-    {
       "appid": "EP3446-PPSA07370_00-7964977575636485",
       "name": "MADiSON",
       "discount": 65,
@@ -1495,7 +1486,16 @@
       "final_price_str": "12,24 €"
     },
     {
-      "appid": "EP0290-PPSA01349_00-GODFALLULTIMATE0",
+      "appid": "EP3446-CUSA33324_00-3151337674646164",
+      "name": "MADiSON",
+      "discount": 65,
+      "orig_cents": 3499,
+      "final_cents": 1224,
+      "orig_price_str": "34,99 €",
+      "final_price_str": "12,24 €"
+    },
+    {
+      "appid": "EP0290-CUSA26922_00-GODFALLULTIMATE0",
       "name": "Godfall Ultimate Edition",
       "discount": 65,
       "orig_cents": 3999,
@@ -1504,7 +1504,7 @@
       "final_price_str": "13,99 €"
     },
     {
-      "appid": "EP0290-CUSA26922_00-GODFALLULTIMATE0",
+      "appid": "EP0290-PPSA01349_00-GODFALLULTIMATE0",
       "name": "Godfall Ultimate Edition",
       "discount": 65,
       "orig_cents": 3999,
@@ -2206,7 +2206,7 @@
       "final_price_str": "2,24 €"
     },
     {
-      "appid": "EP1245-PPSA03800_00-6136687365100688",
+      "appid": "EP1245-CUSA27475_00-3426988227376069",
       "name": "Castle Of Pixel Skulls",
       "discount": 50,
       "orig_cents": 499,
@@ -2215,7 +2215,7 @@
       "final_price_str": "2,49 €"
     },
     {
-      "appid": "EP1245-CUSA27475_00-3426988227376069",
+      "appid": "EP1245-PPSA03800_00-6136687365100688",
       "name": "Castle Of Pixel Skulls",
       "discount": 50,
       "orig_cents": 499,
@@ -2701,5 +2701,5 @@
       "final_price_str": "4,89 €"
     }
   ],
-  "total": 1676
+  "total": 1674
 }
