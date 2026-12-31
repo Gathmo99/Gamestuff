@@ -21,6 +21,16 @@
       "gamepass": ""
     },
     {
+      "appid": "9P9B1QQQ3RGZ",
+      "name": "MLB® The Show™ 26 – Digital Deluxe Edition",
+      "discount": 90,
+      "orig_cents": 9999,
+      "final_cents": 999,
+      "orig_price_str": "99,99 €",
+      "final_price_str": "9,99 €",
+      "gamepass": ""
+    },
+    {
       "appid": "C5FN9WF5Z4LH",
       "name": "Space Invaders: IG",
       "discount": 85,
@@ -48,26 +58,6 @@
       "final_cents": 1999,
       "orig_price_str": "99,99 €",
       "final_price_str": "19,99 €",
-      "gamepass": ""
-    },
-    {
-      "appid": "9PG7MTR0MVP9",
-      "name": "Tomb Raider: Definitive Survivor Trilogy",
-      "discount": 80,
-      "orig_cents": 4999,
-      "final_cents": 999,
-      "orig_price_str": "49,99 €",
-      "final_price_str": "9,99 €",
-      "gamepass": ""
-    },
-    {
-      "appid": "C3QJ2Z8Q7HFR",
-      "name": "LEGO® Harry Potter™ Collection",
-      "discount": 80,
-      "orig_cents": 1999,
-      "final_cents": 399,
-      "orig_price_str": "19,99 €",
-      "final_price_str": "3,99 €",
       "gamepass": ""
     },
     {
@@ -131,16 +121,6 @@
       "gamepass": ""
     },
     {
-      "appid": "9NWB32QGRKK5",
-      "name": "EA SPORTS FC™ 27 Ultimate Edition XBOX One & XBOX Series X|S",
-      "discount": 60,
-      "orig_cents": 10999,
-      "final_cents": 4399,
-      "orig_price_str": "109,99 €",
-      "final_price_str": "43,99 €",
-      "gamepass": ""
-    },
-    {
       "appid": "9N2R753H6WQD",
       "name": "EA SPORTS™ College Football 27",
       "discount": 60,
@@ -148,6 +128,16 @@
       "final_cents": 3199,
       "orig_price_str": "79,99 €",
       "final_price_str": "31,99 €",
+      "gamepass": ""
+    },
+    {
+      "appid": "9NWB32QGRKK5",
+      "name": "EA SPORTS FC™ 27 Ultimate Edition XBOX One & XBOX Series X|S",
+      "discount": 60,
+      "orig_cents": 10999,
+      "final_cents": 4399,
+      "orig_price_str": "109,99 €",
+      "final_price_str": "43,99 €",
       "gamepass": ""
     },
     {
@@ -249,7 +239,17 @@
       "orig_price_str": "39,99 €",
       "final_price_str": "29,99 €",
       "gamepass": ""
+    },
+    {
+      "appid": "9NKHWG572L31",
+      "name": "Minecraft: Java & Bedrock Edition Ultimate Collection",
+      "discount": 25,
+      "orig_cents": 4999,
+      "final_cents": 3749,
+      "orig_price_str": "49,99 €",
+      "final_price_str": "37,49 €",
+      "gamepass": ""
     }
   ],
-  "total": 3707
+  "total": 3704
 }
