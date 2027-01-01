@@ -691,14 +691,14 @@
       "final_price_str": "0,44 €"
     },
     {
-      "appid": "7245cf96e83e463bb2f692b3274e91cc",
-      "namespace": "a8ab156bf9cb44128aed5468f2f1a976",
-      "name": "Gold Miner: Return to Glory",
-      "discount": 51,
-      "orig_cents": 89,
-      "final_cents": 44,
-      "orig_price_str": "0,89 €",
-      "final_price_str": "0,44 €"
+      "appid": "2099f4d1b81340feacd28541ee3d3bdc",
+      "namespace": "78f8765942ce4c198d8eb616d43e7922",
+      "name": "Wegis's Legendary War Game",
+      "discount": 50,
+      "orig_cents": 899,
+      "final_cents": 449,
+      "orig_price_str": "8,99 €",
+      "final_price_str": "4,49 €"
     },
     {
       "appid": "341164aab07e4780b9a79c9637991cb1",
@@ -1249,6 +1249,16 @@
       "final_cents": 1399,
       "orig_price_str": "24,99 €",
       "final_price_str": "13,99 €"
+    },
+    {
+      "appid": "04fa9783aae04b2bbb8377754f220d8f",
+      "namespace": "a01994d30c1047de98ba64290176a090",
+      "name": "Voxel Survival: Night Siege",
+      "discount": 40,
+      "orig_cents": 449,
+      "final_cents": 269,
+      "orig_price_str": "4,49 €",
+      "final_price_str": "2,69 €"
     },
     {
       "appid": "1e83a13820594c7da0a3840020e2f274",
@@ -2271,16 +2281,6 @@
       "final_price_str": "14,24 €"
     },
     {
-      "appid": "6573c45d09cd47e79318f1e542081869",
-      "namespace": "aba0a13c2b554b6981dfdc1244163f91",
-      "name": "The Legend of Khiimori",
-      "discount": 25,
-      "orig_cents": 2999,
-      "final_cents": 2249,
-      "orig_price_str": "29,99 €",
-      "final_price_str": "22,49 €"
-    },
-    {
       "appid": "69e7d426a0a5481391adffbc38c6f2bb",
       "namespace": "816040b037f248bdb9c8cc6ba90faef5",
       "name": "Arizona Sunshine®",
@@ -3001,5 +3001,5 @@
       "final_price_str": "2,28 €"
     }
   ],
-  "total": 2242
+  "total": 2247
 }
