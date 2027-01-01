@@ -541,16 +541,6 @@
       "final_price_str": "5,26 €"
     },
     {
-      "appid": "b681625321de4d7192242980bc747619",
-      "namespace": "0062f9caeb7743f2b6f65c4b5a982e80",
-      "name": "MISSION ETERNAL SOULS",
-      "discount": 55,
-      "orig_cents": 89,
-      "final_cents": 40,
-      "orig_price_str": "0,89 €",
-      "final_price_str": "0,40 €"
-    },
-    {
       "appid": "d4613d85ca514d85b56dace04a63079b",
       "namespace": "bd6a72350fcc44a4a85e19065c989e8e",
       "name": "Go Mecha Ball",
@@ -759,6 +749,16 @@
       "final_cents": 449,
       "orig_price_str": "8,99 €",
       "final_price_str": "4,49 €"
+    },
+    {
+      "appid": "1a7684b6fa704fef8b0195468e729e55",
+      "namespace": "8ac14b35832b4ed0a234bcad84efc7c0",
+      "name": "Pirate Island",
+      "discount": 50,
+      "orig_cents": 219,
+      "final_cents": 109,
+      "orig_price_str": "2,19 €",
+      "final_price_str": "1,09 €"
     },
     {
       "appid": "a10b01bb740b405fa6921b711e32826d",
