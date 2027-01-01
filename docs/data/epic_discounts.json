@@ -531,16 +531,6 @@
       "final_price_str": "3,99 €"
     },
     {
-      "appid": "f8e8af9efd9345c6a087341bc7f156b6",
-      "namespace": "7a756993b3074301ab040cf6fc0f4924",
-      "name": "Legacy of Kain: Defiance Remastered",
-      "discount": 60,
-      "orig_cents": 2499,
-      "final_cents": 999,
-      "orig_price_str": "24,99 €",
-      "final_price_str": "9,99 €"
-    },
-    {
       "appid": "a38e202381b545dfa7aa8ddbf3217f87",
       "namespace": "1666530d8fe54592a16b7e7f2a3d909c",
       "name": "Doctor Ximen Qing HD",
@@ -1211,16 +1201,6 @@
       "final_price_str": "14,99 €"
     },
     {
-      "appid": "6bb9e5dcf4f54e14a2f6f8246285da54",
-      "namespace": "32e519589e7f4e7383fcfafb3515bf1a",
-      "name": "There Is mORE",
-      "discount": 50,
-      "orig_cents": 1699,
-      "final_cents": 849,
-      "orig_price_str": "16,99 €",
-      "final_price_str": "8,49 €"
-    },
-    {
       "appid": "480bbebd13d8493191ac181dd7a78db7",
       "namespace": "bc736ece2ddb43eb9850842fd7eb8167",
       "name": "Bohnice - Within the Mind",
@@ -1271,16 +1251,6 @@
       "final_price_str": "13,99 €"
     },
     {
-      "appid": "03c9e4679725466891f8d72c832dcc01",
-      "namespace": "cdf68ea2cdbd443ca0bd1de2d9cfea68",
-      "name": "Resident Evil Requiem",
-      "discount": 43,
-      "orig_cents": 6999,
-      "final_cents": 3989,
-      "orig_price_str": "69,99 €",
-      "final_price_str": "39,89 €"
-    },
-    {
       "appid": "1e83a13820594c7da0a3840020e2f274",
       "namespace": "9a407dbca8fa4afebb6d339d92cda664",
       "name": "Monster Truck Online",
@@ -1319,6 +1289,16 @@
       "final_cents": 269,
       "orig_price_str": "4,49 €",
       "final_price_str": "2,69 €"
+    },
+    {
+      "appid": "21b0be7faa94407899a9f3119f927dd0",
+      "namespace": "0479e1c4af404e3f86bcb3de81af75fe",
+      "name": "The Last Tuesday",
+      "discount": 40,
+      "orig_cents": 539,
+      "final_cents": 323,
+      "orig_price_str": "5,39 €",
+      "final_price_str": "3,23 €"
     },
     {
       "appid": "dd344f080cd44686a4c8710c14759918",
@@ -2361,6 +2341,16 @@
       "final_price_str": "3,59 €"
     },
     {
+      "appid": "73c26084c1a44f7db2b7035140c1bd82",
+      "namespace": "795b6185d2f14c818b4ef4211df881a5",
+      "name": "Christmas Home Defense",
+      "discount": 20,
+      "orig_cents": 1349,
+      "final_cents": 1079,
+      "orig_price_str": "13,49 €",
+      "final_price_str": "10,79 €"
+    },
+    {
       "appid": "02c2bd29bfd64312af82156bc157a3f6",
       "namespace": "c929800785774890bc00549de640e5fd",
       "name": "CUT THE BANDS",
@@ -2931,6 +2921,16 @@
       "final_price_str": "7,19 €"
     },
     {
+      "appid": "93fa632bf25b4361abb3a79c86e3f822",
+      "namespace": "302e7fc27b6c4f1987e500aa11b0c35a",
+      "name": "Crimson Desert Enhanced",
+      "discount": 20,
+      "orig_cents": 6999,
+      "final_cents": 5599,
+      "orig_price_str": "69,99 €",
+      "final_price_str": "55,99 €"
+    },
+    {
       "appid": "6d532006fe034eeea84c3953c33f8753",
       "namespace": "d8f85787b3aa4100892f1a7621cdf1f8",
       "name": "The Cursed Legacy",
@@ -3001,5 +3001,5 @@
       "final_price_str": "2,28 €"
     }
   ],
-  "total": 2238
+  "total": 2242
 }
